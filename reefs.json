@@ -43,7 +43,16 @@
     "new": false,
     "coord_source": "Recovered map; exact dive entry not guaranteed",
     "focus": "Core reef research",
-    "kind": "Marine reef / MPA"
+    "kind": "Marine reef / MPA",
+    "evidence": [
+      {
+        "url": "https://www.tiktok.com/@divemasteraustin/video/7704068880632712479",
+        "label": "District One shore dive",
+        "summary": "November 2026 caption describes natural reef and a large turtle.",
+        "kind": "TikTok caption",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-3",
@@ -66,7 +75,16 @@
     "new": false,
     "coord_source": "Recovered map; exact dive entry not guaranteed",
     "focus": "Core reef research",
-    "kind": "Marine reef / MPA"
+    "kind": "Marine reef / MPA",
+    "evidence": [
+      {
+        "url": "https://www.instagram.com/reel/CxE2uJdJNgi/",
+        "label": "Luca Sanctuary tourism reel",
+        "summary": "Tourism account explicitly locates the underwater post at Luca Sanctuary.",
+        "kind": "Instagram caption",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-4",
@@ -144,7 +162,16 @@
     "new": false,
     "coord_source": "",
     "focus": "Original research",
-    "kind": "Dive site"
+    "kind": "Dive site",
+    "evidence": [
+      {
+        "url": "https://www.instagram.com/reel/DfmSH98BtNi/",
+        "label": "Liquid Mainit house reef",
+        "summary": "Resort describes strong currents and periodic debris cleanup. Not a calm-water snorkeling recommendation.",
+        "kind": "Instagram caption",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-7",
@@ -168,7 +195,16 @@
     "new": false,
     "coord_source": "",
     "focus": "Core reef research",
-    "kind": "Marine reef / MPA"
+    "kind": "Marine reef / MPA",
+    "evidence": [
+      {
+        "url": "https://facebook.com/100083327022991/videos/meet-the-tube-anemone-ceriantharia-a-fascinating-marine-creature-known-for-its-b/1450681313112301",
+        "label": "Basak marine life",
+        "summary": "Tourism post describes underwater marine life at Basak; exact sector not identified.",
+        "kind": "Facebook search result",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-8",
@@ -216,7 +252,23 @@
     "new": false,
     "coord_source": "Recovered map; exact dive entry not guaranteed",
     "focus": "Original research",
-    "kind": "Marine reef / MPA"
+    "kind": "Marine reef / MPA",
+    "evidence": [
+      {
+        "url": "https://www.tiktok.com/@divemasteraustin/video/7701859161453137182",
+        "label": "Malatapay dive report",
+        "summary": "October 2026 creator describes a shallow reef as well as muck habitat and praises the reef.",
+        "kind": "TikTok caption",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://facebook.com/pad.ci/posts/the-sea-reminds-us-that-great-things-happen-when-people-come-togetherour-explora/1120558447276462",
+        "label": "Malatapay snorkeling report",
+        "summary": "Indexed local organization post documents a snorkeling visit.",
+        "kind": "Facebook search result",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-10",
@@ -468,6 +520,13 @@
         "summary": "April 2025 visitor preferred Tubod when barracudas were absent from Tulapos.",
         "kind": "Reddit recommendation",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.tiktok.com/@emily.backpacks/video/7602852523828858134",
+        "label": "Recent visitor / local discussion",
+        "summary": "February 2026 visitor praises coral and fish.",
+        "kind": "TikTok caption",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -594,6 +653,13 @@
         "summary": "Uploader identifies Olang sanctuary and recommends snorkeling.",
         "kind": "Video listing",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.tiktok.com/@kuyaryantingcang/video/7709376230084087060",
+        "label": "Recent visitor / local discussion",
+        "summary": "November 2026 caption names Olang for snorkeling and freediving.",
+        "kind": "TikTok caption",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -641,7 +707,16 @@
     "new": false,
     "coord_source": "Recovered map; exact dive entry not guaranteed",
     "focus": "Original research",
-    "kind": "Marine reef / MPA"
+    "kind": "Marine reef / MPA",
+    "evidence": [
+      {
+        "url": "https://reddit.com/r/SiquijorIslandPh/comments/1sxye96/anyone_here_nakapag_lalag_bato_na_hows_the",
+        "label": "Recent visitor / local discussion",
+        "summary": "Discussion of local sanctuary guide training; not a coral-quality measurement.",
+        "kind": "Reddit search result",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-25",
@@ -1001,6 +1076,13 @@
         "summary": "Dated sanctuary video listing.",
         "kind": "Video listing",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://reddit.com/r/SiquijorIslandPh/comments/1st7h22/kung_mag_ssnorkeling_ako_sa_siquijor_iba_ba_yung",
+        "label": "Recent visitor / local discussion",
+        "summary": "Public discussion recommends Sandugan alongside Tubod, Olang and Tulapos.",
+        "kind": "Reddit search result",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -1218,7 +1300,16 @@
     "new": false,
     "coord_source": "",
     "focus": "Original research",
-    "kind": "Marine reef / MPA"
+    "kind": "Marine reef / MPA",
+    "evidence": [
+      {
+        "url": "https://reddit.com/r/SiquijorIslandPh/comments/1sxye96/anyone_here_nakapag_lalag_bato_na_hows_the",
+        "label": "Recent visitor / local discussion",
+        "summary": "Comment describes Bitaug as not open at the time of the discussion; confirm current access.",
+        "kind": "Reddit search result",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-48",
@@ -3239,6 +3330,13 @@
         "summary": "Official reef profile supports its location and heritage.",
         "kind": "Municipal source",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.facebook.com/groups/2170329019729882/posts/26279605598375554/",
+        "label": "Mantalip visitor report",
+        "summary": "Indexed visitor discussion describes offshore snorkeling.",
+        "kind": "Facebook search result",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -4484,7 +4582,16 @@
     "new": true,
     "focus": "Wrecks / terrain",
     "kind": "Dive site",
-    "coord_source": ""
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://www.tiktok.com/@that_rhondom_guy/video/7600802211303558418",
+        "label": "Julien wreck snorkel report",
+        "summary": "January 2026 creator describes shallow wreck and coral growth; artificial structure, not natural reef.",
+        "kind": "TikTok caption",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "new-187",
@@ -4555,6 +4662,20 @@
         "label": "Old Bacong Port freediving",
         "summary": "Video description identifies old Bacong Port.",
         "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.tiktok.com/@ridivingph/video/7621931471401618709",
+        "label": "Bacong Port freediving post",
+        "summary": "March 2026 caption explicitly identifies Bacong Port.",
+        "kind": "TikTok caption",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://facebook.com/dgte.cityofliterature/posts/heres-our-negros-oriental-spot-highlight-of-the-week-we-explore-bacong-pier-dive/685828947074528/",
+        "label": "Bacong Pier spotlight",
+        "summary": "Public tourism-related post names the Bacong Pier dive site.",
+        "kind": "Facebook search result",
         "reviewed_at": "2026-12-09"
       }
     ]
@@ -4643,6 +4764,20 @@
         "summary": "Video description names an exploratory dive; current access and condition need checking.",
         "kind": "Video listing",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://su.edu.ph/board-of-trustees-re-affirms-position-of-silliman-university-on-reclamation/",
+        "label": "Silliman University statement",
+        "summary": "Names the four established Dumaguete marine protected areas; habitat includes coral reefs, seagrass and sediment.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
+        "label": "2021 provincial protected-area list",
+        "summary": "Officially named in the provincial reclamation-free zone list.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -4651,7 +4786,7 @@
     "name": "Bantayan Marine Reserve",
     "area": "Dumaguete & Bacong",
     "town": "Dumaguete",
-    "note": "Named protected area in provincial list; habitat and recreational access need checking.",
+    "note": "Established Bantayan marine reserve; a 2023 reef-dome program added artificial habitat. Do not assume the entire reserve is natural coral garden.",
     "source": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
     "access": "Confirm entry and local rules",
     "depth": "Unknown",
@@ -4659,18 +4794,41 @@
     "lon": null,
     "coral": null,
     "coral_year": null,
-    "focus": "Survey needed",
+    "focus": "Mixed natural reef / artificial structures",
     "kind": "Marine reserve",
     "coord_source": "",
     "caveat": "Current coral condition and access need local confirmation.",
-    "new": true
+    "new": true,
+    "evidence": [
+      {
+        "url": "https://su.edu.ph/board-of-trustees-re-affirms-position-of-silliman-university-on-reclamation/",
+        "label": "Silliman University statement",
+        "summary": "Names the four established Dumaguete marine protected areas; habitat includes coral reefs, seagrass and sediment.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
+        "label": "2021 provincial protected-area list",
+        "summary": "Officially named in the provincial reclamation-free zone list.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.pna.gov.ph/articles/1207011",
+        "label": "Bantayan reef dome deployment",
+        "summary": "2023 article records reserve expansion and artificial reef project.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-192",
     "name": "Lo-oc Marine Sanctuary",
     "area": "Dumaguete & Bacong",
     "town": "Dumaguete",
-    "note": "Named protected area in provincial list; habitat and recreational access need checking.",
+    "note": "Established Dumaguete protected area; included in a city-wide reef restoration program. Precise current natural coral coverage and visitor access are not confirmed.",
     "source": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
     "access": "Confirm entry and local rules",
     "depth": "Unknown",
@@ -4678,18 +4836,41 @@
     "lon": null,
     "coral": null,
     "coral_year": null,
-    "focus": "Survey needed",
+    "focus": "Marine reserve / habitat unverified",
     "kind": "Marine reserve",
     "coord_source": "",
     "caveat": "Current coral condition and access need local confirmation.",
-    "new": true
+    "new": true,
+    "evidence": [
+      {
+        "url": "https://su.edu.ph/board-of-trustees-re-affirms-position-of-silliman-university-on-reclamation/",
+        "label": "Silliman University statement",
+        "summary": "Names the four established Dumaguete marine protected areas; habitat includes coral reefs, seagrass and sediment.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
+        "label": "2021 provincial protected-area list",
+        "summary": "Officially named in the provincial reclamation-free zone list.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.pna.gov.ph/articles/1207011",
+        "label": "City reef restoration program",
+        "summary": "The 2023 report identifies this reserve as a later program site.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-193",
     "name": "Mangnao Marine Sanctuary",
     "area": "Dumaguete & Bacong",
     "town": "Dumaguete",
-    "note": "Named protected area in provincial list; habitat and recreational access need checking.",
+    "note": "Established Dumaguete protected area; included in a city-wide reef restoration program. Precise current natural coral coverage and visitor access are not confirmed.",
     "source": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
     "access": "Confirm entry and local rules",
     "depth": "Unknown",
@@ -4697,11 +4878,34 @@
     "lon": null,
     "coral": null,
     "coral_year": null,
-    "focus": "Survey needed",
+    "focus": "Marine reserve / habitat unverified",
     "kind": "Marine reserve",
     "coord_source": "",
     "caveat": "Current coral condition and access need local confirmation.",
-    "new": true
+    "new": true,
+    "evidence": [
+      {
+        "url": "https://su.edu.ph/board-of-trustees-re-affirms-position-of-silliman-university-on-reclamation/",
+        "label": "Silliman University statement",
+        "summary": "Names the four established Dumaguete marine protected areas; habitat includes coral reefs, seagrass and sediment.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
+        "label": "2021 provincial protected-area list",
+        "summary": "Officially named in the provincial reclamation-free zone list.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.pna.gov.ph/articles/1207011",
+        "label": "City reef restoration program",
+        "summary": "The 2023 report identifies this reserve as a later program site.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-194",
@@ -4807,6 +5011,13 @@
         "label": "Amlan marine sanctuaries",
         "summary": "Video title names Tandayag and Takot Diot.",
         "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.facebook.com/tourismamlannew/videos/dive-into-tandayag-marine-sanctuary-nestled-in-the-breathtaking-tanon-strait-pro/796946993291576/",
+        "label": "Amlan tourism underwater video",
+        "summary": "Tourism office promotes the sanctuary with underwater imagery.",
+        "kind": "Facebook search result",
         "reviewed_at": "2026-12-09"
       }
     ]
@@ -5230,10 +5441,10 @@
   },
   {
     "id": "dec-219",
-    "name": "Sto. Niño Hidden Marine Sanctuary",
+    "name": "Sto. Niño / Ayuquitan Hidden Treasure Marine Sanctuary",
     "area": "North of Dumaguete",
     "town": "San Jose",
-    "note": "Municipal tourism lists diving at the sanctuary.",
+    "note": "Sto. Niño / Ayuquitan Hidden Treasure Marine Sanctuary: municipal and local conservation sources describe a snorkeling and diving destination; exact GPS still unverified.",
     "source": "https://lgusanjosenegor.gov.ph/tourism/",
     "access": "Confirm entry and local rules",
     "depth": "Unknown",
@@ -5245,7 +5456,30 @@
     "kind": "Reef candidate",
     "coord_source": "",
     "caveat": "Current coral condition and access need local confirmation.",
-    "new": true
+    "new": true,
+    "evidence": [
+      {
+        "url": "https://metropost-online.com/san-jose-opens-new-dive-snorkeling-site/",
+        "label": "Hidden Treasure opening",
+        "summary": "Local report announces the new snorkeling and diving destination.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.facebook.com/NegrosOrientalTourismBoard/posts/look-kudos-to-the-municipality-of-san-jose-for-unveiling-a-new-underwater-gemthe/122255125352120364/",
+        "label": "Ayuquitan Hidden Treasure",
+        "summary": "Tourism board identifies the new sanctuary.",
+        "kind": "Facebook search result",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.facebook.com/MarineConservationPhilippines/posts/last-tuesday-april-28-a-new-treasure-was-opened-to-the-public-not-to-be-taken-bu/1393445459486898/",
+        "label": "MCP visit after opening",
+        "summary": "Conservation group reports a visit after public opening.",
+        "kind": "Facebook search result",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-220",
@@ -5330,7 +5564,16 @@
     "kind": "Marine reserve",
     "coord_source": "Historical marine reserve directory; approximate reserve location, not entry point",
     "caveat": "Current coral condition and access need local confirmation.",
-    "new": true
+    "new": true,
+    "evidence": [
+      {
+        "url": "https://facebook.com/MarineConservationPhilippines/videos/since-becoming-a-marine-protected-area-mpa-in-2006-basak-has-been-a-symbol-of-wh/1328318788164111",
+        "label": "MCP Basak video",
+        "summary": "Conservation team praises Basak reef habitat and fish diversity.",
+        "kind": "Facebook search result",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-224",
@@ -5349,7 +5592,16 @@
     "kind": "Marine reserve",
     "coord_source": "Historical marine reserve directory; approximate reserve location, not entry point",
     "caveat": "Current coral condition and access need local confirmation.",
-    "new": true
+    "new": true,
+    "evidence": [
+      {
+        "url": "https://marineconservationphilippines.org/exploring-basays-coastline",
+        "label": "Basay underwater exploration",
+        "summary": "MCP describes helping document local reef habitat in Basay.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-225",
@@ -6272,6 +6524,1208 @@
         "label": "Himampangon snorkeling",
         "summary": "Named snorkel location in Manjuyod.",
         "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-295",
+    "name": "Lakawon Island snorkeling candidate",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Cadiz Viejo, Cadiz",
+    "note": "Travel guide describes snorkeling around the island; extent and quality of natural coral not established.",
+    "source": "https://escapenormal.com/things-to-do-in-lakawon-island",
+    "focus": "Snorkeling candidate / reef unverified",
+    "kind": "Access candidate",
+    "access": "Boat to resort island; confirm current snorkeling zones",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://escapenormal.com/things-to-do-in-lakawon-island",
+        "label": "Primary source",
+        "summary": "Travel guide describes snorkeling around the island; extent and quality of natural coral not established.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-263",
+    "name": "Piapi Marine Reserve / Escaño Beach reef",
+    "area": "Dumaguete & Bacong",
+    "town": "Piapi, Dumaguete",
+    "note": "MetroPost reported council approval of a 3.65-hectare marine reserve about 200 m offshore in December 2024. A 2021 news report documents local divers at Escaño Beach and coral habitat.",
+    "source": "https://metropost-online.com/city-council-approves-piapi-marine-reserve",
+    "focus": "Natural coral reef",
+    "kind": "Marine reserve",
+    "access": "Confirm zoning and permitted entry; avoid port and boat traffic",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Newer reserve, distinct from the four historically established Dumaguete MPAs; exact boundary and current coral conditions need verification.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://metropost-online.com/city-council-approves-piapi-marine-reserve",
+        "label": "Primary source",
+        "summary": "MetroPost reported council approval of a 3.65-hectare marine reserve about 200 m offshore in December 2024. A 2021 news report documents local divers at Escaño Beach and coral habitat.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.pna.gov.ph/articles/1154221",
+        "label": "Escaño Beach dive report",
+        "summary": "2021 report documents coral reef and a group dive near Dagsaan in Piapi.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-291",
+    "name": "Macahulom / Maca Reef",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Sagay City",
+    "note": "Named coral reef within Sagay Marine Reserve; exact permitted visitor access unverified.",
+    "source": "https://lawphil.net/statutes/repacts/ra2001/ra_9106_2001.html",
+    "focus": "Natural reef candidate",
+    "kind": "Marine reserve subarea",
+    "access": "Ask Sagay marine reserve managers about permitted boat access",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://lawphil.net/statutes/repacts/ra2001/ra_9106_2001.html",
+        "label": "Primary source",
+        "summary": "Named coral reef within Sagay Marine Reserve; exact permitted visitor access unverified.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-286",
+    "name": "Campalabo–San Isidro–Tinagisan Reef Complex",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Calatrava",
+    "note": "Named local conservation area recognized in Negros Occidental conservation awards.",
+    "source": "https://digicastnegros.com/negros-occidental-local-conservation-ng-momentum/",
+    "focus": "Natural reef candidate",
+    "kind": "Marine conservation area",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://digicastnegros.com/negros-occidental-local-conservation-ng-momentum/",
+        "label": "Primary source",
+        "summary": "Named local conservation area recognized in Negros Occidental conservation awards.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-283",
+    "name": "Sipaway Tower",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Sipaway Island, San Carlos",
+    "note": "Named local dive site; coral habitat details need verification.",
+    "source": "https://divebooker.com/philippines-sipaway--eaz17611",
+    "focus": "Reef / underwater terrain",
+    "kind": "Dive site",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://divebooker.com/philippines-sipaway--eaz17611",
+        "label": "Primary source",
+        "summary": "Named local dive site; coral habitat details need verification.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-296",
+    "name": "Hulao-hulao Fish Sanctuary",
+    "area": "Western Negros",
+    "town": "Caliling, Cauayan",
+    "note": "Historical reserve directory identifies coral reef habitat, but older assessments reported poor cover and uncertain functionality.",
+    "source": "https://www.academia.edu/51047613/Directory_of_Marine_Reserves_in_the_Visayas_Philippines",
+    "focus": "Natural reef candidate",
+    "kind": "Historical marine reserve",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.academia.edu/51047613/Directory_of_Marine_Reserves_in_the_Visayas_Philippines",
+        "label": "Primary source",
+        "summary": "Historical reserve directory identifies coral reef habitat, but older assessments reported poor cover and uncertain functionality.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-264",
+    "name": "Broccoli Reef",
+    "area": "North of Dumaguete",
+    "town": "Sibulan / northern Negros dive circuit",
+    "note": "Historical diver report identifies sandy and rocky habitat with coral blocks and numerous soft corals.",
+    "source": "https://www.starfish.ch/dive/Negros.html",
+    "focus": "Natural mixed reef",
+    "kind": "Historical dive site",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Based on dives in 1998–2003. Modern habitat, entry, and exact coordinates remain unknown.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.starfish.ch/dive/Negros.html",
+        "label": "Primary source",
+        "summary": "Historical diver report identifies sandy and rocky habitat with coral blocks and numerous soft corals.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-279",
+    "name": "Sipaway / Refugio Island Marine Reserve",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "San Carlos City",
+    "note": "Two protected reef areas in Ermita and San Juan. A 2024 marine assessment reports relatively high coral cover and fish biomass.",
+    "source": "https://www.pna.gov.ph/articles/1223034",
+    "focus": "Natural coral reef",
+    "kind": "Marine reserve system",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": 10.44214,
+    "lon": 123.422,
+    "coord_source": "Historical marine reserve directory; general reserve point, not entry",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.pna.gov.ph/articles/1223034",
+        "label": "Primary source",
+        "summary": "Two protected reef areas in Ermita and San Juan. A 2024 marine assessment reports relatively high coral cover and fish biomass.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.academia.edu/51047613/Directory_of_Marine_Reserves_in_the_Visayas_Philippines",
+        "label": "Historical reserve directory",
+        "summary": "General Sipaway reserve location and habitat.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-277",
+    "name": "Villareal Lampirong Reserve",
+    "area": "Southern & western Negros",
+    "town": "Bayawan / Basay boundary",
+    "note": "Listed in the provincial MPA network; lampirong (windowpane oyster) reserve. Not evidence of a natural coral garden.",
+    "source": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
+    "focus": "Soft sediment / non-coral reserve",
+    "kind": "Non-coral marine reserve",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Conservation site, not a coral snorkeling recommendation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
+        "label": "Primary source",
+        "summary": "Listed in the provincial MPA network; lampirong (windowpane oyster) reserve. Not evidence of a natural coral garden.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-285",
+    "name": "Turtle Reef (Sipaway)",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Sipaway Island, San Carlos",
+    "note": "Dive directory names Turtle Reef as a sea turtle habitat. Exact location and coral density need checking.",
+    "source": "https://scubago.com/en/explore/destination/sipaway-9751710",
+    "focus": "Reef candidate",
+    "kind": "Dive site",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://scubago.com/en/explore/destination/sipaway-9751710",
+        "label": "Primary source",
+        "summary": "Dive directory names Turtle Reef as a sea turtle habitat. Exact location and coral density need checking.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-293",
+    "name": "Suyac Island surrounding reefs",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Sagay City",
+    "note": "Part of Sagay protected marine system; island is also known for mangroves. Do not assume the tourist mangrove area itself is a coral reef.",
+    "source": "https://lawphil.net/statutes/repacts/ra2001/ra_9106_2001.html",
+    "focus": "Natural reef candidate",
+    "kind": "Marine reserve subarea",
+    "access": "Ask Sagay marine reserve managers about permitted boat access",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://lawphil.net/statutes/repacts/ra2001/ra_9106_2001.html",
+        "label": "Primary source",
+        "summary": "Part of Sagay protected marine system; island is also known for mangroves. Do not assume the tourist mangrove area itself is a coral reef.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-290",
+    "name": "Panal Reef",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Sagay City",
+    "note": "Named coral reef within Sagay Marine Reserve; local travel guide reports regulated reef trips.",
+    "source": "https://lawphil.net/statutes/repacts/ra2001/ra_9106_2001.html",
+    "focus": "Natural reef candidate",
+    "kind": "Marine reserve subarea",
+    "access": "Ask Sagay marine reserve managers about permitted boat access",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://lawphil.net/statutes/repacts/ra2001/ra_9106_2001.html",
+        "label": "Primary source",
+        "summary": "Named coral reef within Sagay Marine Reserve; local travel guide reports regulated reef trips.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-284",
+    "name": "Sipaway Wall",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Sipaway Island, San Carlos",
+    "note": "Named local wall dive; coral density and exact entry unverified.",
+    "source": "https://divebooker.com/philippines-sipaway--eaz17611",
+    "focus": "Reef / underwater terrain",
+    "kind": "Dive site",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://divebooker.com/philippines-sipaway--eaz17611",
+        "label": "Primary source",
+        "summary": "Named local wall dive; coral density and exact entry unverified.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-294",
+    "name": "Matabas Island surrounding reefs",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Sagay City",
+    "note": "Island and surrounding reefs are named in the Sagay Marine Reserve law.",
+    "source": "https://lawphil.net/statutes/repacts/ra2001/ra_9106_2001.html",
+    "focus": "Natural reef candidate",
+    "kind": "Marine reserve subarea",
+    "access": "Ask Sagay marine reserve managers about permitted boat access",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://lawphil.net/statutes/repacts/ra2001/ra_9106_2001.html",
+        "label": "Primary source",
+        "summary": "Island and surrounding reefs are named in the Sagay Marine Reserve law.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-289",
+    "name": "Carbin Reef",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Sagay City",
+    "note": "Offshore sandbar and extensive coral reef, documented snorkeling site and marine sanctuary. Recent visitor post recommends snorkeling.",
+    "source": "https://www.rappler.com/moveph/25703-diversity-sagay-marine-sanctuary/",
+    "focus": "Natural coral reef",
+    "kind": "Marine sanctuary",
+    "access": "Arrange regulated boat visit with Sagay tourism",
+    "depth": "Unknown",
+    "lat": 10.9781,
+    "lon": 123.4648,
+    "coord_source": "Published approximate sandbar location, not underwater entry",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.rappler.com/moveph/25703-diversity-sagay-marine-sanctuary/",
+        "label": "Primary source",
+        "summary": "Offshore sandbar and extensive coral reef, documented snorkeling site and marine sanctuary. Recent visitor post recommends snorkeling.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=1jbYFSvWTgk",
+        "label": "Carbin snorkeling video",
+        "summary": "Video listing describes coral garden and giant clams.",
+        "kind": "YouTube listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.tiktok.com/@jemsgems__/video/7565720656633957640",
+        "label": "Carbin snorkeling visitor",
+        "summary": "October 2025 caption names Carbin Reef as a snorkeling location.",
+        "kind": "TikTok caption",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.realjourneytravels.com/places/carbin-reef/",
+        "label": "Approximate Carbin location",
+        "summary": "Published approximate sandbar coordinates.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-288",
+    "name": "Sagay Marine Reserve",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Sagay City",
+    "note": "Large protected marine system containing Carbin, Panal, Macahulom and island fringing reefs; not a separate dive entry.",
+    "source": "https://lawphil.net/statutes/repacts/ra2001/ra_9106_2001.html",
+    "focus": "Natural reef / reserve system",
+    "kind": "Marine reserve system",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": 11.016389,
+    "lon": 123.483333,
+    "coord_source": "Republic Act 9106 general reserve reference; not a reef entry",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://lawphil.net/statutes/repacts/ra2001/ra_9106_2001.html",
+        "label": "Primary source",
+        "summary": "Large protected marine system containing Carbin, Panal, Macahulom and island fringing reefs; not a separate dive entry.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-267",
+    "name": "Dive Sibulan historical house reef",
+    "area": "North of Dumaguete",
+    "town": "Sibulan / northern Negros dive circuit",
+    "note": "Historical diver report describes seagrass, coral blocks and sand, particularly good for night diving; operator status unknown.",
+    "source": "https://www.starfish.ch/dive/Negros.html",
+    "focus": "Mixed reef / macro",
+    "kind": "Historical dive site",
+    "access": "Confirm access and local rules",
+    "depth": "0–20 m",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Based on dives in 1998–2003. Modern habitat, entry, and exact coordinates remain unknown.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.starfish.ch/dive/Negros.html",
+        "label": "Primary source",
+        "summary": "Historical diver report describes seagrass, coral blocks and sand, particularly good for night diving; operator status unknown.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-272",
+    "name": "South Lipayo Marine Sanctuary",
+    "area": "Dauin / North Negros",
+    "town": "Lipayo, Dauin",
+    "note": "Listed separately in the 2021 provincial MPA list. Likely close to the Luca / Pura Vida reef system, so boundaries may overlap.",
+    "source": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
+    "focus": "Natural coral reef",
+    "kind": "Marine reserve",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": 9.19113,
+    "lon": 123.27294,
+    "coord_source": "Historical marine reserve directory; approximate reserve location",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Historic reserve point, not a verified shore entry. May overlap neighboring dive-site names.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
+        "label": "Primary source",
+        "summary": "Listed separately in the 2021 provincial MPA list. Likely close to the Luca / Pura Vida reef system, so boundaries may overlap.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.academia.edu/51047613/Directory_of_Marine_Reserves_in_the_Visayas_Philippines",
+        "label": "Historical reserve directory",
+        "summary": "Lists South Lipayo and reserve coordinate.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-270",
+    "name": "Vallehermoso exploratory coral reef zone",
+    "area": "North of Dumaguete",
+    "town": "Vallehermoso",
+    "note": "A 2023 Philippine News Agency report documents a three-day dive survey of previously little-known reefs. This is a regional lead, not a single pinpointed dive site.",
+    "source": "https://www.pna.gov.ph/articles/1207501",
+    "focus": "Natural coral reef candidate",
+    "kind": "Exploratory reef zone",
+    "access": "Contact municipal tourism or a local dive operator",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.pna.gov.ph/articles/1207501",
+        "label": "Primary source",
+        "summary": "A 2023 Philippine News Agency report documents a three-day dive survey of previously little-known reefs. This is a regional lead, not a single pinpointed dive site.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-266",
+    "name": "Calong I–III",
+    "area": "North of Dumaguete",
+    "town": "Sibulan / northern Negros dive circuit",
+    "note": "Historical guide describes three reef sites with sandy areas, gorgonians, sponges and soft corals. Exact locations are unverified.",
+    "source": "https://www.starfish.ch/dive/Negros.html",
+    "focus": "Natural mixed reef",
+    "kind": "Historical dive site",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Based on dives in 1998–2003. Modern habitat, entry, and exact coordinates remain unknown.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.starfish.ch/dive/Negros.html",
+        "label": "Primary source",
+        "summary": "Historical guide describes three reef sites with sandy areas, gorgonians, sponges and soft corals. Exact locations are unverified.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-280",
+    "name": "St. John Reef Marine Protected Area",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "San Juan, Sipaway, San Carlos",
+    "note": "Named protected reef monitored by the city and marine researchers; 2026 agreement strengthens protection and management.",
+    "source": "https://www.pna.gov.ph/article/negros-city-links-with-agencies-to-boost-protection-of-island-mpas",
+    "focus": "Natural coral reef",
+    "kind": "Marine reserve",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.pna.gov.ph/article/negros-city-links-with-agencies-to-boost-protection-of-island-mpas",
+        "label": "Primary source",
+        "summary": "Named protected reef monitored by the city and marine researchers; 2026 agreement strengthens protection and management.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-282",
+    "name": "Camote Sunken Island",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Sipaway Island, San Carlos",
+    "note": "Named offshore dive site; depth, coordinates and access need verification.",
+    "source": "https://divebooker.com/philippines-sipaway--eaz17611",
+    "focus": "Reef / underwater terrain",
+    "kind": "Dive site",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://divebooker.com/philippines-sipaway--eaz17611",
+        "label": "Primary source",
+        "summary": "Named offshore dive site; depth, coordinates and access need verification.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-287",
+    "name": "Toboso surveyed coastal reefs",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Toboso",
+    "note": "2016–2017 marine biodiversity surveys documented reef habitat, including heavily degraded and deeper reef sections. This is a broad historical survey zone, not a verified entry.",
+    "source": "https://conservationdiver.com/2017/07/13/conservation-diver-in-toboso-philippines/",
+    "focus": "Natural reef candidate",
+    "kind": "Historical survey zone",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://conservationdiver.com/2017/07/13/conservation-diver-in-toboso-philippines/",
+        "label": "Primary source",
+        "summary": "2016–2017 marine biodiversity surveys documented reef habitat, including heavily degraded and deeper reef sections. This is a broad historical survey zone, not a verified entry.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-265",
+    "name": "Polo I and II",
+    "area": "North of Dumaguete",
+    "town": "Sibulan / northern Negros dive circuit",
+    "note": "Historical diving guide describes two underwater mounds with hard and soft coral, gorgonians and table coral; relationship to Polo reserve needs verification.",
+    "source": "https://www.starfish.ch/dive/Negros.html",
+    "focus": "Natural coral reef",
+    "kind": "Historical dive site",
+    "access": "Confirm access and local rules",
+    "depth": "5–30 m",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Based on dives in 1998–2003. Modern habitat, entry, and exact coordinates remain unknown.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.starfish.ch/dive/Negros.html",
+        "label": "Primary source",
+        "summary": "Historical diving guide describes two underwater mounds with hard and soft coral, gorgonians and table coral; relationship to Polo reserve needs verification.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-301",
+    "name": "Bugana Beach & Dive Resort snorkeling access",
+    "area": "Western Negros",
+    "town": "Sipalay",
+    "note": "Visitor post names snorkeling and kayaking at a nearby sanctuary; likely an access point for an existing marine reserve, not a separate reef.",
+    "source": "https://www.tiktok.com/@msrechelle10/video/7509519295182015762",
+    "focus": "Access candidate",
+    "kind": "Access point",
+    "access": "Resort access; confirm specific sanctuary and fees",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.tiktok.com/@msrechelle10/video/7509519295182015762",
+        "label": "Primary source",
+        "summary": "Visitor post names snorkeling and kayaking at a nearby sanctuary; likely an access point for an existing marine reserve, not a separate reef.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-300",
+    "name": "Agutayan Island reef diving candidate",
+    "area": "Western Negros",
+    "town": "Off southwest Negros — exact locality unverified",
+    "note": "Historical dive guide describes island dive trips with canyons, caves and drop-offs. Verify exact island and locality before visiting.",
+    "source": "https://www.starfish.ch/dive/Negros.html",
+    "focus": "Reef / underwater terrain",
+    "kind": "Historical dive candidate",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.starfish.ch/dive/Negros.html",
+        "label": "Primary source",
+        "summary": "Historical dive guide describes island dive trips with canyons, caves and drop-offs. Verify exact island and locality before visiting.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-298",
+    "name": "Daug Marine Reserve and Sanctuary",
+    "area": "Western Negros",
+    "town": "Hinoba-an",
+    "note": "Named local conservation area in provincial conservation award reporting. Confirm reef habitat, zoning and overlap with existing dive sites.",
+    "source": "https://digicastnegros.com/negros-occidental-local-conservation-ng-momentum/",
+    "focus": "Natural reef candidate",
+    "kind": "Marine reserve",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://digicastnegros.com/negros-occidental-local-conservation-ng-momentum/",
+        "label": "Primary source",
+        "summary": "Named local conservation area in provincial conservation award reporting. Confirm reef habitat, zoning and overlap with existing dive sites.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-269",
+    "name": "Luca Marine Reserve proposal (Tanjay)",
+    "area": "North of Dumaguete",
+    "town": "Tanjay",
+    "note": "MCP identifies a proposed Luca Marine Reserve in Tanjay, distinct from Luca Sanctuary in Dauin. Do not assume designation or recreational access.",
+    "source": "https://marineconservationphilippines.org/achievements/",
+    "focus": "Reef candidate",
+    "kind": "Proposed marine reserve",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://marineconservationphilippines.org/achievements/",
+        "label": "Primary source",
+        "summary": "MCP identifies a proposed Luca Marine Reserve in Tanjay, distinct from Luca Sanctuary in Dauin. Do not assume designation or recreational access.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-276",
+    "name": "Pagatban Lampirong Reserve",
+    "area": "Southern & western Negros",
+    "town": "Bayawan",
+    "note": "Listed in the provincial MPA network; lampirong (windowpane oyster) reserve. Not evidence of a natural coral garden.",
+    "source": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
+    "focus": "Soft sediment / non-coral reserve",
+    "kind": "Non-coral marine reserve",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": 9.37383,
+    "lon": 122.72797,
+    "coord_source": "Historical marine reserve directory; approximate reserve location",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Conservation site, not a coral snorkeling recommendation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
+        "label": "Primary source",
+        "summary": "Listed in the provincial MPA network; lampirong (windowpane oyster) reserve. Not evidence of a natural coral garden.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-281",
+    "name": "Camotes Reef Marine Protected Area",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Ermita, Sipaway, San Carlos",
+    "note": "Named protected reef monitored by the city and marine researchers; 2026 agreement strengthens protection and management.",
+    "source": "https://www.pna.gov.ph/article/negros-city-links-with-agencies-to-boost-protection-of-island-mpas",
+    "focus": "Natural coral reef",
+    "kind": "Marine reserve",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.pna.gov.ph/article/negros-city-links-with-agencies-to-boost-protection-of-island-mpas",
+        "label": "Primary source",
+        "summary": "Named protected reef monitored by the city and marine researchers; 2026 agreement strengthens protection and management.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-278",
+    "name": "Kawayan Holiday Resort house reef",
+    "area": "Siquijor",
+    "town": "San Juan",
+    "note": "Resort describes a protected house reef reached via steps directly to the sea and snorkeling for guests. Independent reef-density assessment is unavailable.",
+    "source": "https://www.kawayanholidayresort.com/snorkeling/",
+    "focus": "Natural reef / house reef",
+    "kind": "House reef",
+    "access": "Private resort; confirm day visitor access and entry",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.kawayanholidayresort.com/snorkeling/",
+        "label": "Primary source",
+        "summary": "Resort describes a protected house reef reached via steps directly to the sea and snorkeling for guests. Independent reef-density assessment is unavailable.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-271",
+    "name": "North Lipayo Marine Reserve",
+    "area": "Dauin / North Negros",
+    "town": "Lipayo, Dauin",
+    "note": "Listed in the provincial MPA network and historical reserve directory. Older directory coordinate conflicts with the stated municipality; deliberately left unpinned.",
+    "source": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
+    "focus": "Natural coral reef",
+    "kind": "Marine reserve",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
+        "label": "Primary source",
+        "summary": "Listed in the provincial MPA network and historical reserve directory. Older directory coordinate conflicts with the stated municipality; deliberately left unpinned.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-302",
+    "name": "La Torre dive site",
+    "area": "Dauin / North Negros",
+    "town": "Dauin",
+    "note": "2023 dive video lists La Torre among southern Dauin muck sites. Coral garden quality not confirmed.",
+    "source": "https://www.youtube.com/watch?v=CK7w3xtbwxE",
+    "focus": "Macro / muck",
+    "kind": "Dive site",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=CK7w3xtbwxE",
+        "label": "Primary source",
+        "summary": "2023 dive video lists La Torre among southern Dauin muck sites. Coral garden quality not confirmed.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-297",
+    "name": "Sangke Marine Reserve and Sanctuary",
+    "area": "Western Negros",
+    "town": "Hinoba-an",
+    "note": "Named local conservation area in provincial conservation award reporting. Confirm reef habitat, zoning and overlap with existing dive sites.",
+    "source": "https://digicastnegros.com/negros-occidental-local-conservation-ng-momentum/",
+    "focus": "Natural reef candidate",
+    "kind": "Marine reserve",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://digicastnegros.com/negros-occidental-local-conservation-ng-momentum/",
+        "label": "Primary source",
+        "summary": "Named local conservation area in provincial conservation award reporting. Confirm reef habitat, zoning and overlap with existing dive sites.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-299",
+    "name": "Campomanes–Ballo Marine Reserve and Sanctuary",
+    "area": "Western Negros",
+    "town": "Sipalay",
+    "note": "Named local conservation area in provincial conservation award reporting. Confirm reef habitat, zoning and overlap with existing dive sites.",
+    "source": "https://digicastnegros.com/negros-occidental-local-conservation-ng-momentum/",
+    "focus": "Natural reef candidate",
+    "kind": "Marine reserve",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://digicastnegros.com/negros-occidental-local-conservation-ng-momentum/",
+        "label": "Primary source",
+        "summary": "Named local conservation area in provincial conservation award reporting. Confirm reef habitat, zoning and overlap with existing dive sites.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-292",
+    "name": "Molocaboc fringing reefs",
+    "area": "Northern & eastern Negros Occidental",
+    "town": "Sagay City",
+    "note": "Named fringing reefs around Molocaboc and Molocaboc Diut islands; local conservation rules apply.",
+    "source": "https://lawphil.net/statutes/repacts/ra2001/ra_9106_2001.html",
+    "focus": "Natural reef candidate",
+    "kind": "Marine reserve subarea",
+    "access": "Ask Sagay marine reserve managers about permitted boat access",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://lawphil.net/statutes/repacts/ra2001/ra_9106_2001.html",
+        "label": "Primary source",
+        "summary": "Named fringing reefs around Molocaboc and Molocaboc Diut islands; local conservation rules apply.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-268",
+    "name": "Tayabas Reef Marine Sanctuary",
+    "area": "North of Dumaguete",
+    "town": "Tanjay",
+    "note": "MCP identifies Tayabas as an assessed marine sanctuary; 2026 city agriculture post reports continued protection efforts.",
+    "source": "https://marineconservationphilippines.org/achievements/",
+    "focus": "Natural reef candidate",
+    "kind": "Marine reserve",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://marineconservationphilippines.org/achievements/",
+        "label": "Primary source",
+        "summary": "MCP identifies Tayabas as an assessed marine sanctuary; 2026 city agriculture post reports continued protection efforts.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-273",
+    "name": "Bangcolutan / Bangcolotan reef",
+    "area": "Zamboanguita",
+    "town": "Zamboanguita",
+    "note": "MCP ecological survey report names Bangcolutan; its achievements page records removal of ghost nets at Bangcolotan.",
+    "source": "https://marineconservationphilippines.org/articles/technical-report-on-the-participatory-ecological-surveys-of-selected-mpas-in-zamboanguita/",
+    "focus": "Natural reef candidate",
+    "kind": "Survey site",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://marineconservationphilippines.org/articles/technical-report-on-the-participatory-ecological-surveys-of-selected-mpas-in-zamboanguita/",
+        "label": "Primary source",
+        "summary": "MCP ecological survey report names Bangcolutan; its achievements page records removal of ghost nets at Bangcolotan.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-275",
+    "name": "Malabugas Lampirong Marine Reserve",
+    "area": "Southern & western Negros",
+    "town": "Bayawan",
+    "note": "Listed in the provincial MPA network; lampirong (windowpane oyster) reserve. Not evidence of a natural coral garden.",
+    "source": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
+    "focus": "Soft sediment / non-coral reserve",
+    "kind": "Non-coral marine reserve",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Conservation site, not a coral snorkeling recommendation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
+        "label": "Primary source",
+        "summary": "Listed in the provincial MPA network; lampirong (windowpane oyster) reserve. Not evidence of a natural coral garden.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "coast-274",
+    "name": "Wild Reef Beach & Dive Resort access candidate",
+    "area": "Zamboanguita",
+    "town": "Dauin–Zamboanguita coast",
+    "note": "Public resort listing advertises scuba and snorkeling tours. Whether a distinct accessible house reef exists needs confirmation.",
+    "source": "https://facebook.com/profile.php?id=100070229470407",
+    "focus": "Access candidate / reef unverified",
+    "kind": "Access candidate",
+    "access": "Confirm access and local rules",
+    "depth": "Unknown",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "coral": null,
+    "coral_year": null,
+    "caveat": "Current reef condition, precise entry and access require local confirmation.",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://facebook.com/profile.php?id=100070229470407",
+        "label": "Primary source",
+        "summary": "Public resort listing advertises scuba and snorkeling tours. Whether a distinct accessible house reef exists needs confirmation.",
+        "kind": "Published source",
         "reviewed_at": "2026-12-09"
       }
     ]

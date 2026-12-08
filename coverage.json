@@ -1,0 +1,90 @@
+[
+  {
+    "region": "Negros Oriental — south & southeast",
+    "municipalities": [
+      "Basay",
+      "Bayawan",
+      "Santa Catalina",
+      "Siaton",
+      "Zamboanguita",
+      "Dauin",
+      "Bacong",
+      "Dumaguete",
+      "Sibulan"
+    ],
+    "note": "Substantial named site coverage; southern and coastal barangays still need GPS and recent underwater evidence."
+  },
+  {
+    "region": "Negros Oriental — north",
+    "municipalities": [
+      "San Jose",
+      "Amlan",
+      "Tanjay",
+      "Bais",
+      "Manjuyod",
+      "Bindoy",
+      "Ayungon",
+      "Tayasan",
+      "Jimalalud",
+      "La Libertad",
+      "Guihulngan",
+      "Vallehermoso"
+    ],
+    "note": "Named sites in most municipalities. Jimalalud has no new confirmed named reef from these searches; Vallehermoso has survey-level evidence only."
+  },
+  {
+    "region": "Negros Occidental — northeast",
+    "municipalities": [
+      "San Carlos",
+      "Calatrava",
+      "Toboso",
+      "Escalante",
+      "Sagay",
+      "Cadiz",
+      "Manapla"
+    ],
+    "note": "Sipaway, Calatrava, Toboso, Sagay and Cadiz have candidate or named sites. Escalante and Manapla require more local research."
+  },
+  {
+    "region": "Negros Occidental — west and northwest",
+    "municipalities": [
+      "Victorias",
+      "E.B. Magalona",
+      "Silay",
+      "Talisay",
+      "Bacolod",
+      "Bago",
+      "Pulupandan",
+      "Valladolid",
+      "San Enrique",
+      "Pontevedra",
+      "Hinigaran",
+      "Binalbagan",
+      "Himamaylan",
+      "Kabankalan",
+      "Ilog"
+    ],
+    "note": "Regional searches mostly identify coastal wetlands, mangroves and fisheries rather than documented coral snorkeling spots. No reef pins invented."
+  },
+  {
+    "region": "Negros Occidental — southwest",
+    "municipalities": [
+      "Cauayan",
+      "Sipalay",
+      "Hinoba-an"
+    ],
+    "note": "Many named dive sites and protected areas; remaining GPS and visitor-evidence gaps."
+  },
+  {
+    "region": "Siquijor",
+    "municipalities": [
+      "Siquijor",
+      "San Juan",
+      "Lazi",
+      "Maria",
+      "Enrique Villanueva",
+      "Larena"
+    ],
+    "note": "Island-wide sites and social evidence; lesser-known access points need local checks."
+  }
+]
