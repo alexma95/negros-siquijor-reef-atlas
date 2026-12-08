@@ -267,6 +267,13 @@
         "summary": "Indexed local organization post documents a snorkeling visit.",
         "kind": "Facebook search result",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.facebook.com/pad.ci/posts/the-sea-reminds-us-that-great-things-happen-when-people-come-togetherour-explora/1120558447276462",
+        "label": "Malatapay snorkeling report",
+        "summary": "Publicly indexed group snorkeling report supports shallow recreational use; not a safety guarantee.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -278,9 +285,9 @@
     "region": "Mainland Negros",
     "lat": null,
     "lon": null,
-    "access": "Very easy from the resort cove; ask about day access",
-    "depth": "Shallow cove reef to deeper reef",
-    "note": "MCP measured about 36% hard coral in 2025, the highest of its monitored Siaton sites, with very low bleaching at the time.",
+    "access": "Resort or guided shore dive; ask permission.",
+    "depth": "1–20 m",
+    "note": "Resort and October 2025 monitoring describe a natural irregular shallow reef extending to 20 m. It is outside a designated MPA; confirm access, sea conditions and reef quality.",
     "coral": 34.6,
     "coral_year": 2026,
     "score": 4.6,
@@ -306,6 +313,20 @@
         "label": "Kookoo’s Nest shore snorkeling",
         "summary": "Second named video listing.",
         "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://kookoosnest.com.ph/",
+        "label": "Resort reef access",
+        "summary": "Resort describes coral reefs around its peninsula and a dive shop.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://marineconservationphilippines.org/wp-content/uploads/2025/10/siaton-report-oct2025.pdf",
+        "label": "2025 reef monitoring",
+        "summary": "Survey summary describes irregular shallow reef from 1 to 20 m and identifies the site as a non-MPA comparison reef.",
+        "kind": "Published source",
         "reviewed_at": "2026-12-09"
       }
     ]
@@ -1114,6 +1135,13 @@
         "label": "Nonoc 72 steps",
         "summary": "Uploader describes corals and marine animals near the 72 steps.",
         "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://padi.com/dive-site/philippines/nonoc-sanctuary",
+        "label": "PADI Nonoc location",
+        "summary": "PADI publishes a dive site point and describes the sanctuary.",
+        "kind": "Published source",
         "reviewed_at": "2026-12-09"
       }
     ]
@@ -2961,6 +2989,13 @@
         "summary": "Uploader identifies the small DuCoMi pier.",
         "kind": "Video listing",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://divejourney.io/dive-spots/philippines-ducomi",
+        "label": "DuCoMi dive description",
+        "summary": "Guide identifies concrete pilings, coral growth, debris and macro life. Not a natural coral garden.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -3336,6 +3371,20 @@
         "label": "Mantalip visitor report",
         "summary": "Indexed visitor discussion describes offshore snorkeling.",
         "kind": "Facebook search result",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://enroutenegros.wordpress.com/2016/04/07/mantalip-reef-bindoynegros-oriental/",
+        "label": "Independent Mantalip visitor report",
+        "summary": "Visitor describes attractive reef scenery and snorkeling; historical report.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.facebook.com/reefwanderers/posts/-mantalip-reef-bindoy-negros-orientalthe-town-of-bindoy-in-negros-oriental-has-a/643780949440032/",
+        "label": "Mantalip offshore reserve report",
+        "summary": "Public post describes the reserve as a snorkeling and diving destination.",
+        "kind": "Published source",
         "reviewed_at": "2026-12-09"
       }
     ]
@@ -4790,13 +4839,13 @@
     "source": "https://dumaguete.com/negros-oriental-bans-reclamation-projects-in-marine-protected-areas/",
     "access": "Confirm entry and local rules",
     "depth": "Unknown",
-    "lat": null,
-    "lon": null,
+    "lat": 9.3289,
+    "lon": 123.3153,
     "coral": null,
     "coral_year": null,
     "focus": "Mixed natural reef / artificial structures",
     "kind": "Marine reserve",
-    "coord_source": "",
+    "coord_source": "Published approximate site location; not a verified entry point",
     "caveat": "Current coral condition and access need local confirmation.",
     "new": true,
     "evidence": [
@@ -4818,6 +4867,13 @@
         "url": "https://www.pna.gov.ph/articles/1207011",
         "label": "Bantayan reef dome deployment",
         "summary": "2023 article records reserve expansion and artificial reef project.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://mapcarta.com/N3707450784",
+        "label": "Bantayan map location",
+        "summary": "OpenStreetMap nature reserve point; not a surveyed boundary.",
         "kind": "Published source",
         "reviewed_at": "2026-12-09"
       }
@@ -5478,6 +5534,13 @@
         "summary": "Conservation group reports a visit after public opening.",
         "kind": "Facebook search result",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://lgusanjosenegor.gov.ph/tourism/",
+        "label": "San Jose tourism listing",
+        "summary": "Municipality identifies coastal habitats and local tourism sites.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -5498,7 +5561,16 @@
     "kind": "Reef candidate",
     "coord_source": "",
     "caveat": "Active ferry and port areas may be hazardous and restricted. Confirm designated safe entry.",
-    "new": true
+    "new": true,
+    "evidence": [
+      {
+        "url": "https://reddit.com/r/freedivingph/comments/1crw8vw/free_diving_spot",
+        "label": "Freediving recommendation",
+        "summary": "Community discussion names Tampi Port. This does not establish safe or permitted entry.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-221",
@@ -7435,6 +7507,13 @@
         "url": "https://www.pna.gov.ph/article/negros-city-links-with-agencies-to-boost-protection-of-island-mpas",
         "label": "Primary source",
         "summary": "Named protected reef monitored by the city and marine researchers; 2026 agreement strengthens protection and management.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://divernet.com/world-dives/asia/sipaway-thresher-shark-diving-philippines",
+        "label": "Camote Reef dive report",
+        "summary": "Independent diver describes the reef edge; wildlife sightings vary.",
         "kind": "Published source",
         "reviewed_at": "2026-12-09"
       }
