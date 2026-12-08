@@ -2,7 +2,7 @@
 import argparse,json,sqlite3,pathlib,os
 ROOT=pathlib.Path(__file__).resolve().parent
 DB=ROOT/'private'/'reefs.sqlite3'
-PUBLIC_FIELDS=set('id name area town note source access depth lat lon coral coral_year focus kind coord_source caveat new priority field region score updated additional update_source extraSource'.split())
+PUBLIC_FIELDS=set('id name area town note source access depth lat lon coral coral_year focus kind coord_source caveat new priority field region score updated additional update_source extraSource evidence'.split())
 def connect():
     db=sqlite3.connect(DB)
     db.execute('PRAGMA foreign_keys=ON')

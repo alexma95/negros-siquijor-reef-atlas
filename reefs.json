@@ -89,7 +89,16 @@
     "new": false,
     "coord_source": "Recovered map; exact dive entry not guaranteed",
     "focus": "Original research",
-    "kind": "Marine reef / MPA"
+    "kind": "Marine reef / MPA",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=YjDgjl5t9Sg",
+        "label": "Masaplod North dive video",
+        "summary": "Description confirms shore or boat entry.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-5",
@@ -231,7 +240,23 @@
     "new": false,
     "coord_source": "",
     "focus": "Core reef research",
-    "kind": "Dive site"
+    "kind": "Dive site",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=eMDibXPTLbk",
+        "label": "Kookoo’s Nest snorkeling",
+        "summary": "Named snorkeling footage listing.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=O9VvOhFUvhA",
+        "label": "Kookoo’s Nest shore snorkeling",
+        "summary": "Second named video listing.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-11",
@@ -278,7 +303,16 @@
     "new": false,
     "coord_source": "Recovered map; exact dive entry not guaranteed",
     "focus": "Original research",
-    "kind": "Marine reef / MPA"
+    "kind": "Marine reef / MPA",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=fYvPfIXAdSo",
+        "label": "Tambobo Bay sanctuary dive",
+        "summary": "Video title documents marine sanctuary diving.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-13",
@@ -371,7 +405,30 @@
     "new": false,
     "coord_source": "Recovered map; exact dive entry not guaranteed",
     "focus": "Core reef research",
-    "kind": "Marine reef / MPA"
+    "kind": "Marine reef / MPA",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=NT9rc449mhY",
+        "label": "Apo Island freediving",
+        "summary": "Uploader describes turtles and reefs.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7FFbDNiQCN4",
+        "label": "Apo Island turtles and reef",
+        "summary": "Video listing describes very shallow turtle habitat.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.facebook.com/groups/PADIDiversAroundWorld/posts/1496137571257857/",
+        "label": "Apo Island dive group discussion",
+        "summary": "Publicly indexed discussion of visit duration; not a coral measurement.",
+        "kind": "Facebook discussion",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-17",
@@ -396,7 +453,23 @@
     "focus": "Core reef research",
     "kind": "Marine reef / MPA",
     "field": "Positive firsthand report of the Coco Grove reef.",
-    "priority": 2
+    "priority": 2,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=srYkjflxc0M",
+        "label": "Tubod underwater snorkeling",
+        "summary": "Named snorkeling video.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.reddit.com/r/FreediversPH/comments/1k9ohbx/dumaguete_and_siquijor_dive_spots_suggestions/",
+        "label": "Tubod versus Tulapos",
+        "summary": "April 2025 visitor preferred Tubod when barracudas were absent from Tulapos.",
+        "kind": "Reddit recommendation",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-18",
@@ -513,7 +586,16 @@
     "new": false,
     "coord_source": "PADI dive-site listing",
     "focus": "Core reef research",
-    "kind": "Marine reef / MPA"
+    "kind": "Marine reef / MPA",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=j0EtRZxtokc",
+        "label": "Olang snorkeling",
+        "summary": "Uploader identifies Olang sanctuary and recommends snorkeling.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-23",
@@ -582,7 +664,23 @@
     "new": false,
     "coord_source": "PADI dive-site listing",
     "focus": "Original research",
-    "kind": "Marine reef / MPA"
+    "kind": "Marine reef / MPA",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=G6kLycKJB8E",
+        "label": "Tulapos freediving",
+        "summary": "Video title reports sharks at the sanctuary.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Sm2G0245HD0",
+        "label": "Tulapos barracuda footage",
+        "summary": "Named barracuda video; sightings vary.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-26",
@@ -888,7 +986,23 @@
     "focus": "Core reef research",
     "kind": "Marine reef / MPA",
     "field": "Firsthand visitor favorite; particularly impressive compared with Maite.",
-    "priority": 3
+    "priority": 3,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=j_FlQeEs9Hc",
+        "label": "Sandugan coral reef",
+        "summary": "Uploader identifies protected coral reef.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NTznx6NQ0sc",
+        "label": "Sandugan September 2025",
+        "summary": "Dated sanctuary video listing.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-39",
@@ -911,7 +1025,16 @@
     "new": false,
     "coord_source": "PADI dive-site listing",
     "focus": "Core reef research",
-    "kind": "Marine reef / MPA"
+    "kind": "Marine reef / MPA",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=jbMSYvcJAcA",
+        "label": "Nonoc 72 steps",
+        "summary": "Uploader describes corals and marine animals near the 72 steps.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-40",
@@ -2230,8 +2353,8 @@
     "area": "Siquijor",
     "town": "San Juan",
     "region": "Siquijor",
-    "lat": null,
-    "lon": null,
+    "lat": 9.11687,
+    "lon": 123.54223,
     "access": "Shore",
     "depth": "",
     "note": "Separate operator-listed house reef; check whether it overlaps neighboring reef entries.",
@@ -2239,13 +2362,22 @@
     "coral_year": null,
     "score": null,
     "caveat": "Site name is confirmed by the cited guide, but access, conditions and exact entry should be checked locally.",
-    "source": "https://travel.padi.com/dive-trip/siquijor/boat-dive-in-siquijor-with-bahura-dive-center-75038/",
+    "source": "https://www.padi.com/dive-site/philippines/sea-explorers-siquijor-house-reef/",
     "updated": false,
     "additional": true,
     "new": true,
     "focus": "More sites",
     "kind": "Dive site",
-    "coord_source": ""
+    "coord_source": "PADI site listing; not a verified shore entry",
+    "evidence": [
+      {
+        "url": "https://www.padi.com/dive-site/philippines/sea-explorers-siquijor-house-reef/",
+        "label": "PADI site listing",
+        "summary": "Published site coordinate and coral garden description.",
+        "kind": "Dive operator listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "new-98",
@@ -2590,7 +2722,16 @@
     "new": true,
     "focus": "Coral",
     "kind": "Dive site",
-    "coord_source": ""
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=pS1_flY4Pqk",
+        "label": "Masaplod Sur coral dive",
+        "summary": "Uploader reports coral starting near 8 m beyond grassy slope and mentions artificial tyre reef.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "new-113",
@@ -2636,7 +2777,16 @@
     "new": true,
     "focus": "Macro / pier",
     "kind": "Dive site",
-    "coord_source": ""
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=HlTfty11E5c",
+        "label": "Thalatta house reef dive",
+        "summary": "Video filmed immediately offshore from Thalatta; mixed habitat.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "new-115",
@@ -2705,7 +2855,23 @@
     "new": true,
     "focus": "Pier / artificial habitat",
     "kind": "Dive site",
-    "coord_source": ""
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=1arHWwQNmps",
+        "label": "DuCoMi industrial pier dive",
+        "summary": "Video identifies industrial pier and historical demolition threat.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=WYjfY3pJbZg",
+        "label": "DuCoMi in Bacong",
+        "summary": "Uploader identifies the small DuCoMi pier.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "new-118",
@@ -3051,7 +3217,30 @@
     "focus": "Research reefs",
     "kind": "Research candidate",
     "coord_source": "",
-    "priority": 1
+    "priority": 1,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=fD1FNsXz86c",
+        "label": "Mantalip Reef snorkel video",
+        "summary": "Oceana Philippines expedition snorkel footage listing.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ar1FokUAO8Q",
+        "label": "Mantalip marine life",
+        "summary": "Uploader recommends it for snorkeling and diving.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://bindoy.gov.ph/mantalip-reef-a-gem-of-bindoys-marine-heritage-and-ecotourism/",
+        "label": "Municipal reef profile",
+        "summary": "Official reef profile supports its location and heritage.",
+        "kind": "Municipal source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "new-133",
@@ -4338,7 +4527,37 @@
     "coord_source": "",
     "caveat": "Artificial structure, not a natural coral garden. Avoid overhead structures, boat traffic and diving alone.",
     "new": true,
-    "priority": 2
+    "priority": 2,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=r3QVxa_hwy0",
+        "label": "Bacong Pier scuba video",
+        "summary": "Named site in a 4K diving video.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.instagram.com/zamoravince0/p/CnT740cy2RF/",
+        "label": "Bacong Port Instagram report",
+        "summary": "Freediver describes port as a popular spot; possible change in status, confirm access.",
+        "kind": "Instagram report",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.reddit.com/r/dumaguete/comments/1swvaou/freedive_spots/",
+        "label": "Local freediving discussion",
+        "summary": "April 2026 commenter names Bacong Pier.",
+        "kind": "Reddit recommendation",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=qnWUa5u6UJk",
+        "label": "Old Bacong Port freediving",
+        "summary": "Video description identifies old Bacong Port.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-188",
@@ -4383,7 +4602,7 @@
     "name": "Banilad Marine Sanctuary",
     "area": "Dumaguete & Bacong",
     "town": "Dumaguete",
-    "note": "Recorded fringing reef mixed with seagrass, algae and sand; no current visitor assessment.",
+    "note": "Historic fringing reef plus multiple underwater dive listings and a 2026 local freediving recommendation. Coral gardens reported in Banilad; continuity and recent condition need checking.",
     "source": "https://www.academia.edu/51047613/Directory_of_Marine_Reserves_in_the_Visayas_Philippines",
     "access": "Protected area; ask local managers before entering",
     "depth": "Unknown",
@@ -4395,7 +4614,37 @@
     "kind": "Marine reserve",
     "coord_source": "Historical marine reserve directory; approximate reserve location, not entry point",
     "caveat": "Current coral condition and access need local confirmation.",
-    "new": true
+    "new": true,
+    "evidence": [
+      {
+        "url": "https://www.reddit.com/r/dumaguete/comments/1swvaou/freedive_spots/",
+        "label": "Local freediving discussion",
+        "summary": "April 2026 commenter recommends Banilad sanctuary.",
+        "kind": "Reddit recommendation",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=77MXrN_e92Y",
+        "label": "Banilad underwater coral gardens",
+        "summary": "Video description identifies underwater coral gardens and reclamation concerns.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=u-s3thvv5hw",
+        "label": "Banilad dive #2",
+        "summary": "Dive team describes abundant marine life.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Iuhu0vrAujc",
+        "label": "Banilad Barracuda Alley",
+        "summary": "Video description names an exploratory dive; current access and condition need checking.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-191",
@@ -4509,7 +4758,16 @@
     "kind": "Marine reserve",
     "coord_source": "Historical marine reserve directory; approximate reserve location, not entry point",
     "caveat": "Current coral condition and access need local confirmation.",
-    "new": true
+    "new": true,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=pS1_flY4Pqk",
+        "label": "Masaplod Sur coral dive",
+        "summary": "Video describes reef at around 8 m; part of the site contains artificial structures.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-197",
@@ -4528,7 +4786,30 @@
     "kind": "Marine reserve",
     "coord_source": "Historical marine reserve directory; approximate reserve location, not entry point",
     "caveat": "Current coral condition and access need local confirmation.",
-    "new": true
+    "new": true,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=XpyUj7b-jgY",
+        "label": "Tandayag sanctuary",
+        "summary": "Video description reports clear water and corals.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=c7fNlZIMFm8",
+        "label": "Tandayag freediving",
+        "summary": "Named freediving location.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=O8hLmco0U7I",
+        "label": "Amlan marine sanctuaries",
+        "summary": "Video title names Tandayag and Takot Diot.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-198",
@@ -4547,7 +4828,16 @@
     "kind": "Marine reserve",
     "coord_source": "Historical marine reserve directory; approximate reserve location, not entry point",
     "caveat": "Current coral condition and access need local confirmation.",
-    "new": true
+    "new": true,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=O8hLmco0U7I",
+        "label": "Takot Diot and Tandayag",
+        "summary": "Named marine sanctuaries in Amlan.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-199",
@@ -4623,7 +4913,16 @@
     "kind": "Marine reserve",
     "coord_source": "Historical marine reserve directory; approximate reserve location, not entry point",
     "caveat": "Current coral condition and access need local confirmation.",
-    "new": true
+    "new": true,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=WfSSQ5yeDDU",
+        "label": "Campuyo snorkeling 2015",
+        "summary": "Historical snorkeling video; not proof of current reef quality.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-203",
@@ -4984,7 +5283,16 @@
     "kind": "Marine reserve",
     "coord_source": "Historical marine reserve directory; approximate reserve location, not entry point",
     "caveat": "Current coral condition and access need local confirmation.",
-    "new": true
+    "new": true,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=VAk-ytH29Dc",
+        "label": "Bonbonon Cove Diver",
+        "summary": "Description locates diving and snorkeling in Bonbonon; exact route not given.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-222",
@@ -5098,7 +5406,16 @@
     "kind": "Dive site",
     "coord_source": "",
     "caveat": "Current coral condition and access need local confirmation.",
-    "new": true
+    "new": true,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=VAk-ytH29Dc",
+        "label": "Bonbonon underwater video",
+        "summary": "Regional evidence; precise connection to this house reef is unconfirmed.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-228",
@@ -5457,10 +5774,26 @@
     "focus": "Reef candidate",
     "kind": "Reef candidate",
     "coord_source": "",
-    "caveat": "Current coral condition and access need local confirmation.",
+    "caveat": "A visitor reported storm-related coral damage; compare recent footage rather than assuming older footage reflects current conditions.",
     "new": true,
     "priority": 0,
-    "field": ""
+    "field": "",
+    "evidence": [
+      {
+        "url": "https://www.reddit.com/r/freedivingph/comments/1crw8vw/free_diving_spot/",
+        "label": "Sawang freediving",
+        "summary": "Visitor describes a crack-like feature.",
+        "kind": "Reddit recommendation",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.reddit.com/r/freedivingph/comments/1jky82a/best_dive_spots_in_siquijor/",
+        "label": "Sawang coral damage discussion",
+        "summary": "Visitor recalls good coral before a storm and later damage. Current condition unverified.",
+        "kind": "Reddit report",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-246",
@@ -5545,5 +5878,402 @@
     "new": true,
     "priority": 0,
     "field": ""
+  },
+  {
+    "id": "social-006",
+    "name": "Firefly Cove house reef candidate",
+    "area": "Siquijor",
+    "town": "Siquijor — municipality unverified",
+    "note": "Uploader describes underwater footage taken about 100 feet offshore from the resort. Current business status and precise location remain unknown.",
+    "source": "https://www.youtube.com/watch?v=nlnSkK9SFJk",
+    "focus": "Reef candidate",
+    "access": "Confirm location, resort status and access",
+    "depth": "Unknown",
+    "caveat": "Coral condition and exact entry have not been independently verified.",
+    "kind": "Reef candidate",
+    "lat": null,
+    "lon": null,
+    "coral": null,
+    "coral_year": null,
+    "coord_source": "",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=nlnSkK9SFJk",
+        "label": "Firefly Cove Dive Spot 1",
+        "summary": "Video description identifies footage near resort sundeck.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=zVt7vOxJhEs",
+        "label": "Firefly Cove underwater photography",
+        "summary": "Description says footage taken offshore.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "social-005",
+    "name": "Dumanhog Cubes / White Beach",
+    "area": "Siquijor",
+    "town": "Dumanhog, Siquijor",
+    "note": "Freedivers describe submerged cubes and other structures; distinct attraction near Dumanhog Wall but may share an entry.",
+    "source": "https://www.reddit.com/r/freedivingph/comments/1crw8vw/free_diving_spot/",
+    "focus": "Artificial structure / freediving",
+    "access": "Ask local operator",
+    "depth": "Unknown",
+    "caveat": "Artificial structures are not evidence of continuous natural hard coral.",
+    "kind": "Dive site / structure",
+    "lat": null,
+    "lon": null,
+    "coral": null,
+    "coral_year": null,
+    "coord_source": "",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.reddit.com/r/freedivingph/comments/1crw8vw/free_diving_spot/",
+        "label": "Dumanhog cubes recommendation",
+        "summary": "Freediver names the cubes among Siquijor attractions.",
+        "kind": "Reddit report",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://swakefreedivers.com/dive-sites",
+        "label": "Freedive operator listing",
+        "summary": "Names Dumanhog Cubes.",
+        "kind": "Operator",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "social-004",
+    "name": "La Tortue house reef",
+    "area": "Dauin / North Negros",
+    "town": "Dauin Poblacion District 1",
+    "note": "Operator describes shallow coral habitat, fish and turtles; local snorkeling recommendations support this access point. Part of Poblacion District 1 reef system.",
+    "source": "https://latortuediving.com/diving-sites",
+    "focus": "Mixed natural reef / macro",
+    "access": "Resort beach; confirm permission",
+    "depth": "2–20 m",
+    "caveat": "Coral condition and exact entry have not been independently verified.",
+    "kind": "House reef / access point",
+    "lat": null,
+    "lon": null,
+    "coral": null,
+    "coral_year": null,
+    "coord_source": "",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.reddit.com/r/dumaguete/comments/1r1rw8d/best_beach_to_relax_and_do_some_free_diving/",
+        "label": "Dauin snorkeling recommendation",
+        "summary": "February 2026 local discussion recommends La Tortue.",
+        "kind": "Reddit recommendation",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.reddit.com/r/dumaguete/comments/1puzfw1/what_is_the_best_beach_in_dauin/",
+        "label": "Beach reef recommendation",
+        "summary": "Local commenter reports a reef close to shore.",
+        "kind": "Reddit recommendation",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://latortuediving.com/diving-sites",
+        "label": "Dive center guide",
+        "summary": "Operator gives 2–20 m depth and identifies house reef.",
+        "kind": "Operator",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "social-007",
+    "name": "Harmony Bay / Turtle Cove",
+    "area": "Siquijor",
+    "town": "Tubod, San Juan",
+    "note": "Freediving operator describes coral formations, tunnels and caves; possible overlap with nearby Sawang or Tubod sites.",
+    "source": "https://www.siquijorfreediving.com/fun-diving",
+    "focus": "Natural coral / terrain",
+    "access": "Guided freedive; confirm safe shore entry",
+    "depth": "Unknown",
+    "caveat": "Never enter overhead environments without appropriate training.",
+    "kind": "Reef / access point",
+    "lat": null,
+    "lon": null,
+    "coral": null,
+    "coral_year": null,
+    "coord_source": "",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.siquijorfreediving.com/fun-diving",
+        "label": "Local freedive operator",
+        "summary": "Names Turtle Cove and describes formations; exact reef boundary unverified.",
+        "kind": "Operator",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "social-012",
+    "name": "Nonoc 72 Steps reef entry",
+    "area": "Siquijor",
+    "town": "Nonoc, Larena",
+    "note": "Video describes corals and marine animals at the 72 Steps. Likely access point to Nonoc reef rather than a separate reef.",
+    "source": "https://www.youtube.com/watch?v=jbMSYvcJAcA",
+    "focus": "Natural coral / entry candidate",
+    "access": "Stair entry reported; confirm local conditions",
+    "depth": "Unknown",
+    "caveat": "May overlap Nonoc Sanctuary.",
+    "kind": "Access point",
+    "lat": null,
+    "lon": null,
+    "coral": null,
+    "coral_year": null,
+    "coord_source": "",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=jbMSYvcJAcA",
+        "label": "Nonoc 72 steps",
+        "summary": "Named location and coral report.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "social-008",
+    "name": "Umpas Beach reef",
+    "area": "Siquijor",
+    "town": "Maria",
+    "note": "Local freediving operator lists a secluded beach with access to coral reefs. A promising off-the-beaten-track snorkeling location.",
+    "source": "https://www.siquijorfreediving.com/fun-diving",
+    "focus": "Natural reef candidate",
+    "access": "Guided beach snorkeling; confirm access",
+    "depth": "Unknown",
+    "caveat": "Coral condition and exact entry have not been independently verified.",
+    "kind": "Reef candidate",
+    "lat": null,
+    "lon": null,
+    "coral": null,
+    "coral_year": null,
+    "coord_source": "",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.siquijorfreediving.com/fun-diving",
+        "label": "Umpas beach fun dive",
+        "summary": "Operator specifically identifies hidden reefs in Maria.",
+        "kind": "Operator",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "social-003",
+    "name": "Baki Divers house reef",
+    "area": "Dauin / North Negros",
+    "town": "Masaplod Norte, Dauin",
+    "note": "Local freediver describes abundant marine life on the house reef. Dive resort listing confirms direct shore access. Possible overlap with Masaplod Norte reef.",
+    "source": "https://www.reddit.com/r/dumaguete/comments/1kzvcuz/free_diving_recoos/",
+    "focus": "Mixed reef / macro",
+    "access": "Resort steps; ask permission",
+    "depth": "Unknown",
+    "caveat": "Coral condition and exact entry have not been independently verified.",
+    "kind": "House reef / access point",
+    "lat": null,
+    "lon": null,
+    "coral": null,
+    "coral_year": null,
+    "coord_source": "",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.reddit.com/r/dumaguete/comments/1kzvcuz/free_diving_recoos/",
+        "label": "Freediver house reef recommendation",
+        "summary": "June 2025 visitor recommends Baki for freediving and snorkeling.",
+        "kind": "Reddit recommendation",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://philippinedives.com/listing/baki-divers/",
+        "label": "Baki dive resort listing",
+        "summary": "Confirms Masaplod Norte beachfront and shore-entry house reef.",
+        "kind": "Dive listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "social-011",
+    "name": "Banilad Barracuda Alley",
+    "area": "Dumaguete & Bacong",
+    "town": "Banilad, Dumaguete",
+    "note": "Named exploratory dive within Banilad Marine Sanctuary. Treat as a sub-site, not an independent reef.",
+    "source": "https://www.youtube.com/watch?v=Iuhu0vrAujc",
+    "focus": "Reef / sub-site",
+    "access": "Check sanctuary rules",
+    "depth": "Unknown",
+    "caveat": "Exact position and current access unverified.",
+    "kind": "Dive sub-site",
+    "lat": null,
+    "lon": null,
+    "coral": null,
+    "coral_year": null,
+    "coord_source": "",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=Iuhu0vrAujc",
+        "label": "Banilad Barracuda Alley",
+        "summary": "Dive team identifies named route in the sanctuary.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "social-009",
+    "name": "Kinapuk-an Beach underwater site",
+    "area": "Siquijor",
+    "town": "Siquijor — exact municipality unverified",
+    "note": "Public dive video description names Kinapuk-an Beach. Coral density and precise entry unknown.",
+    "source": "https://www.youtube.com/watch?v=xtRi6du7tb8",
+    "focus": "Dive site candidate",
+    "access": "Confirm location and entry",
+    "depth": "Unknown",
+    "caveat": "Coral condition and exact entry have not been independently verified.",
+    "kind": "Reef candidate",
+    "lat": null,
+    "lon": null,
+    "coral": null,
+    "coral_year": null,
+    "coord_source": "",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=xtRi6du7tb8",
+        "label": "Morning dive at Kinapuk-an",
+        "summary": "Uploader names the beach as a dive location.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "social-002",
+    "name": "Turtle Island, Siaton",
+    "area": "Siaton",
+    "town": "Siaton",
+    "note": "Public video documents snorkeling with fish; distinct from Turtle Island in Cauayan. Coral density is unknown.",
+    "source": "https://www.youtube.com/watch?v=I_PBdDXh9UQ",
+    "focus": "Snorkeling / reef candidate",
+    "access": "Confirm shore or boat access",
+    "depth": "Unknown",
+    "caveat": "Coral condition and exact entry have not been independently verified.",
+    "kind": "Reef candidate",
+    "lat": null,
+    "lon": null,
+    "coral": null,
+    "coral_year": null,
+    "coord_source": "",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=I_PBdDXh9UQ",
+        "label": "Turtle Island snorkeling",
+        "summary": "Uploader describes snorkeling with fish.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.facebook.com/DUMAGUETENOS/posts/par-turtle-island-siaton-a-hidden-gem-near-dumaguete-city-turtle-island-in-siato/707070898184558/",
+        "label": "Local Facebook travel report",
+        "summary": "Names Turtle Island in Siaton; not proof of coral quality.",
+        "kind": "Facebook report",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "social-001",
+    "name": "San Miguel Pier (Bacong) — alias to verify",
+    "area": "Dumaguete & Bacong",
+    "town": "Bacong",
+    "note": "Named scuba dive in video; possibly the same structure as Bacong Jetty or another local pier.",
+    "source": "https://www.youtube.com/watch?v=xK_93LOrXrk",
+    "focus": "Pier / structure",
+    "access": "Permission required; verify whether pier is closed",
+    "depth": "Unknown",
+    "caveat": "Possible duplicate; do not assume access or enter restricted waters.",
+    "kind": "Candidate / alias",
+    "lat": null,
+    "lon": null,
+    "coral": null,
+    "coral_year": null,
+    "coord_source": "",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=xK_93LOrXrk",
+        "label": "San Miguel Pier dive",
+        "summary": "Uploader explicitly names the pier in Bacong.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=1zCixx35pfo",
+        "label": "San Miguel Pier II",
+        "summary": "Description calls the pier closed; location equivalence needs verification.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "social-010",
+    "name": "Himampangon / 200 Steps snorkeling",
+    "area": "North of Dumaguete",
+    "town": "Manjuyod",
+    "note": "A public video names snorkeling at Himampangon. Reef type and current coral coverage are unknown.",
+    "source": "https://www.youtube.com/watch?v=6Z2XkLMGJEg",
+    "focus": "Snorkeling candidate",
+    "access": "Confirm stair access and conditions",
+    "depth": "Unknown",
+    "caveat": "Coral condition and exact entry have not been independently verified.",
+    "kind": "Reef candidate",
+    "lat": null,
+    "lon": null,
+    "coral": null,
+    "coral_year": null,
+    "coord_source": "",
+    "new": true,
+    "priority": 0,
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=6Z2XkLMGJEg",
+        "label": "Himampangon snorkeling",
+        "summary": "Named snorkel location in Manjuyod.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   }
 ]
