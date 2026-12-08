@@ -2,6 +2,7 @@
 import argparse,json,sqlite3,pathlib,os
 ROOT=pathlib.Path(__file__).resolve().parent
 DB=ROOT/'private'/'reefs.sqlite3'
+PUBLIC_FIELDS=set('id name area town note source access depth lat lon coral coral_year focus kind coord_source caveat new priority field region score updated additional update_source extraSource'.split())
 def connect():
     db=sqlite3.connect(DB)
     db.execute('PRAGMA foreign_keys=ON')
@@ -34,7 +35,7 @@ def main():
                 db.execute('INSERT INTO reefs VALUES(?,?) ON CONFLICT(id) DO UPDATE SET record=excluded.record',(r['id'],json.dumps(r,ensure_ascii=False)))
             print('Reviewed records saved.')
         elif args.cmd=='export':
-            rows=[json.loads(r[0]) for r in db.execute('SELECT record FROM reefs ORDER BY rowid')]
+            rows=[{k:v for k,v in json.loads(r[0]).items() if k in PUBLIC_FIELDS} for r in db.execute('SELECT record FROM reefs ORDER BY rowid')]
             out=ROOT/'reefs.json'; tmp=out.with_suffix('.tmp')
             tmp.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
             os.replace(tmp,out)
