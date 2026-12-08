@@ -3,7 +3,8 @@ set -eu
 cd "$(dirname "$0")"
 python3 atlas.py export
 python3 freshwater.py
-git add reefs.json freshwater.json
+python3 media.py
+git add reefs.json freshwater.json media.json
 if ! git diff --cached --quiet; then
   git commit -m "Update reviewed reef records"
   git push origin main
