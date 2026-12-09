@@ -83,6 +83,13 @@
         "summary": "Tourism account explicitly locates the underwater post at Luca Sanctuary.",
         "kind": "Instagram caption",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://padi.com/dive-site/philippines/luca-marine-santuary",
+        "label": "PADI site reference",
+        "summary": "Published dive point 9.19177, 123.27165, close to the existing mapped point.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -147,8 +154,8 @@
     "area": "Dauin / North Negros",
     "town": "Dauin",
     "region": "Mainland Negros",
-    "lat": null,
-    "lon": null,
+    "lat": 9.21115,
+    "lon": 123.28544,
     "access": "Shore dive possible",
     "depth": "Shallow-to-deep reef",
     "note": "Coral site, but current can be strong and the site is better known as a drift dive.",
@@ -160,7 +167,7 @@
     "updated": false,
     "additional": false,
     "new": false,
-    "coord_source": "",
+    "coord_source": "Approximate operator or dive-directory site point; not a verified shore entry.",
     "focus": "Original research",
     "kind": "Dive site",
     "evidence": [
@@ -169,6 +176,20 @@
         "label": "Liquid Mainit house reef",
         "summary": "Resort describes strong currents and periodic debris cleanup. Not a calm-water snorkeling recommendation.",
         "kind": "Instagram caption",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://padi.com/dive-site/philippines/mainit",
+        "label": "Published dive-site position",
+        "summary": "Approximate operator or dive-directory site point; not a verified shore entry.",
+        "kind": "Map source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://liquiddumaguete.com/group-dive-trips-dauin",
+        "label": "House reef guide",
+        "summary": "Mainit is described as a drift dive with coral outcrops; strong currents are possible.",
+        "kind": "Published source",
         "reviewed_at": "2026-12-09"
       }
     ]
@@ -327,6 +348,27 @@
         "label": "2025 reef monitoring",
         "summary": "Survey summary describes irregular shallow reef from 1 to 20 m and identifies the site as a non-MPA comparison reef.",
         "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8hrhaxVebAU",
+        "label": "DIVE in one of the BEST DIVE SITE in the PHILIPPINES KOOKOO'S NEST BEACH RESORT",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=IVvX2iz6vhs",
+        "label": "Kookoo’s nest. A silent paradise in negros oriental.",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Mi-AnJcjM2I",
+        "label": "Negros Oriental Snorkeling at Kookoo's Nest in Siaton",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
         "reviewed_at": "2026-12-09"
       }
     ]
@@ -500,6 +542,20 @@
         "summary": "Publicly indexed discussion of visit duration; not a coral measurement.",
         "kind": "Facebook discussion",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://facebook.com/LiteShippingCorporation/videos/apo-island-marine-sanctuary-established-in-1982-in-negros-oriental-philippines-i/1456505172437526",
+        "label": "Apo Island Marine Sanctuary, established in 1982 in Negros Oriental, Philippines, is a world renowned, community-managed, no-take reserve and a pioneer in coral reef conservation. ",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "facebook listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://reddit.com/r/phtravel/comments/1q5kmoh/apo_island_marine_sanctuary_negros_oriental",
+        "label": "Apo Island Marine Sanctuary, Negros Oriental",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "reddit listing",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -547,6 +603,20 @@
         "label": "Recent visitor / local discussion",
         "summary": "February 2026 visitor praises coral and fish.",
         "kind": "TikTok caption",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Ms3TuT1opbg",
+        "label": "Tubod Beach | Best Snorkeling Spot in Siquijor",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.tiktok.com/@traveling.princess/video/7642904163382234389",
+        "label": "Go snorkeling with me at Tubod Marine Sanctuary, Siquijor, Philippines + entrance fee and directions to go there #tubodbeach #snorkeling #siquijor #philippines",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "tiktok listing",
         "reviewed_at": "2026-12-09"
       }
     ]
@@ -620,7 +690,16 @@
     "new": false,
     "coord_source": "",
     "focus": "Core reef research",
-    "kind": "Marine reef / MPA"
+    "kind": "Marine reef / MPA",
+    "evidence": [
+      {
+        "url": "https://tourism.ph/travel-guides/siquijor-marine-sanctuaries-guide",
+        "label": "Community visitor activity guide",
+        "summary": "Lists snorkeling and kayaking/paddle boating; confirm whether the trip is shore- or boat-led.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "orig-21",
@@ -681,6 +760,13 @@
         "summary": "November 2026 caption names Olang for snorkeling and freediving.",
         "kind": "TikTok caption",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://padi.com/dive-site/philippines/olang-sanctuary",
+        "label": "Operator site listing",
+        "summary": "PADI lists shore entry and position 9.21183, 123.66908; may differ from the general sanctuary point.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -736,6 +822,13 @@
         "summary": "Discussion of local sanctuary guide training; not a coral-quality measurement.",
         "kind": "Reddit search result",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://siquijorcoworkingspace.com/post/best-snorkeling-spots-in-siquijor",
+        "label": "Local snorkeling guide",
+        "summary": "Local guide praises the coral and low visitor traffic at Lalag Bato; subjective, not measured cover.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -774,6 +867,27 @@
         "label": "Tulapos barracuda footage",
         "summary": "Named barracuda video; sightings vary.",
         "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=3DGloKklpSQ",
+        "label": "Tulapos,  Marine sanctuary. Siquijor,  Philippines",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://us.trip.com/moments/detail/enrique-villanueva-1474850-148155730/",
+        "label": "Tulapos Marine Sanctuary, Siquijor – One of the best snorkeling spots on the island",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "web listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.siquijorislander.com/nature/tulapos-marine-sanctuary-tulapos",
+        "label": "Tulapos Marine Sanctuary — Enrique Villanueva, Siquijor ...",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "web listing",
         "reviewed_at": "2026-12-09"
       }
     ]
@@ -1315,7 +1429,7 @@
     "region": "Siquijor",
     "lat": null,
     "lon": null,
-    "access": "Eco-tourism/snorkeling access is being developed; confirm local rules",
+    "access": "Confirm current public access and guide rules; earlier visitor discussion said not open.",
     "depth": "Large coastal MPA with reef, seagrass and mangroves",
     "note": "Newly launched in 2025. A 2024 survey found 21 coral genera and live coral cover from 13.4% to 24.9%; WCS describes climate-resilient reef habitat.",
     "coral": 24.9,
@@ -2449,8 +2563,8 @@
     "area": "Siquijor",
     "town": "San Juan",
     "region": "Siquijor",
-    "lat": null,
-    "lon": null,
+    "lat": 9.13167,
+    "lon": 123.52899,
     "access": "Shore",
     "depth": "",
     "note": "Local house reef with reef fish and small marine life.",
@@ -2464,7 +2578,16 @@
     "new": true,
     "focus": "Relaxed coral",
     "kind": "Dive site",
-    "coord_source": ""
+    "coord_source": "Approximate operator or dive-directory site point; not a verified shore entry.",
+    "evidence": [
+      {
+        "url": "https://padi.com/dive-site/philippines/ustory-housereef",
+        "label": "Published dive-site position",
+        "summary": "Approximate operator or dive-directory site point; not a verified shore entry.",
+        "kind": "Map source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "new-97",
@@ -2734,8 +2857,8 @@
     "area": "Dauin / North Negros",
     "town": "Dauin",
     "region": "Mainland Negros",
-    "lat": null,
-    "lon": null,
+    "lat": 9.18544,
+    "lon": 123.26467,
     "access": "Shore",
     "depth": "",
     "note": "Dauin north slope and coral patches.",
@@ -2749,7 +2872,23 @@
     "new": true,
     "focus": "Coral",
     "kind": "Dive site",
-    "coord_source": ""
+    "coord_source": "Approximate operator or dive-directory site point; not a verified shore entry.",
+    "evidence": [
+      {
+        "url": "https://padi.com/dive-site/philippines/poblacion",
+        "label": "Published dive-site position",
+        "summary": "Approximate operator or dive-directory site point; not a verified shore entry.",
+        "kind": "Map source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://divebongo.com/dive-sites/dauin-north-house-reef",
+        "label": "House reef operator guide",
+        "summary": "Operator describes shallow coral diving; local sanctuary rules apply.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "new-109",
@@ -2757,8 +2896,8 @@
     "area": "Dauin / North Negros",
     "town": "Dauin",
     "region": "Mainland Negros",
-    "lat": null,
-    "lon": null,
+    "lat": 9.1898,
+    "lon": 123.2658,
     "access": "Shore",
     "depth": "",
     "note": "Protected reef/muck area near Dauin south.",
@@ -2772,7 +2911,16 @@
     "new": true,
     "focus": "Coral",
     "kind": "Dive site",
-    "coord_source": ""
+    "coord_source": "Approximate operator or dive-directory site point; not a verified shore entry.",
+    "evidence": [
+      {
+        "url": "https://reefwander.com/diving/dauin/dauin-sur",
+        "label": "Published dive-site position",
+        "summary": "Approximate operator or dive-directory site point; not a verified shore entry.",
+        "kind": "Map source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "new-110",
@@ -3097,8 +3245,8 @@
     "area": "Dauin / North Negros",
     "town": "Dauin",
     "region": "Mainland Negros",
-    "lat": null,
-    "lon": null,
+    "lat": 9.1604,
+    "lon": 123.2433,
     "access": "Ask operator",
     "depth": "",
     "note": "House reef at Atmosphere Resort.",
@@ -3112,7 +3260,16 @@
     "new": true,
     "focus": "More sites",
     "kind": "Dive site",
-    "coord_source": ""
+    "coord_source": "Approximate operator or dive-directory site point; not a verified shore entry.",
+    "evidence": [
+      {
+        "url": "https://reefwander.com/diving/dauin/atmosphere",
+        "label": "Published dive-site position",
+        "summary": "Approximate operator or dive-directory site point; not a verified shore entry.",
+        "kind": "Map source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "new-123",
@@ -3329,7 +3486,7 @@
     "region": "Mainland Negros",
     "lat": null,
     "lon": null,
-    "access": "Local guidance",
+    "access": "Offshore boat visit; confirm reopening, permitted entry, fees and mooring availability with Bindoy tourism.",
     "depth": "",
     "note": "Named offshore reef system near Tinaogan, Bindoy. Tourism and habitat studies document the reef; boat access likely; ask locally.",
     "coral": null,
@@ -3385,6 +3542,69 @@
         "label": "Mantalip offshore reserve report",
         "summary": "Public post describes the reserve as a snorkeling and diving destination.",
         "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://bindoy.gov.ph/mantalip-reef-set-for-grand-reopening-fueling-bindoys-tourism-aspirations/",
+        "label": "Municipal reopening plans",
+        "summary": "Municipality reports efforts to reopen the reef to visitors; verify current tour availability.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://bindoy.gov.ph/bindoy-lgu-installs-key-mooring-buoy-at-mantalip-reef-paving-the-way-for-site-reopening",
+        "label": "Mooring buoy update",
+        "summary": "Municipal report confirms a mooring installation in preparation for reopening.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=CiK8YRbZiO0",
+        "label": "Mantalip Reef",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=u72Uc6hEJFY",
+        "label": "Mantalip dive",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://dumaguete.com/bindoy-negros-oriental/mantalip-reef/",
+        "label": "ll▷ Mantalip Reef | Tourist Spots in Bindoy | Negros Oriental",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "web listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.ironwulf.net/2015/12/tanon-strait-mantalip-reef-from.html",
+        "label": "Tañon Strait | Mantalip Reef: From Starfishes to Starry Skies | Ironwulf En Route - A Travel Story, Photography, and Video blog by Ferdz Decena from the Philippines",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "web listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=4CxByjZS6j4",
+        "label": "Mantalip Reef in Bindoy - Negros Oriental",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=xdDmVZARRME",
+        "label": "Mantalip Reef Bindoy Negros Oriental",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=O753k5hDxCU",
+        "label": "The Way I Sea It | Mantalip Reef | Bindoy, Negros Oriental",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
         "reviewed_at": "2026-12-09"
       }
     ]
@@ -3513,12 +3733,12 @@
     "lat": null,
     "lon": null,
     "access": "Boat; check access / protection rules",
-    "depth": "",
-    "note": "Southern/western island reef.",
+    "depth": "5–20 m (MCP guide)",
+    "note": "East-side wall just north of the sanctuary; ledges, overhangs, small caves and hard and soft corals. Firsthand visitor praised the terrain.",
     "coral": null,
     "coral_year": null,
     "score": null,
-    "caveat": "Site name is confirmed by the cited guide, but access, conditions and exact entry should be checked locally.",
+    "caveat": "Conflicting published coordinates; ask a local dive guide for the actual site. Do not enter overhead environments without appropriate training.",
     "source": "https://www.atlantishotel.com/scuba-diving-and-ssi-courses/dumaguete-dive-sites/",
     "updated": false,
     "additional": true,
@@ -3527,7 +3747,30 @@
     "kind": "Dive site",
     "coord_source": "",
     "field": "Firsthand visitor praised the reef formations and marine terrain.",
-    "priority": 2
+    "priority": 2,
+    "evidence": [
+      {
+        "url": "https://marineconservationphilippines.org/location/apo-island",
+        "label": "Kan-uran reef profile",
+        "summary": "East-side gentle wall, 5–20 m, with ledges, overhangs, small caves, hard and soft corals.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://openwateratlas.com/en/spots/philippines/kan-uran/",
+        "label": "Candidate map point",
+        "summary": "Published position 9.07615, 123.27407; another directory reports a substantially different position.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://wheredive.com/en/dive-sites/philippines/apo-island/kan-uran",
+        "label": "Conflicting map point",
+        "summary": "Directory reports 9.086, 123.292, inconsistent with other site listings; no pin until reconciled.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "new-139",
@@ -3688,7 +3931,16 @@
     "new": true,
     "focus": "Coral",
     "kind": "Dive site",
-    "coord_source": ""
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://www.facebook.com/islandlivingchannel.tv/videos/sipalay/582634826878981/",
+        "label": "Toscana Reef is a dive site located in SIPALAY, a city in the province of ...",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "web listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "new-146",
@@ -4726,6 +4978,20 @@
         "summary": "Public tourism-related post names the Bacong Pier dive site.",
         "kind": "Facebook search result",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=oDCcJtzgU2Q",
+        "label": "Free Dive in Dauin Sanctuary and Bacong Pier.",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://journeyera.com/bacong-pier-ducomi-pier-freediving-dauin",
+        "label": "Bacong Pier & Ducomi Pier: Best Dauin Freediving Spots",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "web listing",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -4826,6 +5092,13 @@
         "label": "2021 provincial protected-area list",
         "summary": "Officially named in the provincial reclamation-free zone list.",
         "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=-CiotFfmfCY",
+        "label": "Banilad, Dumaguete Sanctuary video #1",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
         "reviewed_at": "2026-12-09"
       }
     ]
@@ -5074,6 +5347,27 @@
         "label": "Amlan tourism underwater video",
         "summary": "Tourism office promotes the sanctuary with underwater imagery.",
         "kind": "Facebook search result",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=XEHZcpMfCHE",
+        "label": "Tandayag Marine Sanctuary",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=uHNneJHzuhY",
+        "label": "Stingray on the Move: Tandayag’s Underwater Explorer",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://facebook.com/tourismamlannew/videos/tandayag-marine-sanctuary-love-the-ocean-is-glowing-keep-it-that-waytandayag-mar/881521761060332",
+        "label": "1K views · 28 reactions | Tandayag Marine Sanctuary Love The ocean...",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "facebook listing",
         "reviewed_at": "2026-12-09"
       }
     ]
@@ -5644,6 +5938,13 @@
         "summary": "Conservation team praises Basak reef habitat and fish diversity.",
         "kind": "Facebook search result",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=i8HJ3Kp2VjE",
+        "label": "Diving in Zamboanguita (Basak) with Well Beach Dive Resort",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -5923,17 +6224,33 @@
     "source": "https://reefwander.com/diving/dauin/blue-house/",
     "access": "Shore or resort access; confirm permission",
     "depth": "Unknown",
-    "lat": null,
-    "lon": null,
+    "lat": 9.1679,
+    "lon": 123.2505,
     "coral": null,
     "coral_year": null,
     "focus": "Reef candidate",
     "kind": "Reef candidate",
-    "coord_source": "",
+    "coord_source": "Approximate operator or dive-directory site point; not a verified shore entry.",
     "caveat": "Current coral condition and access need local confirmation.",
     "new": true,
     "priority": 2,
-    "field": "Positive firsthand visitor report."
+    "field": "Positive firsthand visitor report.",
+    "evidence": [
+      {
+        "url": "https://reefwander.com/diving/dauin/blue-house",
+        "label": "Published dive-site position",
+        "summary": "Approximate operator or dive-directory site point; not a verified shore entry.",
+        "kind": "Map source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://latortuediving.com/diving-sites",
+        "label": "Sea Dream / Talisay operator guide",
+        "summary": "Nearby Talisay 2 is described as artificial reef modules and muck. Do not treat the whole area as continuous natural coral.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-238",
@@ -6028,17 +6345,33 @@
     "source": "https://wellbeach.com/wellbeach-dive-sites/",
     "access": "Shore or resort access; confirm permission",
     "depth": "Unknown",
-    "lat": null,
-    "lon": null,
+    "lat": 9.13973,
+    "lon": 123.23014,
     "coral": null,
     "coral_year": null,
     "focus": "Reef candidate",
     "kind": "Reef candidate",
-    "coord_source": "",
+    "coord_source": "Approximate operator or dive-directory site point; not a verified shore entry.",
     "caveat": "Current coral condition and access need local confirmation.",
     "new": true,
     "priority": 0,
-    "field": ""
+    "field": "",
+    "evidence": [
+      {
+        "url": "https://padi.com/dive-site/philippines/wellbeach-house-reef",
+        "label": "Published dive-site position",
+        "summary": "Approximate operator or dive-directory site point; not a verified shore entry.",
+        "kind": "Map source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=BYchrHyZFR8",
+        "label": "Coastal Diving in Zamboanguita (Wellbeach Dive Resort)",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "youtube listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "dec-243",
@@ -7067,6 +7400,27 @@
         "summary": "Published approximate sandbar coordinates.",
         "kind": "Published source",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://guidetothephilippines.ph/destinations-and-attractions/carbin-reef",
+        "label": "Information about Carbin Reef | Guide to the Philippines",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "web listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.facebook.com/bestofnegrosisland/posts/carbin-reef-carbin-reef-or-sagay-marine-reserve-is-situated-in-sagay-negros-occi/670844535055616/",
+        "label": "CARBIN REEF 🌴🐚 📍 Carbin Reef or Sagay Marine Reserve is situated in ...",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "web listing",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.reddit.com/r/ITookAPicturePH/comments/1m7djut/carbin_reef_sagay/",
+        "label": "r/ITookAPicturePH - Carbin Reef, Sagay",
+        "summary": "Named site in public listing; footage not independently inspected.",
+        "kind": "reddit listing",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -7420,6 +7774,13 @@
         "url": "https://digicastnegros.com/negros-occidental-local-conservation-ng-momentum/",
         "label": "Primary source",
         "summary": "Named local conservation area in provincial conservation award reporting. Confirm reef habitat, zoning and overlap with existing dive sites.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://explore.hinobaan.gov.ph/destinations/daug-mpa-marine-protected-area-sanctuary",
+        "label": "Municipal destination listing",
+        "summary": "Official tourism listing confirms the named marine protected area.",
         "kind": "Published source",
         "reviewed_at": "2026-12-09"
       }

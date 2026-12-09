@@ -67,6 +67,13 @@
         "label": "Map location",
         "summary": "Published approximate location; verify local entrance.",
         "kind": "Map source"
+      },
+      {
+        "url": "https://lakwatsero.com/spots/kansalakan-enchanted-river-guihulngan",
+        "label": "Independent river report",
+        "summary": "Describes a circular natural basin known as The Eye. Avoid jumping or diving into unfamiliar water.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -82,10 +89,18 @@
     "source": "https://dumagueteinfo.com/dumaguete-city/sightseeing-dumaguete-suburbs/",
     "access": "Resort day entry; confirm current fees",
     "caveat": "Confirm opening, rules and water quality before entering; swimming access is not guaranteed.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
-    "evidence": []
+    "lat": 9.2878993,
+    "lon": 123.2310363,
+    "coord_source": "OSM contributor mapped point; approximate attraction location, not necessarily the entrance.",
+    "evidence": [
+      {
+        "url": "https://www.openstreetmap.org/node/4135139510",
+        "label": "OpenStreetMap named feature",
+        "summary": "OSM contributor mapped point; approximate attraction location, not necessarily the entrance.",
+        "kind": "Map source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-005",
@@ -102,7 +117,15 @@
     "lat": null,
     "lon": null,
     "coord_source": "",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://negor.gov.ph/tourist-destination",
+        "label": "Provincial tourism profile",
+        "summary": "Banica Valley lagoon has two pools supplied by river water.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-006",
@@ -136,7 +159,15 @@
     "lat": null,
     "lon": null,
     "coord_source": "",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=72A46PMTefA",
+        "label": "Hiking to Baslay Hot Springs, Dauin",
+        "summary": "Video listing; exact pool or trail may vary.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-008",
@@ -193,6 +224,13 @@
         "label": "Map location",
         "summary": "Published approximate location; verify local entrance.",
         "kind": "Map source"
+      },
+      {
+        "url": "https://www.lakadpilipinas.com/2012/06/siquijor-capilays-spring-park-at-san.html",
+        "label": "Independent spring park description",
+        "summary": "The spring, designated bathing pool and laundry area are distinct.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
       }
     ]
   },
@@ -228,7 +266,15 @@
     "lat": null,
     "lon": null,
     "coord_source": "",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=ndTCAWZWEzo",
+        "label": "Guiwanon Spring Mangrove Park",
+        "summary": "Video listing; exact pool or trail may vary.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-013",
@@ -351,7 +397,15 @@
     "lat": null,
     "lon": null,
     "coord_source": "",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=503uNQzTSuI",
+        "label": "Nailig Lake Mt. Talinis",
+        "summary": "Video listing; exact pool or trail may vary.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-019",
@@ -430,10 +484,18 @@
     "source": "https://www.nopostcode.com/best-waterfalls-in-negros-oriental/",
     "access": "Local guide / trail; confirm access",
     "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
-    "evidence": []
+    "lat": 9.2797668,
+    "lon": 123.2115353,
+    "coord_source": "OSM contributor mapped point; approximate attraction location, not necessarily the entrance.",
+    "evidence": [
+      {
+        "url": "https://www.openstreetmap.org/node/9759668019",
+        "label": "OpenStreetMap named feature",
+        "summary": "OSM contributor mapped point; approximate attraction location, not necessarily the entrance.",
+        "kind": "Map source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-023",
@@ -447,10 +509,18 @@
     "source": "https://www.nopostcode.com/best-waterfalls-in-negros-oriental/",
     "access": "Local guide / trail; confirm access",
     "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
-    "evidence": []
+    "lat": 9.2805577,
+    "lon": 123.2095145,
+    "coord_source": "Published named waterfall location; verify trail entrance.",
+    "evidence": [
+      {
+        "url": "https://vg.maptons.com/p/10801693505",
+        "label": "Original Casaroro map listing",
+        "summary": "Published named waterfall location; verify trail entrance.",
+        "kind": "Map source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-024",
@@ -535,7 +605,15 @@
     "lat": null,
     "lon": null,
     "coord_source": "",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=D68LhMHVkbo",
+        "label": "Naparil–Cantalina Falls",
+        "summary": "Video listing; exact pool or trail may vary.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-029",
@@ -552,7 +630,15 @@
     "lat": null,
     "lon": null,
     "coord_source": "",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=D68LhMHVkbo",
+        "label": "Naparil–Cantalina Falls",
+        "summary": "Video listing; exact pool or trail may vary.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-030",
@@ -634,10 +720,18 @@
     "source": "https://www.nopostcode.com/best-waterfalls-in-negros-oriental/",
     "access": "Local guide / trail; confirm access",
     "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
-    "evidence": []
+    "lat": 9.3986827,
+    "lon": 123.1140584,
+    "coord_source": "OSM contributor mapped point; approximate attraction location, not necessarily the entrance.",
+    "evidence": [
+      {
+        "url": "https://www.openstreetmap.org/node/4693154089",
+        "label": "OpenStreetMap named feature",
+        "summary": "OSM contributor mapped point; approximate attraction location, not necessarily the entrance.",
+        "kind": "Map source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-035",
@@ -680,15 +774,23 @@
     "area": "Negros Oriental",
     "kind": "Waterfall",
     "focus": "Waterfall",
-    "swim": "Reported swimming",
+    "swim": "Check first",
     "note": "Lesser-known cascade near Niludhan with river access.",
     "source": "https://www.nopostcode.com/best-waterfalls-in-negros-oriental/",
     "access": "Local guide / trail; confirm access",
-    "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering.",
+    "caveat": "Published locations conflict (Bayawan vs Bais); verify the barangay and actual bathing access.",
     "lat": null,
     "lon": null,
     "coord_source": "",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=7k9jjOih2NU",
+        "label": "Conflicting locality lead",
+        "summary": "Video title identifies Bin Bin Falls in Bais City rather than Bayawan; may be another place or a location error.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-038",
@@ -910,10 +1012,18 @@
     "source": "https://visitsiquijor.com/places/laga-an-falls",
     "access": "Local guide / trail; confirm access",
     "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
-    "evidence": []
+    "lat": 9.1345718,
+    "lon": 123.6136027,
+    "coord_source": "OSM contributor mapped point; approximate attraction location, not necessarily the entrance.",
+    "evidence": [
+      {
+        "url": "https://www.openstreetmap.org/node/4693192289",
+        "label": "OpenStreetMap named feature",
+        "summary": "OSM contributor mapped point; approximate attraction location, not necessarily the entrance.",
+        "kind": "Map source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-050",
@@ -927,10 +1037,18 @@
     "source": "https://reddit.com/r/SiquijorIslandPh/comments/1tiduen/my_favorite_waterfalls_n_lazi_locong_falls",
     "access": "Local guide / trail; confirm access",
     "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
-    "evidence": []
+    "lat": 9.1287755,
+    "lon": 123.6192873,
+    "coord_source": "OSM contributor mapped point; approximate attraction location, not necessarily the entrance.",
+    "evidence": [
+      {
+        "url": "https://www.openstreetmap.org/node/13264075374",
+        "label": "OpenStreetMap named feature",
+        "summary": "OSM contributor mapped point; approximate attraction location, not necessarily the entrance.",
+        "kind": "Map source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-051",
@@ -947,7 +1065,22 @@
     "lat": null,
     "lon": null,
     "coord_source": "",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://www.openstreetmap.org/node/7022138488",
+        "label": "Conflicting mapped names",
+        "summary": "Two locations on the river are mapped as Cabugsayan Falls; confirm the correct entrance.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.openstreetmap.org/node/6780435588",
+        "label": "Second mapped feature",
+        "summary": "Another named Cabugsayan point; exact site unverified.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-052",
@@ -961,10 +1094,18 @@
     "source": "https://visitsiquijor.com/places/kawasan-falls-and-cave",
     "access": "Local guide / trail; confirm access",
     "caveat": "Use designated open-water area; avoid entering submerged or overhead caves.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
-    "evidence": []
+    "lat": 9.1329085,
+    "lon": 123.6175267,
+    "coord_source": "OSM contributor mapped point; approximate attraction location, not necessarily the entrance.",
+    "evidence": [
+      {
+        "url": "https://www.openstreetmap.org/node/5760196021",
+        "label": "OpenStreetMap named feature",
+        "summary": "OSM contributor mapped point; approximate attraction location, not necessarily the entrance.",
+        "kind": "Map source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-053",
@@ -1028,11 +1169,26 @@
     "note": "Seven cascades on a resort forest trail; individual falls may be restricted.",
     "source": "https://negros.travel/guides/negros-waterfalls",
     "access": "Local guide / trail; confirm access",
-    "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering.",
+    "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering. Kanlaon Alert Level 2 as of 9 Dec 2026. Do not enter restricted zones; check current PHIVOLCS and local tourism clearance, including river/lahar hazards.",
     "lat": null,
     "lon": null,
     "coord_source": "",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15262&lang=en",
+        "label": "PHIVOLCS 9 December bulletin",
+        "summary": "Alert Level 2 (increased unrest); local access must be verified.",
+        "kind": "Official safety notice",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Bx5_Fx02hFo",
+        "label": "Mambukal resort nature trip",
+        "summary": "Video listing; exact pool or trail may vary.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-057",
@@ -1041,15 +1197,23 @@
     "area": "Negros Occidental",
     "kind": "River pool",
     "focus": "River pool",
-    "swim": "Managed bathing",
+    "swim": "Check first",
     "note": "Provincial government reports a designated river dipping facility.",
     "source": "https://facebook.com/NegOcc.Gov/posts/new-facilities-at-mambukal-negros-occidental-governor-bong-lacson-together-with-/1390783523082413",
     "access": "Designated resort bathing area only",
-    "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering.",
+    "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering. Kanlaon Alert Level 2 as of 9 Dec 2026. Do not enter restricted zones; check current PHIVOLCS and local tourism clearance, including river/lahar hazards.",
     "lat": null,
     "lon": null,
     "coord_source": "",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15262&lang=en",
+        "label": "PHIVOLCS 9 December bulletin",
+        "summary": "Alert Level 2 (increased unrest); local access must be verified.",
+        "kind": "Official safety notice",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-058",
@@ -1058,15 +1222,30 @@
     "area": "Negros Occidental",
     "kind": "Hot spring",
     "focus": "Hot spring",
-    "swim": "Managed bathing",
+    "swim": "Check first",
     "note": "Managed hot spring pools at the mountain resort.",
     "source": "https://negros.travel/guides/negros-waterfalls",
     "access": "Resort entry; check opening and water temperature",
-    "caveat": "Confirm opening, rules and water quality before entering; swimming access is not guaranteed.",
+    "caveat": "Confirm opening, rules and water quality before entering; swimming access is not guaranteed. Kanlaon Alert Level 2 as of 9 Dec 2026. Do not enter restricted zones; check current PHIVOLCS and local tourism clearance, including river/lahar hazards.",
     "lat": null,
     "lon": null,
     "coord_source": "",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15262&lang=en",
+        "label": "PHIVOLCS 9 December bulletin",
+        "summary": "Alert Level 2 (increased unrest); local access must be verified.",
+        "kind": "Official safety notice",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=m0mjkAdxX9I",
+        "label": "Mambukal resort and sulfur hot springs",
+        "summary": "Video listing; exact pool or trail may vary.",
+        "kind": "Video listing",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-059",
@@ -1096,11 +1275,19 @@
     "note": "Twin cascades inside the Kanlaon Natural Park area; bathing reported historically.",
     "source": "https://bagocity.gov.ph/resorts/",
     "access": "Local guide / trail; confirm access",
-    "caveat": "Check volcanic hazard restrictions, park access and current bathing rules.",
+    "caveat": "Check volcanic hazard restrictions, park access and current bathing rules. Kanlaon Alert Level 2 as of 9 Dec 2026. Do not enter restricted zones; check current PHIVOLCS and local tourism clearance, including river/lahar hazards.",
     "lat": null,
     "lon": null,
     "coord_source": "",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15262&lang=en",
+        "label": "PHIVOLCS 9 December bulletin",
+        "summary": "Alert Level 2 (increased unrest); local access must be verified.",
+        "kind": "Official safety notice",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   },
   {
     "id": "fresh-061",
@@ -1171,10 +1358,417 @@
     "note": "Multiple named cascades documented in a local feature; a regional lead rather than eight verified entries.",
     "source": "https://www.gmanetwork.com/news/lifestyle/travel/902294/8-waterfalls-1-trip-you-can-achieve-it-in-negros-occidental/story/",
     "access": "Local guide / trail; confirm access",
-    "caveat": "Verify park access and volcanic hazard restrictions before visiting.",
+    "caveat": "Verify park access and volcanic hazard restrictions before visiting. Kanlaon Alert Level 2 as of 9 Dec 2026. Do not enter restricted zones; check current PHIVOLCS and local tourism clearance, including river/lahar hazards.",
     "lat": null,
     "lon": null,
     "coord_source": "",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15262&lang=en",
+        "label": "PHIVOLCS 9 December bulletin",
+        "summary": "Alert Level 2 (increased unrest); local access must be verified.",
+        "kind": "Official safety notice",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "fresh-065",
+    "name": "Kawa river swimming hole",
+    "town": "Valencia",
+    "area": "Negros Oriental",
+    "kind": "River pool",
+    "focus": "River pool",
+    "swim": "Reported swimming",
+    "note": "2021 local video identifies Kawa as a cold river bathing spot popular with residents. Exact entry unknown.",
+    "source": "https://www.youtube.com/watch?v=4jgNHGhKnPU",
+    "access": "Ask local guides or barangay officials before visiting.",
+    "caveat": "Check upstream rain, water levels, local permission and water quality; never enter floodwater or jump into unfamiliar pools.",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=4jgNHGhKnPU",
+        "label": "Named location source",
+        "summary": "2021 local video identifies Kawa as a cold river bathing spot popular with residents. Exact entry unknown.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "fresh-066",
+    "name": "Tambojangin River bathing area",
+    "town": "Amlan",
+    "area": "Negros Oriental",
+    "kind": "River pool",
+    "focus": "River pool",
+    "swim": "Reported swimming",
+    "note": "Local tourism guide describes a section of the river used for swimming; exact access and depth unknown.",
+    "source": "https://dumaguete.com/amlan-negros-oriental",
+    "access": "Ask local guides or barangay officials before visiting.",
+    "caveat": "Check upstream rain, water levels, local permission and water quality; never enter floodwater or jump into unfamiliar pools.",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://dumaguete.com/amlan-negros-oriental",
+        "label": "Named location source",
+        "summary": "Local tourism guide describes a section of the river used for swimming; exact access and depth unknown.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "fresh-067",
+    "name": "Pasalan River upper natural pool",
+    "town": "Silab, Amlan",
+    "area": "Negros Oriental",
+    "kind": "River pool",
+    "focus": "River pool",
+    "swim": "Reported swimming",
+    "note": "Local public post identifies an upper river pool connecting toward Cantalina Falls. May share the same river route, not a separate waterfall.",
+    "source": "https://www.facebook.com/hellonegros/posts/hellonegrospasalan-river-in-brgy-silab-amlanthis-natural-pool-is-found-at-the-up/1830819147211899/",
+    "access": "Ask local guides or barangay officials before visiting.",
+    "caveat": "Check upstream rain, water levels, local permission and water quality; never enter floodwater or jump into unfamiliar pools.",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://www.facebook.com/hellonegros/posts/hellonegrospasalan-river-in-brgy-silab-amlanthis-natural-pool-is-found-at-the-up/1830819147211899/",
+        "label": "Named location source",
+        "summary": "Local public post identifies an upper river pool connecting toward Cantalina Falls. May share the same river route, not a separate waterfall.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "fresh-068",
+    "name": "Maaslum Twin Falls / Pagsalsalan",
+    "town": "Ayungon, Maaslum",
+    "area": "Negros Oriental",
+    "kind": "Waterfall",
+    "focus": "Waterfall",
+    "swim": "Check first",
+    "note": "Regional travel report and municipal video identify twin waterfalls; current bathing permission is unverified.",
+    "source": "https://enroutenegros.wordpress.com/2019/09/06/pagsalsalan-falls-maaslum-twin-falls-ayungonnegros-oriental/",
+    "access": "Ask local guides or barangay officials before visiting.",
+    "caveat": "Check upstream rain, water levels, local permission and water quality; never enter floodwater or jump into unfamiliar pools.",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://enroutenegros.wordpress.com/2019/09/06/pagsalsalan-falls-maaslum-twin-falls-ayungonnegros-oriental/",
+        "label": "Named location source",
+        "summary": "Regional travel report and municipal video identify twin waterfalls; current bathing permission is unverified.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.facebook.com/municipalityofayungon/videos/the-majestic-twin-falls-in-barangay-maaslum/3654192561473112/",
+        "label": "Municipal video",
+        "summary": "Municipality identifies Maaslum twin falls.",
+        "kind": "Facebook video",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "fresh-069",
+    "name": "Kabusong-busongan Falls",
+    "town": "Danao, Bindoy",
+    "area": "Negros Oriental",
+    "kind": "Waterfall",
+    "focus": "Waterfall",
+    "swim": "Check first",
+    "note": "Municipal post names an upland cascade with a natural stone slide, about 16 km from town. Do not assume the slide is safe.",
+    "source": "https://www.facebook.com/bindoy6209/posts/kabusong-busongan-falls-of-barangay-danao-is-located-approximately-16-kilometers/1019115243561740/",
+    "access": "Ask local guides or barangay officials before visiting.",
+    "caveat": "Check upstream rain, water levels, local permission and water quality; never enter floodwater or jump into unfamiliar pools.",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://www.facebook.com/bindoy6209/posts/kabusong-busongan-falls-of-barangay-danao-is-located-approximately-16-kilometers/1019115243561740/",
+        "label": "Named location source",
+        "summary": "Municipal post names an upland cascade with a natural stone slide, about 16 km from town. Do not assume the slide is safe.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "fresh-070",
+    "name": "Mag-Aso Falls (Bindoy)",
+    "town": "Atotes, Bindoy",
+    "area": "Negros Oriental",
+    "kind": "Waterfall",
+    "focus": "Waterfall",
+    "swim": "Check first",
+    "note": "Official municipal tourism page identifies the falls in the upland forest; distinct from Mag-Aso in Kabankalan.",
+    "source": "https://bindoy.gov.ph/mag-aso-falls-where-natures-symphony-unfolds/",
+    "access": "Ask local guides or barangay officials before visiting.",
+    "caveat": "Check upstream rain, water levels, local permission and water quality; never enter floodwater or jump into unfamiliar pools.",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://bindoy.gov.ph/mag-aso-falls-where-natures-symphony-unfolds/",
+        "label": "Named location source",
+        "summary": "Official municipal tourism page identifies the falls in the upland forest; distinct from Mag-Aso in Kabankalan.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "fresh-071",
+    "name": "Mansanagan Falls",
+    "town": "Santa Catalina",
+    "area": "Negros Oriental",
+    "kind": "Waterfall",
+    "focus": "Waterfall",
+    "swim": "Check first",
+    "note": "A travel video names this lesser-known waterfall in Santa Catalina. Current access and basin depth unverified.",
+    "source": "https://www.youtube.com/watch?v=y_QwV3QuQZY",
+    "access": "Ask local guides or barangay officials before visiting.",
+    "caveat": "Check upstream rain, water levels, local permission and water quality; never enter floodwater or jump into unfamiliar pools.",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=y_QwV3QuQZY",
+        "label": "Named location source",
+        "summary": "A travel video names this lesser-known waterfall in Santa Catalina. Current access and basin depth unverified.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "fresh-072",
+    "name": "Mabinay Highland Resort swimming lagoon",
+    "town": "Mabinay",
+    "area": "Negros Oriental",
+    "kind": "Managed pool",
+    "focus": "Managed pool",
+    "swim": "Managed bathing",
+    "note": "Local tourism guide identifies a swimming lagoon and kayaking; water supply and current operation need confirmation.",
+    "source": "https://dumaguete.com/tourist-attractions-mabinay/",
+    "access": "Confirm resort opening and fees.",
+    "caveat": "Check upstream rain, water levels, local permission and water quality; never enter floodwater or jump into unfamiliar pools.",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://dumaguete.com/tourist-attractions-mabinay/",
+        "label": "Named location source",
+        "summary": "Local tourism guide identifies a swimming lagoon and kayaking; water supply and current operation need confirmation.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "fresh-073",
+    "name": "Padudusan Falls and natural water slides",
+    "town": "Canlaon City",
+    "area": "Negros Oriental",
+    "kind": "Waterfall",
+    "focus": "Waterfall",
+    "swim": "Check first",
+    "note": "2025 PNA report documents reopening-era visitors swimming here. Current volcano-related access not confirmed.",
+    "source": "https://www.pna.gov.ph/articles/1257082",
+    "access": "Ask local guides or barangay officials before visiting.",
+    "caveat": "Kanlaon Alert Level 2 as of 9 Dec 2026. Do not enter restricted zones; check current PHIVOLCS and local tourism clearance, including river/lahar hazards.",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://www.pna.gov.ph/articles/1257082",
+        "label": "Named location source",
+        "summary": "2025 PNA report documents reopening-era visitors swimming here. Current volcano-related access not confirmed.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15262&lang=en",
+        "label": "PHIVOLCS 9 December bulletin",
+        "summary": "Alert Level 2 (increased unrest); local access must be verified.",
+        "kind": "Official safety notice",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "fresh-074",
+    "name": "Inayawan / Inyawan Falls",
+    "town": "Masulog, Canlaon City",
+    "area": "Negros Oriental",
+    "kind": "Waterfall",
+    "focus": "Waterfall",
+    "swim": "Check first",
+    "note": "2023 provincial tourism visit identifies the waterfall in Masulog. Swimming reported historically; current access must be checked.",
+    "source": "https://mirror.pia.gov.ph/news/2023/07/24/negor-steps-up-tourism-expansion",
+    "access": "Ask local guides or barangay officials before visiting.",
+    "caveat": "Kanlaon Alert Level 2 as of 9 Dec 2026. Do not enter restricted zones; check current PHIVOLCS and local tourism clearance, including river/lahar hazards.",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://mirror.pia.gov.ph/news/2023/07/24/negor-steps-up-tourism-expansion",
+        "label": "Named location source",
+        "summary": "2023 provincial tourism visit identifies the waterfall in Masulog. Swimming reported historically; current access must be checked.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15262&lang=en",
+        "label": "PHIVOLCS 9 December bulletin",
+        "summary": "Alert Level 2 (increased unrest); local access must be verified.",
+        "kind": "Official safety notice",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "fresh-075",
+    "name": "Quipot Falls",
+    "town": "Budlasan, Canlaon City",
+    "area": "Negros Oriental",
+    "kind": "Waterfall",
+    "focus": "Waterfall",
+    "swim": "Check first",
+    "note": "Provincial tourism visit identifies the waterfall; older guide describes a wide river basin. Current restrictions may apply.",
+    "source": "https://mirror.pia.gov.ph/news/2023/07/24/negor-steps-up-tourism-expansion",
+    "access": "Ask local guides or barangay officials before visiting.",
+    "caveat": "Kanlaon Alert Level 2 as of 9 Dec 2026. Do not enter restricted zones; check current PHIVOLCS and local tourism clearance, including river/lahar hazards.",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://mirror.pia.gov.ph/news/2023/07/24/negor-steps-up-tourism-expansion",
+        "label": "Named location source",
+        "summary": "Provincial tourism visit identifies the waterfall; older guide describes a wide river basin. Current restrictions may apply.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15262&lang=en",
+        "label": "PHIVOLCS 9 December bulletin",
+        "summary": "Alert Level 2 (increased unrest); local access must be verified.",
+        "kind": "Official safety notice",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "fresh-076",
+    "name": "Sudlon / Suludnon Falls (name to verify)",
+    "town": "Canlaon City",
+    "area": "Negros Oriental",
+    "kind": "Waterfall",
+    "focus": "Waterfall",
+    "swim": "Check first",
+    "note": "Local guides use Sudlon and Suludnon names; identity and exact route require confirmation.",
+    "source": "https://dumaguete.com/tourist-spots-in-canlaon/",
+    "access": "Ask local guides or barangay officials before visiting.",
+    "caveat": "Kanlaon Alert Level 2 as of 9 Dec 2026. Do not enter restricted zones; check current PHIVOLCS and local tourism clearance, including river/lahar hazards.",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://dumaguete.com/tourist-spots-in-canlaon/",
+        "label": "Named location source",
+        "summary": "Local guides use Sudlon and Suludnon names; identity and exact route require confirmation.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15262&lang=en",
+        "label": "PHIVOLCS 9 December bulletin",
+        "summary": "Alert Level 2 (increased unrest); local access must be verified.",
+        "kind": "Official safety notice",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "fresh-077",
+    "name": "Kanlaon Inland Resort spring pools",
+    "town": "Canlaon City",
+    "area": "Negros Oriental",
+    "kind": "Spring-fed pool",
+    "focus": "Spring-fed pool",
+    "swim": "Check first",
+    "note": "Natural spring-fed pools documented by tourism guides; previous volcano-related closures mean current access must be confirmed.",
+    "source": "https://www.pna.gov.ph/articles/1239708",
+    "access": "Ask local guides or barangay officials before visiting.",
+    "caveat": "Kanlaon Alert Level 2 as of 9 Dec 2026. Do not enter restricted zones; check current PHIVOLCS and local tourism clearance, including river/lahar hazards.",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://www.pna.gov.ph/articles/1239708",
+        "label": "Named location source",
+        "summary": "Natural spring-fed pools documented by tourism guides; previous volcano-related closures mean current access must be confirmed.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15262&lang=en",
+        "label": "PHIVOLCS 9 December bulletin",
+        "summary": "Alert Level 2 (increased unrest); local access must be verified.",
+        "kind": "Official safety notice",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "fresh-078",
+    "name": "Ezy Falls",
+    "town": "Guintubdan, La Carlota",
+    "area": "Negros Occidental",
+    "kind": "Waterfall",
+    "focus": "Waterfall",
+    "swim": "Check first",
+    "note": "Named waterfall in Sitio Guintubdan, Barangay Ara-al, documented in local travel video.",
+    "source": "https://www.youtube.com/watch?v=RZeV70UmS3k",
+    "access": "Ask local guides or barangay officials before visiting.",
+    "caveat": "Kanlaon Alert Level 2 as of 9 Dec 2026. Do not enter restricted zones; check current PHIVOLCS and local tourism clearance, including river/lahar hazards.",
+    "lat": null,
+    "lon": null,
+    "coord_source": "",
+    "evidence": [
+      {
+        "url": "https://www.youtube.com/watch?v=RZeV70UmS3k",
+        "label": "Named location source",
+        "summary": "Named waterfall in Sitio Guintubdan, Barangay Ara-al, documented in local travel video.",
+        "kind": "Published source",
+        "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15262&lang=en",
+        "label": "PHIVOLCS 9 December bulletin",
+        "summary": "Alert Level 2 (increased unrest); local access must be verified.",
+        "kind": "Official safety notice",
+        "reviewed_at": "2026-12-09"
+      }
+    ]
   }
 ]

@@ -340,6 +340,14 @@
         "url": "https://www.tiktok.com/@ridivingph/video/7621931471401618709",
         "title": "Bacong Port freediving post",
         "match": "Existing source link; exact underwater section or pool may vary."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=oDCcJtzgU2Q",
+        "title": "Free Dive in Dauin Sanctuary and Bacong Pier.",
+        "match": "Named site in public listing; footage not independently inspected.",
+        "video_id": "oDCcJtzgU2Q",
+        "thumbnail": "https://i.ytimg.com/vi/oDCcJtzgU2Q/hqdefault.jpg"
       }
     ],
     "searched": true
@@ -489,6 +497,28 @@
         "url": "https://www.facebook.com/tourismamlannew/videos/dive-into-tandayag-marine-sanctuary-nestled-in-the-breathtaking-tanon-strait-pro/796946993291576/",
         "title": "Amlan tourism underwater video",
         "match": "Existing source link; exact underwater section or pool may vary."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=XEHZcpMfCHE",
+        "title": "Tandayag Marine Sanctuary",
+        "match": "Named site in public listing; footage not independently inspected.",
+        "video_id": "XEHZcpMfCHE",
+        "thumbnail": "https://i.ytimg.com/vi/XEHZcpMfCHE/hqdefault.jpg"
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=uHNneJHzuhY",
+        "title": "Stingray on the Move: Tandayag’s Underwater Explorer",
+        "match": "Named site in public listing; footage not independently inspected.",
+        "video_id": "uHNneJHzuhY",
+        "thumbnail": "https://i.ytimg.com/vi/uHNneJHzuhY/hqdefault.jpg"
+      },
+      {
+        "type": "facebook",
+        "url": "https://facebook.com/tourismamlannew/videos/tandayag-marine-sanctuary-love-the-ocean-is-glowing-keep-it-that-waytandayag-mar/881521761060332",
+        "title": "1K views · 28 reactions | Tandayag Marine Sanctuary Love The ocean...",
+        "match": "Named site in public listing; footage not independently inspected."
       }
     ],
     "searched": true
@@ -826,6 +856,14 @@
         "title": "Welcome to Wellbeach Dive Resort!",
         "thumbnail": "https://i.ytimg.com/vi/kPneMOogDDI/hqdefault.jpg",
         "match": "Site name matched in video title; footage not independently inspected."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=BYchrHyZFR8",
+        "title": "Coastal Diving in Zamboanguita (Wellbeach Dive Resort)",
+        "match": "Named site in public listing; footage not independently inspected.",
+        "video_id": "BYchrHyZFR8",
+        "thumbnail": "https://i.ytimg.com/vi/BYchrHyZFR8/hqdefault.jpg"
       }
     ],
     "searched": true
@@ -1171,7 +1209,16 @@
   },
   "fresh-007": {
     "photos": [],
-    "videos": [],
+    "videos": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=72A46PMTefA",
+        "title": "Hiking to Baslay Hot Springs, Dauin",
+        "match": "Named location or resort in listing; may cover the surrounding area.",
+        "video_id": "72A46PMTefA",
+        "thumbnail": "https://i.ytimg.com/vi/72A46PMTefA/hqdefault.jpg"
+      }
+    ],
     "searched": true
   },
   "fresh-008": {
@@ -1285,7 +1332,16 @@
   },
   "fresh-012": {
     "photos": [],
-    "videos": [],
+    "videos": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ndTCAWZWEzo",
+        "title": "Guiwanon Spring Mangrove Park",
+        "match": "Named location or resort in listing; may cover the surrounding area.",
+        "video_id": "ndTCAWZWEzo",
+        "thumbnail": "https://i.ytimg.com/vi/ndTCAWZWEzo/hqdefault.jpg"
+      }
+    ],
     "searched": true
   },
   "fresh-013": {
@@ -1485,7 +1541,16 @@
   },
   "fresh-018": {
     "photos": [],
-    "videos": [],
+    "videos": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=503uNQzTSuI",
+        "title": "Nailig Lake Mt. Talinis",
+        "match": "Named location or resort in listing; may cover the surrounding area.",
+        "video_id": "503uNQzTSuI",
+        "thumbnail": "https://i.ytimg.com/vi/503uNQzTSuI/hqdefault.jpg"
+      }
+    ],
     "searched": true
   },
   "fresh-019": {
@@ -1716,7 +1781,16 @@
   },
   "fresh-028": {
     "photos": [],
-    "videos": [],
+    "videos": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=D68LhMHVkbo",
+        "title": "Naparil–Cantalina Falls",
+        "match": "Named location or resort in listing; may cover the surrounding area.",
+        "video_id": "D68LhMHVkbo",
+        "thumbnail": "https://i.ytimg.com/vi/D68LhMHVkbo/hqdefault.jpg"
+      }
+    ],
     "searched": true
   },
   "fresh-029": {
@@ -1729,6 +1803,14 @@
         "title": "Majestic CANTALINA FALLS and PASALAN RIVER • Amlan, Negros Oriental | Philippines Travel Vlog",
         "thumbnail": "https://i.ytimg.com/vi/k3HaVs193Qs/hqdefault.jpg",
         "match": "Site name matched in video title; footage not independently inspected."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=D68LhMHVkbo",
+        "title": "Naparil–Cantalina Falls",
+        "match": "Named location or resort in listing; may cover the surrounding area.",
+        "video_id": "D68LhMHVkbo",
+        "thumbnail": "https://i.ytimg.com/vi/D68LhMHVkbo/hqdefault.jpg"
       }
     ],
     "searched": true
@@ -2226,7 +2308,16 @@
   },
   "fresh-056": {
     "photos": [],
-    "videos": [],
+    "videos": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Bx5_Fx02hFo",
+        "title": "Mambukal resort nature trip",
+        "match": "Named location or resort in listing; may cover the surrounding area.",
+        "video_id": "Bx5_Fx02hFo",
+        "thumbnail": "https://i.ytimg.com/vi/Bx5_Fx02hFo/hqdefault.jpg"
+      }
+    ],
     "searched": true
   },
   "fresh-057": {
@@ -2236,7 +2327,16 @@
   },
   "fresh-058": {
     "photos": [],
-    "videos": [],
+    "videos": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=m0mjkAdxX9I",
+        "title": "Mambukal resort and sulfur hot springs",
+        "match": "Named location or resort in listing; may cover the surrounding area.",
+        "video_id": "m0mjkAdxX9I",
+        "thumbnail": "https://i.ytimg.com/vi/m0mjkAdxX9I/hqdefault.jpg"
+      }
+    ],
     "searched": true
   },
   "fresh-059": {
@@ -2391,6 +2491,110 @@
     "photos": [],
     "videos": [],
     "searched": true
+  },
+  "fresh-065": {
+    "photos": [],
+    "videos": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=4jgNHGhKnPU",
+        "title": "Kawa river swimming hole",
+        "match": "Source listing names the location; footage not independently inspected.",
+        "video_id": "4jgNHGhKnPU",
+        "thumbnail": "https://i.ytimg.com/vi/4jgNHGhKnPU/hqdefault.jpg"
+      }
+    ],
+    "searched": false
+  },
+  "fresh-066": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-067": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-068": {
+    "photos": [],
+    "videos": [
+      {
+        "type": "facebook",
+        "url": "https://www.facebook.com/municipalityofayungon/videos/the-majestic-twin-falls-in-barangay-maaslum/3654192561473112/",
+        "title": "Maaslum Twin Falls / Pagsalsalan",
+        "match": "Source listing names the location; footage not independently inspected."
+      }
+    ],
+    "searched": false
+  },
+  "fresh-069": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-070": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-071": {
+    "photos": [],
+    "videos": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=y_QwV3QuQZY",
+        "title": "Mansanagan Falls",
+        "match": "Source listing names the location; footage not independently inspected.",
+        "video_id": "y_QwV3QuQZY",
+        "thumbnail": "https://i.ytimg.com/vi/y_QwV3QuQZY/hqdefault.jpg"
+      }
+    ],
+    "searched": false
+  },
+  "fresh-072": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-073": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-074": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-075": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-076": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-077": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-078": {
+    "photos": [],
+    "videos": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=RZeV70UmS3k",
+        "title": "Ezy Falls",
+        "match": "Source listing names the location; footage not independently inspected.",
+        "video_id": "RZeV70UmS3k",
+        "thumbnail": "https://i.ytimg.com/vi/RZeV70UmS3k/hqdefault.jpg"
+      }
+    ],
+    "searched": false
   },
   "new-100": {
     "photos": [],
@@ -2748,6 +2952,46 @@
         "title": "Mantalip Reef Bindoy, Neg. Or. || Underwater Sightings",
         "thumbnail": "https://i.ytimg.com/vi/pgEIczhsIq0/hqdefault.jpg",
         "match": "Site name matched in video title; footage not independently inspected."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=CiK8YRbZiO0",
+        "title": "Mantalip Reef",
+        "match": "Named site in public listing; footage not independently inspected.",
+        "video_id": "CiK8YRbZiO0",
+        "thumbnail": "https://i.ytimg.com/vi/CiK8YRbZiO0/hqdefault.jpg"
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=u72Uc6hEJFY",
+        "title": "Mantalip dive",
+        "match": "Named site in public listing; footage not independently inspected.",
+        "video_id": "u72Uc6hEJFY",
+        "thumbnail": "https://i.ytimg.com/vi/u72Uc6hEJFY/hqdefault.jpg"
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=4CxByjZS6j4",
+        "title": "Mantalip Reef in Bindoy - Negros Oriental",
+        "match": "Named site in public listing; footage not independently inspected.",
+        "video_id": "4CxByjZS6j4",
+        "thumbnail": "https://i.ytimg.com/vi/4CxByjZS6j4/hqdefault.jpg"
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=xdDmVZARRME",
+        "title": "Mantalip Reef Bindoy Negros Oriental",
+        "match": "Named site in public listing; footage not independently inspected.",
+        "video_id": "xdDmVZARRME",
+        "thumbnail": "https://i.ytimg.com/vi/xdDmVZARRME/hqdefault.jpg"
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=O753k5hDxCU",
+        "title": "The Way I Sea It | Mantalip Reef | Bindoy, Negros Oriental",
+        "match": "Named site in public listing; footage not independently inspected.",
+        "video_id": "O753k5hDxCU",
+        "thumbnail": "https://i.ytimg.com/vi/O753k5hDxCU/hqdefault.jpg"
       }
     ],
     "searched": true
@@ -2875,6 +3119,12 @@
         "title": "AMAZING dive in Sipalay!  Toscana Reef, Feb 2020",
         "thumbnail": "https://i.ytimg.com/vi/-EPSNW5jcqo/hqdefault.jpg",
         "match": "Site name matched in video title; footage not independently inspected."
+      },
+      {
+        "type": "facebook",
+        "url": "https://www.facebook.com/islandlivingchannel.tv/videos/sipalay/582634826878981/",
+        "title": "Toscana Reef is a dive site located in SIPALAY, a city in the province of ...",
+        "match": "Named site in public listing; footage not independently inspected."
       }
     ],
     "searched": true
@@ -3355,6 +3605,22 @@
         "title": "Scuba diving Philippines - Kookoo's Nest Resort - Negros Oriental",
         "thumbnail": "https://i.ytimg.com/vi/OFF4NqSUqBs/hqdefault.jpg",
         "match": "Site name matched in video title; footage not independently inspected."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=IVvX2iz6vhs",
+        "title": "Kookoo’s nest. A silent paradise in negros oriental.",
+        "match": "Named site in public listing; footage not independently inspected.",
+        "video_id": "IVvX2iz6vhs",
+        "thumbnail": "https://i.ytimg.com/vi/IVvX2iz6vhs/hqdefault.jpg"
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Mi-AnJcjM2I",
+        "title": "Negros Oriental Snorkeling at Kookoo's Nest in Siaton",
+        "match": "Named site in public listing; footage not independently inspected.",
+        "video_id": "Mi-AnJcjM2I",
+        "thumbnail": "https://i.ytimg.com/vi/Mi-AnJcjM2I/hqdefault.jpg"
       }
     ],
     "searched": true
@@ -3445,6 +3711,12 @@
         "title": "Diving Dauin & Apo Island With Atmosphere Resort | Philippines | 4K HDR | 2024",
         "thumbnail": "https://i.ytimg.com/vi/8EuFV8Teaxg/hqdefault.jpg",
         "match": "Site name matched in video title; footage not independently inspected."
+      },
+      {
+        "type": "facebook",
+        "url": "https://facebook.com/LiteShippingCorporation/videos/apo-island-marine-sanctuary-established-in-1982-in-negros-oriental-philippines-i/1456505172437526",
+        "title": "Apo Island Marine Sanctuary, established in 1982 in Negros Oriental, Philippines, is a world renowned, community-managed, no-take reserve and a pioneer in coral reef conservation. ",
+        "match": "Named site in public listing; footage not independently inspected."
       }
     ],
     "searched": true
@@ -3489,6 +3761,12 @@
         "title": "Tubod Beach | Best Snorkeling Spot in Siquijor",
         "thumbnail": "https://i.ytimg.com/vi/Ms3TuT1opbg/hqdefault.jpg",
         "match": "Site name matched in video title; footage not independently inspected."
+      },
+      {
+        "type": "tiktok",
+        "url": "https://www.tiktok.com/@traveling.princess/video/7642904163382234389",
+        "title": "Go snorkeling with me at Tubod Marine Sanctuary, Siquijor, Philippines + entrance fee and directions to go there #tubodbeach #snorkeling #siquijor #philippines",
+        "match": "Named site in public listing; footage not independently inspected."
       }
     ],
     "searched": true
@@ -3648,6 +3926,14 @@
         "title": "Diving in Tulapos and Caticugan Marine Sanctuary , Siquijor Island Philippines",
         "thumbnail": "https://i.ytimg.com/vi/bu75mG7SpuI/hqdefault.jpg",
         "match": "Site name matched in video title; footage not independently inspected."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=3DGloKklpSQ",
+        "title": "Tulapos,  Marine sanctuary. Siquijor,  Philippines",
+        "match": "Named site in public listing; footage not independently inspected.",
+        "video_id": "3DGloKklpSQ",
+        "thumbnail": "https://i.ytimg.com/vi/3DGloKklpSQ/hqdefault.jpg"
       }
     ],
     "searched": true
