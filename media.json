@@ -104,7 +104,41 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.kawayanholidayresort.com/wp-content/uploads/2024/01/IMG_20181219_185156-1200x675.jpg",
+        "url": "https://www.kawayanholidayresort.com/snorkeling/",
+        "title": "Diving Center Kawayan Holiday Resort Siquijor",
+        "publisher": "Kawayan Holiday Resort",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.kawayanholidayresort.com/wp-content/uploads/2024/01/IMG_20181209_090716-1200x675.jpg",
+        "url": "https://www.kawayanholidayresort.com/snorkeling/",
+        "title": "Diving Center Kawayan Holiday Resort Siquijor",
+        "publisher": "Kawayan Holiday Resort",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.kawayanholidayresort.com/wp-content/uploads/2024/01/IMG_20210828_115546-1200x675.jpg",
+        "url": "https://www.kawayanholidayresort.com/snorkeling/",
+        "title": "Diving Center Kawayan Holiday Resort Siquijor",
+        "publisher": "Kawayan Holiday Resort",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.kawayanholidayresort.com/wp-content/uploads/2024/04/IMG_20181209_081015.jpg",
+        "url": "https://www.kawayanholidayresort.com/snorkeling/",
+        "title": "Kawayan Holiday Resort - Snorkeling in Siquijor",
+        "publisher": "Kawayan Holiday Resort",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "coast-279": {
     "photos": [],
@@ -255,7 +289,17 @@
   "coast-295": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.escapenormal.com/wp-content/uploads/2023/10/Screenshot-2023-10-30-172605.jpg",
+        "url": "https://escapenormal.com/things-to-do-in-lakawon-island",
+        "title": "Things to Do in Lakawon Island: A Comprehensive Guide",
+        "publisher": "EscapeNormal",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "coast-296": {
     "photos": [],
@@ -791,6 +835,14 @@
         "title": "Amazing Snorkelling at Uzi's Beach in Dauin, Philippines",
         "thumbnail": "https://i.ytimg.com/vi/hy9N3uTi6tU/hqdefault.jpg",
         "match": "Site name matched in video title; footage not independently inspected."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=krT-fDncGbs",
+        "video_id": "krT-fDncGbs",
+        "title": "Uzi Beach Resort, Dauin — beach visit",
+        "thumbnail": "https://i.ytimg.com/vi/krT-fDncGbs/hqdefault.jpg",
+        "match": "Named site in source; preview may show beach or another stop in the same video."
       }
     ],
     "searched": true
@@ -798,7 +850,25 @@
   "dec-237": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://reefwander.com/og/sites/dauin--blue-house.png",
+        "url": "https://reefwander.com/diving/dauin/blue-house/",
+        "title": "Blue House, Dauin: Sand Slope Dive, to 25 m | Reefwander",
+        "publisher": "Reefwander",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://latortuediving.com/assets/Pictures/Dive Sites/Optimized/Talisay.webp",
+        "url": "https://latortuediving.com/diving-sites",
+        "title": "Talisay 2 Sea Dream reef modules",
+        "publisher": "La Tortue Diving Center",
+        "match": "Named image caption"
+      }
+    ]
   },
   "dec-238": {
     "photos": [],
@@ -820,7 +890,25 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://my.divessi.com/img_center/763232/6316a5095c6f7_DC_Image_763232_shop_outside.png",
+        "url": "https://www.scubago.com/en/explore/destination/dauin-and-dumaguete-9751712",
+        "title": "Silver Reef Dive Resort Dauin, Silver Reef Dive Resort",
+        "publisher": "www.scubago.com",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://cdn.divessi.com/cached/divesites/38/71/20/images/1661935927_387120_3245254.png/400.jpg",
+        "url": "https://www.scubago.com/en/explore/destination/dauin-and-dumaguete-9751712",
+        "title": "SILVER REEF HOUSE REEF  (★4.6)",
+        "publisher": "www.scubago.com",
+        "match": "Named image caption"
+      }
+    ]
   },
   "dec-239": {
     "photos": [],
@@ -866,7 +954,33 @@
         "thumbnail": "https://i.ytimg.com/vi/BYchrHyZFR8/hqdefault.jpg"
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://wellbeach.com/wp-content/uploads/2021/03/Scuba-Diving-in-Zamboaguita-1500x430.jpg",
+        "url": "https://wellbeach.com/wellbeach-dive-sites/",
+        "title": "Scuba Diving at Wellbeach",
+        "publisher": "Wellbeach Dive Resort - Zamboanguita",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://wellbeach.com/wp-content/uploads/2021/04/Scuba-Diving-in-Wellbeach-Dive-Resort.jpg",
+        "url": "https://wellbeach.com/wellbeach-dive-sites/",
+        "title": "Scuba Diving in Wellbeach Dive Resort",
+        "publisher": "Wellbeach Dive Resort - Zamboanguita",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://wellbeach.com/wp-content/uploads/2021/04/Apo-Island-Turtle-Over-Corals.jpg",
+        "url": "https://wellbeach.com/wellbeach-dive-sites/",
+        "title": "Scuba Diving | Dive Sites - Wellbeach Dive Resort - Zamboanguita",
+        "publisher": "Wellbeach Dive Resort - Zamboanguita",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "dec-243": {
     "photos": [],
@@ -880,12 +994,40 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://my.divessi.com/img_center/763295/67d136250b59e_DC_Image_763295_shop_outside.png",
+        "url": "https://www.scubago.com/en/explore/destination/negros-9753630",
+        "title": "MAHI MAHI DIVE RESORT",
+        "publisher": "www.scubago.com",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://cdn.divessi.com/cached/divesites/83/64/59/images/67da57b1f41c6_836459_763295.png/400.jpg",
+        "url": "https://www.scubago.com/en/explore/destination/negros-9753630",
+        "title": "Mahi Mahi House Reef  (★4.5)",
+        "publisher": "www.scubago.com",
+        "match": "Named image caption"
+      }
+    ]
   },
   "dec-244": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://ak-d.tripcdn.com/images/0586112000souu8ju8EB3_R_960_660_R5_D.jpg",
+        "url": "https://www.trip.com/hotels/zamboanguita-hotel-detail-2091096/kavs-beach-resort/",
+        "title": "Kav's Beach Resort (Zamboanguita) - Prices, Reviews & Deals 2026 | Trip.com",
+        "publisher": "Kav's Beach Resort",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "dec-245": {
     "photos": [],
@@ -1125,7 +1267,25 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.lakwatsero.com/wp-content/uploads/2018/11/Kansalakan-Enchanted-River.jpg",
+        "url": "https://lakwatsero.com/spots/kansalakan-enchanted-river-guihulngan",
+        "title": "Kansalakan Enchanted River",
+        "publisher": "Lakwatsero",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.lakwatsero.com/wp-content/uploads/2018/11/Kansalakan-Enchanted-River-01.jpg",
+        "url": "https://lakwatsero.com/spots/kansalakan-enchanted-river-guihulngan",
+        "title": "Kansalakan Enchanted River",
+        "publisher": "Lakwatsero",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-004": {
     "photos": [
@@ -1200,7 +1360,17 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://tejerohighlandresort.com/wp-content/uploads/2016/04/tejero-new-pic-160x58.jpg",
+        "url": "https://tejerohighlandresort.com/facilities/",
+        "title": "tejero-new-pic",
+        "publisher": "Tejero Highland Resort and Adventure Park",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-006": {
     "photos": [],
@@ -1219,7 +1389,17 @@
         "thumbnail": "https://i.ytimg.com/vi/72A46PMTefA/hqdefault.jpg"
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.visitdauin.com/things-to-do/baslay-hot-spring/opengraph-image?a9984f4560800dc0",
+        "url": "https://www.visitdauin.com/things-to-do/baslay-hot-spring",
+        "title": "Soak in Baslay Hot Spring · Visit Dauin",
+        "publisher": "Visit Dauin",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "fresh-008": {
     "photos": [],
@@ -1263,7 +1443,41 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_bIa679y3Nkj-gaqRzxXrftUt5ao4SJ0s_GDYAZsPO5k6ounhgKvbBUWWC_4QvE-y5NWcCvYyaIjfLrAlictbH6Nj54lMVvMwONKLtqKI6sdqYOcGgKMLt01kc03MNoGdlCYnmzMncGUX/s1600/red-rock-hot-spring-negros-01.jpg",
+        "url": "https://www.pinoytravelogue.com/2016/11/travel-guide-pulangbato-falls-red-rock-hot-spring.html",
+        "title": "Red Rock Hot Spring",
+        "publisher": "Pinoy Travelogue | A Philippine travel blog by DJ Rivera",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGPzJQRW-dDFZUK1PiNdYH_Y8X0LIconv1a-44otsjAaMawzDRkblsYdoHWqd0E7fU0HmllquB6YBpAWhCzVZdOClcgp1c7FiUnCHEOEii7EGYg04R61SzQnr1ToBoBx76zYDEgqMd2nyH/s1600/red-rock-hot-spring-negros-02.jpg",
+        "url": "https://www.pinoytravelogue.com/2016/11/travel-guide-pulangbato-falls-red-rock-hot-spring.html",
+        "title": "A warm bath at Red Rock Hot Spring",
+        "publisher": "Pinoy Travelogue | A Philippine travel blog by DJ Rivera",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpbw10ecI_RY8dLbwnVAePs1JOj6fuLI-FjUCMUX6UhLDgMzQlTHXPRveWS63lzzeoe1vIF9cqIRVT-CAOznLFlu75_KQV7cjiZuwk4ZUpcm5qQO_FVokNhdmprXXGWyh9XmrsVqQghsQy/s72-c/dumaguete-in-photos-25.jpg",
+        "url": "https://www.pinoytravelogue.com/2016/11/travel-guide-pulangbato-falls-red-rock-hot-spring.html",
+        "title": "NEGROS ORIENTAL | Pulangbato Falls, Red Rock Hot Spring — a Warm and Cool Treat from Valencia (A Travel Guide)",
+        "publisher": "Pinoy Travelogue | A Philippine travel blog by DJ Rivera",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpbw10ecI_RY8dLbwnVAePs1JOj6fuLI-FjUCMUX6UhLDgMzQlTHXPRveWS63lzzeoe1vIF9cqIRVT-CAOznLFlu75_KQV7cjiZuwk4ZUpcm5qQO_FVokNhdmprXXGWyh9XmrsVqQghsQy/s1600/dumaguete-in-photos-25.jpg",
+        "url": "https://www.pinoytravelogue.com/2016/11/travel-guide-pulangbato-falls-red-rock-hot-spring.html",
+        "title": "NEGROS ORIENTAL | Pulangbato Falls, Red Rock Hot Spring — a Warm and Cool Treat from Valencia (A Travel Guide)",
+        "publisher": "Pinoy Travelogue | A Philippine travel blog by DJ Rivera",
+        "match": "Publisher link-preview image; may depict the surrounding site"
+      }
+    ]
   },
   "fresh-010": {
     "photos": [
@@ -1314,7 +1528,17 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhS2PYphnxOAFS6jnCId7Q-MMxVADf0ZWUpGRH1X5ydSGAnErq6lItPaUyhixz4JJPJoQ1vGdxro35Tqz83vGZAuZN7LiPRJU8zX5hupGXFjkPCxoCNfAaNr0rUiGCPMjfO6y2OMcN6-yw/?imgmax=800",
+        "url": "https://www.lakadpilipinas.com/2012/06/siquijor-capilays-spring-park-at-san.html",
+        "title": "Natural Pool at Capilay Spring Park",
+        "publisher": "Lakad Pilipinas",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-011": {
     "photos": [],
@@ -1328,7 +1552,17 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.siquijortravelguide.com/airo-assets/images/attractions/bolo-bolo-spring",
+        "url": "https://www.siquijortravelguide.com/explore",
+        "title": "Vivid turquoise natural spring pool surrounded by tropical palms and jungle, Bolo Bolo Cold Spring, Siquijor",
+        "publisher": "www.siquijortravelguide.com",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-012": {
     "photos": [],
@@ -1342,7 +1576,49 @@
         "thumbnail": "https://i.ytimg.com/vi/ndTCAWZWEzo/hqdefault.jpg"
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGNlbckxTYGU8YgbdKyIi3Eo-59akuKHC4yIU5BQAkTUyoX0wmgzIcq9-31IaSH0xRIZQMbL0E6FYwnjalbqZAjlccGnA_kb8dGcNcQPykiwirV22k3G2svfnhmk5HixKzvxFrvokOJky9/s1600/1.jpg",
+        "url": "https://lakadpilipinas.com/2016/06/guiwanon-spring-park-siquijor.html",
+        "title": "Guiwanon Spring Park Siquijor Guiwanon Spring Park Siquijor",
+        "publisher": "Lakad Pilipinas",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-9qD3A1X_CdtR0rWxLa16YQTplgX4PJWjsRwE13llEHPd3u65pyjMXpIzaGT8B-8b-die_ga9JGQnZFXkuoxzScL__SdRs4HLQlwljeIlfSRH6na0WXaEM7c3EbDM3IGPGAxG5dWykig3/s1600/2.jpg",
+        "url": "https://lakadpilipinas.com/2016/06/guiwanon-spring-park-siquijor.html",
+        "title": "Guiwanon Spring Park Siquijor Guiwanon Spring Park Siquijor",
+        "publisher": "Lakad Pilipinas",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjp9RldzmWbhbiEe_3YfHRZX7poZDEPBGRdA6SNinsGSVl4LbNh_7pFBn5d-_3AYMtBBNzO7Du-MV0FuJFbJPo9crihYtwf2iVppXoxytMZzKjTcXYZn6pqE611-qsWPZdfypScwweGr3u_/s1600/3.jpg",
+        "url": "https://lakadpilipinas.com/2016/06/guiwanon-spring-park-siquijor.html",
+        "title": "Guiwanon Spring Park Siquijor Guiwanon Spring Park Siquijor",
+        "publisher": "Lakad Pilipinas",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpdrfvnj5epW0jN4xgQWZyAowBtPN6EqA9rzg9qria_NQAMVLnGqcH-_eprC6O4hyphenhyphen_Ul_L8I1HaX-Ju70fv0aeaG5LPDhKGu3cyCQ8qfWKpMA9ENjB-VAZer5-AfxMLm-8vNxida1LJIEd/s1600/4.jpg",
+        "url": "https://lakadpilipinas.com/2016/06/guiwanon-spring-park-siquijor.html",
+        "title": "Guiwanon Spring Park Siquijor Guiwanon Spring Park Siquijor",
+        "publisher": "Lakad Pilipinas",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUs5tCbIFgoNifgDC1B20J75HO1OuUJt8-lqaXHK__baFqgTBJh6D47fELkAQ8BxkkzLtPMLnYeJb8jZ8c3ESO1zmT3J-NB-MFbquj35o70P0-JE-XWtdP1dqJ6ZTaReOn-Te21zwE0pD1/s1600/5.jpg",
+        "url": "https://lakadpilipinas.com/2016/06/guiwanon-spring-park-siquijor.html",
+        "title": "Guiwanon Spring Park Siquijor Guiwanon Spring Park Siquijor",
+        "publisher": "Lakad Pilipinas",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-013": {
     "photos": [
@@ -1403,7 +1679,17 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.siquijorislander.com/og-cover.png",
+        "url": "https://www.siquijorislander.com/nature/old-enchanted-balete-tree-balete",
+        "title": "Old Enchanted Balete Tree — Lazi, Siquijor | SiquijorIslander",
+        "publisher": "SiquijorIslander by Don",
+        "match": "Publisher link-preview image; may depict the surrounding site"
+      }
+    ]
   },
   "fresh-014": {
     "photos": [
@@ -1416,6 +1702,16 @@
         "license": "CC BY 2.0",
         "license_url": "https://creativecommons.org/licenses/by/2.0",
         "match": "Site name in Commons metadata; exact pool or reef section may vary."
+      },
+      {
+        "type": "photo",
+        "url": "https://www.flickr.com/photos/7137303@N04/3000351597",
+        "thumbnail": "https://api.openverse.org/v1/images/d4a9c35c-60b7-4bb9-aad8-45d7d99b7452/thumb/",
+        "title": "Lake Balanan",
+        "author": "rocker_jkb",
+        "license": "BY",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "match": "Openverse licensed photo; site name matched in metadata."
       }
     ],
     "videos": [
@@ -1436,7 +1732,41 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://thehappytrip.com/wp-content/uploads/2018/11/IMG_20181020_100959.jpg",
+        "url": "https://thehappytrip.com/2018/11/balanan-siaton-negros-oriental-travel-guide/",
+        "title": "2018 LAKE BALANAN,SIATON,NEGROS ORIENTAL TRAVEL GUIDE | TIPS + BUDGET",
+        "publisher": "thehappytrip.com",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://thehappytrip.com/wp-content/uploads/2018/11/balanan.jpg",
+        "url": "https://thehappytrip.com/2018/11/balanan-siaton-negros-oriental-travel-guide/",
+        "title": "2018 LAKE BALANAN,SIATON,NEGROS ORIENTAL TRAVEL GUIDE | TIPS + BUDGET",
+        "publisher": "thehappytrip.com",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://thehappytrip.com/wp-content/uploads/2018/11/IMG_20181020_124638.jpg",
+        "url": "https://thehappytrip.com/2018/11/balanan-siaton-negros-oriental-travel-guide/",
+        "title": "2018 LAKE BALANAN,SIATON,NEGROS ORIENTAL TRAVEL GUIDE | TIPS + BUDGET",
+        "publisher": "thehappytrip.com",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://thehappytrip.com/wp-content/uploads/2018/11/1-1.jpg",
+        "url": "https://thehappytrip.com/2018/11/balanan-siaton-negros-oriental-travel-guide/",
+        "title": "2018 LAKE BALANAN,SIATON,NEGROS ORIENTAL TRAVEL GUIDE | TIPS + BUDGET",
+        "publisher": "thehappytrip.com",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-015": {
     "photos": [],
@@ -1474,6 +1804,36 @@
         "license": "CC BY 2.0",
         "license_url": "https://creativecommons.org/licenses/by/2.0",
         "match": "Site name in Commons metadata; exact pool or reef section may vary."
+      },
+      {
+        "type": "photo",
+        "url": "https://www.flickr.com/photos/60417477@N00/5388500469",
+        "thumbnail": "https://api.openverse.org/v1/images/2c44ed51-ba17-49c2-a27a-d73ec8e84ed6/thumb/",
+        "title": "TWIN LAKE BALINSASAYAO",
+        "author": "whologwhy",
+        "license": "BY",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "match": "Openverse licensed photo; site name matched in metadata."
+      },
+      {
+        "type": "photo",
+        "url": "https://www.flickr.com/photos/60417477@N00/5389116148",
+        "thumbnail": "https://api.openverse.org/v1/images/7c790de5-0f63-4325-a5e0-cb91b25a5e35/thumb/",
+        "title": "TWIN LAKE BALINSASAYAO",
+        "author": "whologwhy",
+        "license": "BY",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "match": "Openverse licensed photo; site name matched in metadata."
+      },
+      {
+        "type": "photo",
+        "url": "https://www.flickr.com/photos/60417477@N00/5389110950",
+        "thumbnail": "https://api.openverse.org/v1/images/db356be2-7731-4061-8045-def67da39905/thumb/",
+        "title": "TWIN LAKE BALINSASAYAO",
+        "author": "whologwhy",
+        "license": "BY",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "match": "Openverse licensed photo; site name matched in metadata."
       }
     ],
     "videos": [
@@ -1634,7 +1994,17 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://suroy.ph/wp-content/uploads/2024/06/casaroro-2.jpg",
+        "url": "https://suroy.ph/casaroro-falls-a-breathtaking-natural-wonder-in-dumaguete/",
+        "title": "Casaroro Falls in Valencia near Dumaguete.",
+        "publisher": "Suroy.ph",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-021": {
     "photos": [
@@ -1687,7 +2057,17 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://suroy.ph/wp-content/uploads/2025/03/pulangbatofalls-8.jpg",
+        "url": "https://suroy.ph/pulang-bato-falls/",
+        "title": "Pulang Bato Falls cascades down its signature red rocks, creating a breathtaking contrast against the lush green backdrop of Valencia, Negros Oriental.",
+        "publisher": "Suroy.ph",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-022": {
     "photos": [],
@@ -1755,7 +2135,8 @@
   "fresh-026": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": []
   },
   "fresh-027": {
     "photos": [],
@@ -1818,17 +2199,38 @@
   "fresh-030": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "url": "https://homes.ph/news/cantilan-falls-and-the-contribution-of-natural-attractions-to-tourism-sustainability-in-negros-oriental",
+        "thumbnail": "https://filipinohomes123.s3.ap-southeast-1.amazonaws.com/homestv/articles/6155889c-d779-43a6-8a06-1966045a2331.webp",
+        "title": "Cantilan Falls and the Contribution of Natural Attractions to Tourism Sustainability in Negros Oriental",
+        "publisher": "Homes.ph News",
+        "match": "Publisher link-preview image; may show surrounding attraction"
+      }
+    ]
   },
   "fresh-031": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "url": "https://enroutenegros.wordpress.com/2016/03",
+        "thumbnail": "https://enroutenegros.wordpress.com/wp-content/uploads/2016/03/12674468_1323791204313283_1192932798_n.jpg?w=672&h=372&crop=1",
+        "title": "Naibid Falls-Amlan",
+        "publisher": "enroutenegros.wordpress.com",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-032": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": []
   },
   "fresh-033": {
     "photos": [],
@@ -1980,7 +2382,25 @@
   "fresh-039": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "url": "https://enroutenegros.wordpress.com/tag/negros-waterfalls",
+        "thumbnail": "https://enroutenegros.wordpress.com/wp-content/uploads/2019/10/74235457_3692849857407394_8536081543263682560_o.jpg?w=672&h=372&crop=1",
+        "title": "Cabuag falls:Sitio Lunoy,Brgy Kalumboyan, Bayawan City,Negros Oriental",
+        "publisher": "enroutenegros.wordpress.com",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "url": "https://enroutenegros.wordpress.com/2019/10/24/cabuag-fallssitio-lunoybrgy-kalumboyan-bayawan-citynegros-oriental/",
+        "thumbnail": "https://i0.wp.com/enroutenegros.wordpress.com/wp-content/uploads/2019/10/74235457_3692849857407394_8536081543263682560_o.jpg?fit=1200%2C800&ssl=1",
+        "title": "Cabuag falls:Sitio Lunoy,Brgy Kalumboyan, Bayawan City,Negros Oriental",
+        "publisher": "enroutenegros.wordpress.com",
+        "match": "Publisher link-preview image; may show surrounding attraction"
+      }
+    ]
   },
   "fresh-040": {
     "photos": [],
@@ -2111,10 +2531,22 @@
   "fresh-045": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": []
   },
   "fresh-046": {
-    "photos": [],
+    "photos": [
+      {
+        "type": "photo",
+        "url": "https://www.flickr.com/photos/37441499@N07/6748743655",
+        "thumbnail": "https://api.openverse.org/v1/images/80add0c5-e5a6-44bd-976c-2a8964af1718/thumb/",
+        "title": "Cambugahay Falls, Siquijor",
+        "author": "JMParrone",
+        "license": "BY-SA",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "match": "Openverse licensed photo; site name matched in metadata."
+      }
+    ],
     "videos": [
       {
         "type": "youtube",
@@ -2141,10 +2573,55 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://visitsiquijor.com/files/images/commons/cambugahay-falls-01-c02e145b-large.jpg",
+        "url": "https://visitsiquijor.com/places/cambugahay-falls",
+        "title": "Cambugahay Falls, Lazi, Siquijor",
+        "publisher": "Visit Siquijor",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://visitsiquijor.com/files/images/commons/cambugahay-falls-at-siguijor-d3a0f38e-large.jpg",
+        "url": "https://visitsiquijor.com/places/cambugahay-falls",
+        "title": "Cambugahay Falls and its turquoise pool, Lazi, Siquijor",
+        "publisher": "Visit Siquijor",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://visitsiquijor.com/files/images/commons/cambugahay-falls-34fceada-large.jpg",
+        "url": "https://visitsiquijor.com/places/cambugahay-falls",
+        "title": "The tiered cascades of Cambugahay Falls, Lazi, Siquijor",
+        "publisher": "Visit Siquijor",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://visitsiquijor.com/files/images/commons/cambugahay-falls-dsc00147-34018408676-dc03acbc-large.jpg",
+        "url": "https://visitsiquijor.com/places/cambugahay-falls",
+        "title": "Swimmers at the lower pool of Cambugahay Falls, Lazi, Siquijor",
+        "publisher": "Visit Siquijor",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-047": {
-    "photos": [],
+    "photos": [
+      {
+        "type": "photo",
+        "url": "https://www.flickr.com/photos/43846837@N00/8479247552",
+        "thumbnail": "https://api.openverse.org/v1/images/271dd0f2-3de5-44be-bf03-1df79ce63b04/thumb/",
+        "title": "Lugnason Falls",
+        "author": "mabi2000",
+        "license": "BY-SA",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "match": "Openverse licensed photo; site name matched in metadata."
+      }
+    ],
     "videos": [
       {
         "type": "youtube",
@@ -2171,12 +2648,40 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.fallsatlas.com/images/lugnason-falls.jpg",
+        "url": "https://www.fallsatlas.com/waterfalls/lugnason-falls",
+        "title": "Lugnason Falls in San Juan, Siquijor",
+        "publisher": "Falls Atlas",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.fallsatlas.com/waterfalls/lugnason-falls/opengraph-image?cc546b84cdeaffa0",
+        "url": "https://www.fallsatlas.com/waterfalls/lugnason-falls",
+        "title": "Lugnason Falls Siquijor: Guide & Directions",
+        "publisher": "Falls Atlas",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "fresh-048": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "url": "https://siquijor.xyz/articles/adventure/lugnason-falls-zodiac-falls",
+        "thumbnail": "https://images.unsplash.com/photo-1546587348-d12660c30c50?q=80&w=1200&auto=format",
+        "title": "Lugnason Falls (Zodiac Falls): Hidden Waterfall Adventure",
+        "publisher": "Siquijor.xyz",
+        "match": "Publisher link-preview image; may show surrounding attraction"
+      }
+    ]
   },
   "fresh-049": {
     "photos": [],
@@ -2198,7 +2703,17 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://visitsiquijor.com/files/images/pending-permission/laga-an-falls-01-1792115244296-large.jpg",
+        "url": "https://visitsiquijor.com/places/laga-an-falls",
+        "title": "Laga-An Falls, Lazi - Visit Siquijor",
+        "publisher": "Visit Siquijor",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "fresh-050": {
     "photos": [],
@@ -2240,9 +2755,27 @@
         "title": "SIQUIJOR Vlog 🇵🇭 | Cabugsayan Falls – Is This Better Than Cambugahay Falls?",
         "thumbnail": "https://i.ytimg.com/vi/8tbc44gLMFM/hqdefault.jpg",
         "match": "Site name matched in video title; footage not independently inspected."
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=nDsMgaD7ad0",
+        "video_id": "nDsMgaD7ad0",
+        "title": "Cambugahay, Cabugsayan and Lagaan — waterfall visit",
+        "thumbnail": "https://i.ytimg.com/vi/nDsMgaD7ad0/hqdefault.jpg",
+        "match": "Named site in source; preview may show beach or another stop in the same video."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://siquijor-island.com/wp-content/uploads/2017/07/IMG_20170717_125516-702x336.jpg",
+        "url": "https://siquijor-island.com/cabugsayan-falls",
+        "title": "Cabugsayan Falls",
+        "publisher": "siquijor-island.com",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-052": {
     "photos": [],
@@ -2264,12 +2797,32 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://visitsiquijor.com/files/images/pending-permission/kawasan-falls-and-cave-02-1791398038335-large.jpg",
+        "url": "https://visitsiquijor.com/places/kawasan-falls-and-cave",
+        "title": "Kawasan Falls and Cave, Lazi - Visit Siquijor",
+        "publisher": "Visit Siquijor",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "fresh-053": {
     "photos": [],
-    "videos": [],
-    "searched": true
+    "videos": [
+      {
+        "type": "youtube",
+        "video_id": "KVO82SMehHc",
+        "url": "https://www.youtube.com/watch?v=KVO82SMehHc",
+        "thumbnail": "https://i.ytimg.com/vi/KVO82SMehHc/hqdefault.jpg",
+        "title": "Cangbangag Falls Siquijor| Hiking in Isla Del Fuego",
+        "match": "Named attraction in video listing; footage not independently inspected."
+      }
+    ],
+    "searched": true,
+    "previews": []
   },
   "fresh-054": {
     "photos": [],
@@ -2304,7 +2857,17 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://i0.wp.com/ilonggotraveler.com/wp-content/uploads/2025/06/wp-17512555730474737872232636486889.jpg?fit=2000%2C1500&ssl=1",
+        "url": "https://ilonggotraveler.com/2025/06/30/travel-guide-malatan-og-falls-don-salvador-benedicto",
+        "title": "Travel Guide to Malatan-og Falls: Explore the Iconic ‘Cigarette Falls’ of Don Salvador Benedicto - Ilonggo Traveler",
+        "publisher": "Ilonggo Traveler",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "fresh-056": {
     "photos": [],
@@ -2367,7 +2930,25 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.fallsatlas.com/images/pulang-tubig-falls.jpg",
+        "url": "https://www.fallsatlas.com/waterfalls/pulang-tubig-falls",
+        "title": "Pulang Tubig Falls in Silay, Negros Occidental",
+        "publisher": "Falls Atlas",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.fallsatlas.com/waterfalls/pulang-tubig-falls/opengraph-image?cc546b84cdeaffa0",
+        "url": "https://www.fallsatlas.com/waterfalls/pulang-tubig-falls",
+        "title": "Pulang Tubig Falls Negros Occidental: Guide",
+        "publisher": "Falls Atlas",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "fresh-060": {
     "photos": [],
@@ -2427,7 +3008,25 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.fallsatlas.com/images/mag-aso-falls-negros.jpg",
+        "url": "https://www.fallsatlas.com/waterfalls/mag-aso-falls-negros",
+        "title": "Mag-Aso Falls in Kabankalan, Negros Occidental",
+        "publisher": "Falls Atlas",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.fallsatlas.com/waterfalls/mag-aso-falls-negros/opengraph-image?cc546b84cdeaffa0",
+        "url": "https://www.fallsatlas.com/waterfalls/mag-aso-falls-negros",
+        "title": "Mag-Aso Falls Kabankalan: Guide & Directions",
+        "publisher": "Falls Atlas",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "fresh-062": {
     "photos": [],
@@ -2509,7 +3108,8 @@
   "fresh-066": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": []
   },
   "fresh-067": {
     "photos": [],
@@ -2526,7 +3126,17 @@
         "match": "Source listing names the location; footage not independently inspected."
       }
     ],
-    "searched": false
+    "searched": false,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://i0.wp.com/enroutenegros.wordpress.com/wp-content/uploads/2019/09/16836660_1789499784409087_3681252631514010999_o.jpg?fit=1200%2C900&ssl=1",
+        "url": "https://enroutenegros.wordpress.com/2019/09/06/pagsalsalan-falls-maaslum-twin-falls-ayungonnegros-oriental/",
+        "title": "Pagsalsalan falls/Maaslum twin falls-Ayungon,Negros Oriental",
+        "publisher": "enroutenegros.wordpress.com",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "fresh-069": {
     "photos": [],
@@ -2535,7 +3145,16 @@
   },
   "fresh-070": {
     "photos": [],
-    "videos": [],
+    "videos": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=syNhy5fNe1Y",
+        "video_id": "syNhy5fNe1Y",
+        "title": "Mag-Aso Falls — municipal Bindoy video",
+        "thumbnail": "https://i.ytimg.com/vi/syNhy5fNe1Y/hqdefault.jpg",
+        "match": "Named site in source; preview may show beach or another stop in the same video."
+      }
+    ],
     "searched": false
   },
   "fresh-071": {
@@ -2560,7 +3179,17 @@
   "fresh-073": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": [
+      {
+        "type": "source_preview",
+        "url": "https://negrosisland.com/guide/padudusan-falls-natural-water-slide",
+        "thumbnail": "https://negrosisland.com/wp-content/plugins/directorist/assets/images/grid.jpg",
+        "title": "Padudusan Falls & Natural Water Slide",
+        "publisher": "Negros Island",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-074": {
     "photos": [],
@@ -2570,7 +3199,25 @@
   "fresh-075": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": [
+      {
+        "type": "source_preview",
+        "url": "https://www.trip.com/travel-guide/attraction/canlaon/quipot-falls-55850481/",
+        "thumbnail": "https://ak-d.tripcdn.com/images/0HJ1l12000ihlovu7FE35_W_960_0_R5_Q50.webp?proc=source/trip",
+        "title": "Quipot Falls",
+        "publisher": "TRIP.COM",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "url": "https://www.trip.com/travel-guide/attraction/canlaon/quipot-falls-55850481/",
+        "thumbnail": "https://ak-d.tripcdn.com/images/0HJ1l12000ihlovu7FE35.jpg",
+        "title": "Quipot Falls Tickets [2026] - Promos, Prices, Reviews & Opening Hours | Trip.com",
+        "publisher": "TRIP.COM",
+        "match": "Publisher link-preview image; may show surrounding attraction"
+      }
+    ]
   },
   "fresh-076": {
     "photos": [],
@@ -2599,27 +3246,82 @@
   "fresh-079": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": []
   },
   "fresh-080": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": [
+      {
+        "type": "source_preview",
+        "url": "https://www.lakadpilipinas.com/2013/07/balinsasayao-twin-lakes-negros-oriental.html",
+        "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBlI50g5M8KSkiH-zkP6VVHp8L63tN-toi6eMeRzTWhcJ1l8dIPZYdbzD8jOxd8woAFZ4yWgoQkh1fAl0MbuGzplCrcEFjxkhv3OqeA-T8zQssIm77Go2eKG3LjldCUQ3XzKz-6O7zUfs/s800/20121202-DUMAGUETE-D80-0084.jpg",
+        "title": "A Mini Lake, the Kabalin-an Pond, at the Twin Lakes of Balinsasayao A Mini Lake, the Kabalin-an Pond, at the Twin Lakes of Balinsasayao",
+        "publisher": "Lakad Pilipinas",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "url": "https://greegadventure.blogspot.com/2017/03/twin-lake.html",
+        "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1JjddW1yjIt1BBxZfMR8KZo5lcV19-w9vu6nf610H3KAq3Al1cbQZpP_lFfkiWl58RNsjvjb7KN5mgUgW3Af7ISGjLG5r-UsiQESgYPAd7XoYSTNCU7CTEygUwKfuDWgJsG9Zsfpnu7g/s400/P_20170205_115708_HDR_Fotor.jpg",
+        "title": "Lake Kabalin-an Lake Kabalin-an",
+        "publisher": "greegadventure.blogspot.com",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "url": "https://greegadventure.blogspot.com/2017/03/twin-lake.html",
+        "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDbcvdcCmj0JRdBIKPdq89qdC1DMzXK54VSBlXjfEjHMEwKitJg8fmxTYOmEjjv3VKYW7dS5b14ygWWDcMDhwSvj36vlTqLdcjbmdMEcHlOpeLzhuSiZD18xOoquxP-e4KBTRYg4cUUSo/s400/P_20170205_115815_HDR_Fotor.jpg",
+        "title": "Lake Kabalin-an Lake Kabalin-an",
+        "publisher": "greegadventure.blogspot.com",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-081": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": []
   },
   "fresh-082": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": []
   },
   "fresh-083": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": [
+      {
+        "type": "source_preview",
+        "url": "https://shoestringdiary.wordpress.com/2022/09/12/nagcarlans-bunga-falls/comment-page-1",
+        "thumbnail": "https://shoestringdiary.wordpress.com/wp-content/uploads/2022/09/bunga_falls05-cover-shoestring.jpg?w=1140",
+        "title": "Bunga Falls in Nagcarlan, Laguna",
+        "publisher": "The Shoestring Diaries",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "url": "https://shoestringdiary.wordpress.com/2022/09/12/nagcarlans-bunga-falls/comment-page-1",
+        "thumbnail": "https://shoestringdiary.wordpress.com/wp-content/uploads/2022/09/bunga_falls02-shoestring.jpg?w=731",
+        "title": "Bunga Falls",
+        "publisher": "The Shoestring Diaries",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "url": "https://shoestringdiary.wordpress.com/2022/09/12/nagcarlans-bunga-falls/comment-page-1",
+        "thumbnail": "https://shoestringdiary.wordpress.com/wp-content/uploads/2022/09/bunga_falls50-2016-shoestring.jpg?w=736",
+        "title": "Bunga Falls viewed from a rise of ground",
+        "publisher": "The Shoestring Diaries",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-084": {
     "photos": [],
@@ -2634,27 +3336,67 @@
   "fresh-086": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": [
+      {
+        "type": "source_preview",
+        "url": "https://airial.travel/attractions/philippines/bago/guintubdan-nature-trails-and-falls-z-F9SzLc",
+        "thumbnail": "https://airial-img-cchgd6f9e0bfarh9.z02.azurefd.net/_next/image?url=https%3A%2F%2Fcoinventmediastorage.blob.core.windows.net%2Fmedia-storage-container%2Fgphoto_ChIJ0ytzJN9LqTMRDUV96IeBgUg_1.jpg&w=2048&q=70",
+        "title": "Busay Dalupya Falls",
+        "publisher": "Airial Travel",
+        "match": "Named image caption"
+      }
+    ]
   },
   "fresh-087": {
     "photos": [],
-    "videos": [],
-    "searched": false
+    "videos": [
+      {
+        "type": "youtube",
+        "video_id": "6rBLnIcmpnY",
+        "url": "https://www.youtube.com/watch?v=6rBLnIcmpnY",
+        "thumbnail": "https://i.ytimg.com/vi/6rBLnIcmpnY/hqdefault.jpg",
+        "title": "BUSAY KAPID/TWIN FALLS, LA CARLOTA CITY, NEGROS ISLAND REGION",
+        "match": "Named attraction in video listing; footage not independently inspected."
+      }
+    ],
+    "searched": false,
+    "previews": []
   },
   "fresh-088": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": []
   },
   "fresh-089": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": []
   },
   "fresh-090": {
     "photos": [],
-    "videos": [],
-    "searched": false
+    "videos": [
+      {
+        "type": "youtube",
+        "video_id": "YVIHC3L-Ux0",
+        "url": "https://www.youtube.com/watch?v=YVIHC3L-Ux0",
+        "thumbnail": "https://i.ytimg.com/vi/YVIHC3L-Ux0/hqdefault.jpg",
+        "title": "GUINTUBDAN MT. RESORT & CAMP SITIO MAYA CAFE | BUSAY ORO ...",
+        "match": "Named attraction in video listing; footage not independently inspected."
+      },
+      {
+        "type": "youtube",
+        "video_id": "l9eaIfw1Ivg",
+        "url": "https://www.youtube.com/watch?v=l9eaIfw1Ivg",
+        "thumbnail": "https://i.ytimg.com/vi/l9eaIfw1Ivg/hqdefault.jpg",
+        "title": "GUINTUBDAN \"BUSAY ORO\" WATERFALLS ADVENTURE | LA CARLOTA CITY ...",
+        "match": "Named attraction in video listing; footage not independently inspected."
+      }
+    ],
+    "searched": false,
+    "previews": []
   },
   "fresh-091": {
     "photos": [],
@@ -2694,7 +3436,17 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.atlantishotel.com/wp-content/uploads/elementor/thumbs/44-nzggfy201snm06vf98uej1x37z5qv1eu30l8zzga2c.jpg",
+        "url": "https://www.atlantishotel.com/scuba-diving-and-ssi-courses/dumaguete-dive-sites/",
+        "title": "Dumaguete Dive Sites - Atlantis Dive Resorts and Liveaboard Philippines",
+        "publisher": "Atlantis Dive Resorts and Liveaboard Philippines",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "new-102": {
     "photos": [],
@@ -2752,7 +3504,33 @@
   "new-109": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://reefwander.com/_astro/1-antennarius-commerson-43488262.zseU8cgs_Z2qzPhY.webp",
+        "url": "https://reefwander.com/diving/dauin/dauin-sur",
+        "title": "A giant frogfish, mottled tan, perched on an orange sponge and facing the camera â Dauin Sur, Dauin.",
+        "publisher": "Reefwander",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://reefwander.com/_astro/1-odontodactylus-scyllarus-42892528.Q8kkcrz4_Z1xxJ0r.webp",
+        "url": "https://reefwander.com/diving/dauin/dauin-sur",
+        "title": "A peacock mantis shrimp with a green shell and red legs at the mouth of its burrow in rubble â Dauin Sur, Dauin.",
+        "publisher": "Reefwander",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://reefwander.com/og/sites/dauin--dauin-sur.png",
+        "url": "https://reefwander.com/diving/dauin/dauin-sur",
+        "title": "Dauin Sur, Dauin: Muck & Macro Dive, to 18 m | Reefwander",
+        "publisher": "Reefwander",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "new-110": {
     "photos": [],
@@ -2837,7 +3615,17 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://wellbeach.com/wp-content/uploads/2021/05/Scuba-Diving-in-Zamboanguita-Thalatta.jpg",
+        "url": "https://wellbeach.com/wellbeach-dive-sites/",
+        "title": "Scuba Diving in Zamboanguita - Thalatta",
+        "publisher": "Wellbeach Dive Resort - Zamboanguita",
+        "match": "Named image caption"
+      }
+    ]
   },
   "new-115": {
     "photos": [],
@@ -2944,7 +3732,41 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://reefwander.com/_astro/1-reef-lizardfish.BO74d6sP_ZbjOSX.webp",
+        "url": "https://reefwander.com/diving/dauin/atmosphere",
+        "title": "A reef lizardfish rests on the dark sand slope with its mouth open, showing its teeth â Atmosphere, Dauin.",
+        "publisher": "Reefwander",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://reefwander.com/_astro/2-stargazer-snake-eel-6851421774.wU5W55lI_1fSIk8.webp",
+        "url": "https://reefwander.com/diving/dauin/atmosphere",
+        "title": "A stargazer snake eel buried in coarse dark sand with only its head showing â Atmosphere, Dauin.",
+        "publisher": "Reefwander",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://reefwander.com/_astro/3-mandarinfish-6851479478.DTcnrC0S_Z161V2N.webp",
+        "url": "https://reefwander.com/diving/dauin/atmosphere",
+        "title": "A mandarinfish rests head-up against algae-covered rock, its green, orange and electric-blue pattern lit by a strobe â Atmosphere, Dauin.",
+        "publisher": "Reefwander",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://reefwander.com/_astro/4-mandarinfish-6997603953.BccyN-rO_28mgh8.webp",
+        "url": "https://reefwander.com/diving/dauin/atmosphere",
+        "title": "A mandarinfish swims side-on past encrusted rock, fins spread, its wavy orange and blue-green bands sharp against a dark background â Atmosphere, Dauin.",
+        "publisher": "Reefwander",
+        "match": "Named image caption"
+      }
+    ]
   },
   "new-123": {
     "photos": [],
@@ -3059,7 +3881,49 @@
         "thumbnail": "https://i.ytimg.com/vi/O753k5hDxCU/hqdefault.jpg"
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://dumaguete.com/wp-content/uploads/2015/04/08Mantalip-.jpg",
+        "url": "https://dumaguete.com/bindoy-negros-oriental/mantalip-reef/",
+        "title": "Mantalip Reef in Bindoy",
+        "publisher": "Dumaguete",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://dumaguete.com/wp-content/uploads/2014/08/Bindoy-sea-port-to-Mantalip-reef-small.jpg",
+        "url": "https://dumaguete.com/bindoy-negros-oriental/mantalip-reef/",
+        "title": "Bindoy sea port to Mantalip reef",
+        "publisher": "Dumaguete",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://dumaguete.com/wp-content/uploads/2014/08/Bindoy-sea-port-to-Mantalip-reef-small-495x400.jpg",
+        "url": "https://dumaguete.com/bindoy-negros-oriental/mantalip-reef/",
+        "title": "Bindoy sea port to Mantalip reef",
+        "publisher": "Dumaguete",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://dumaguete.com/wp-content/uploads/2014/08/Bindoy-Mantalip-reef-small.jpg",
+        "url": "https://dumaguete.com/bindoy-negros-oriental/mantalip-reef/",
+        "title": "Bindoy Mantalip reef",
+        "publisher": "Dumaguete",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://i0.wp.com/enroutenegros.wordpress.com/wp-content/uploads/2016/04/mantalip8.jpg?fit=1200%2C900&ssl=1",
+        "url": "https://enroutenegros.wordpress.com/2016/04/07/mantalip-reef-bindoynegros-oriental/",
+        "title": "Mantalip Reef-Bindoy,Negros Oriental",
+        "publisher": "enroutenegros.wordpress.com",
+        "match": "Publisher link-preview image; may depict the surrounding site"
+      }
+    ]
   },
   "new-133": {
     "photos": [],
@@ -3125,7 +3989,17 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://images.pexels.com/photos/13377562/pexels-photo-13377562.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "url": "https://openwateratlas.com/en/spots/philippines/kan-uran/",
+        "title": "Kan Uran Dive Site near Apo Island, Philippines",
+        "publisher": "OpenWaterAtlas",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "new-139": {
     "photos": [],
@@ -3606,7 +4480,17 @@
   "new-96": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.ustorydiverssiquijor.com/assets/stamp-ustory.png",
+        "url": "https://www.ustorydiverssiquijor.com/diving",
+        "title": "Ustory Divers Siquijor",
+        "publisher": "www.ustorydiverssiquijor.com",
+        "match": "Named image caption"
+      }
+    ]
   },
   "new-97": {
     "photos": [],
@@ -3920,7 +4804,25 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.divers.world/img/brand/share-default.jpg",
+        "url": "https://divers.world/divesite/siquijor/caticugan-marine-sanctuary",
+        "title": "Caticugan Marine Sanctuary - Siquijor, Philippines",
+        "publisher": "divers.world",
+        "match": "Publisher link-preview image; may depict the surrounding site"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.siquijorislander.com/og-cover.png",
+        "url": "https://www.siquijorislander.com/nature/caticugan-marine-sanctuary-caticugan",
+        "title": "Caticugan Marine Sanctuary — Siquijor, Siquijor | SiquijorIslander",
+        "publisher": "SiquijorIslander by Don",
+        "match": "Publisher link-preview image; may depict the surrounding site"
+      }
+    ]
   },
   "orig-21": {
     "photos": [],
@@ -4001,7 +4903,33 @@
         "thumbnail": "https://i.ytimg.com/vi/3DGloKklpSQ/hqdefault.jpg"
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://snorkeling-report.com/wp-content/uploads/2023/07/shore-at-tulapos-sanctuary.jpg",
+        "url": "https://www.snorkeling-report.com/spot/snorkeling-tulapos-marine-sanctuary-siquijor/",
+        "title": "The shore at Tulapos Marine Sanctuary, Siquijor",
+        "publisher": "Snorkeling Report",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://snorkeling-report.com/wp-content/uploads/2023/07/giant-clams-tulapos.jpg",
+        "url": "https://www.snorkeling-report.com/spot/snorkeling-tulapos-marine-sanctuary-siquijor/",
+        "title": "Giant clams at Tulapos",
+        "publisher": "Snorkeling Report",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://snorkeling-report.com/wp-content/uploads/2023/07/coral-reef-tulapos.jpg",
+        "url": "https://www.snorkeling-report.com/spot/snorkeling-tulapos-marine-sanctuary-siquijor/",
+        "title": "Coral reef at Tulapos",
+        "publisher": "Snorkeling Report",
+        "match": "Named image caption"
+      }
+    ]
   },
   "orig-26": {
     "photos": [],
@@ -4049,7 +4977,17 @@
         "match": "Site name matched in video title; footage not independently inspected."
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://sea-explorers.com/wp-content/uploads/2026/07/O6A2794-1024x1024.jpg",
+        "url": "https://www.sea-explorers.com/dauin-dive-sites-day-trips/",
+        "title": "Nudibranch spotted during a Dauin day trip at Luca Sanctuary",
+        "publisher": "Sea Explorers",
+        "match": "Named image caption"
+      }
+    ]
   },
   "orig-30": {
     "photos": [],
@@ -4133,7 +5071,17 @@
         "thumbnail": "https://i.ytimg.com/vi/jbMSYvcJAcA/hqdefault.jpg"
       }
     ],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://cdn.divessi.com/cached/websiteFiles/8_mydiveguide/default-dive-sites-2023/Dive_Site_02-Mares-Janez_Kranjc.jpg/200.jpg",
+        "url": "https://www.scubago.com/en/explore/divesite/tambisan-wall-251229",
+        "title": "Nonoc Sanctuary  (★5.0)",
+        "publisher": "www.scubago.com",
+        "match": "Named image caption"
+      }
+    ]
   },
   "orig-4": {
     "photos": [],
@@ -4205,7 +5153,17 @@
   "orig-49": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://bahuradive.com/wp-content/uploads/2022/08/bahura-dive-white.png",
+        "url": "https://bahuradive.com/diving-siquijor/dive-sites/",
+        "title": "Dive Sites Siquijor Island | Bahura Dive Siquijor",
+        "publisher": "Bahura Dive Siquijor",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "orig-5": {
     "photos": [],
@@ -4215,12 +5173,32 @@
   "orig-50": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://cdn.divessi.com/cached/websiteFiles/8_mydiveguide/default-dive-sites-2023/Dive_Site_07-Mares.jpg/200.jpg",
+        "url": "https://www.scubago.com/en/explore/divesite/tambisan-wall-251229",
+        "title": "Dive Point Coral reef  (★4.7)",
+        "publisher": "www.scubago.com",
+        "match": "Named image caption"
+      }
+    ]
   },
   "orig-51": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://cdn.divessi.com/cached/websiteFiles/8_mydiveguide/default-dive-sites-2023/Dive_Site_01-Mares.jpg/200.jpg",
+        "url": "https://www.scubago.com/en/explore/divesite/tongo-point-184893",
+        "title": "Mystic coral garden  (★4.6)",
+        "publisher": "www.scubago.com",
+        "match": "Named image caption"
+      }
+    ]
   },
   "orig-52": {
     "photos": [],
@@ -4290,14 +5268,44 @@
     "searched": true
   },
   "peak-001": {
-    "photos": [],
+    "photos": [
+      {
+        "type": "photo",
+        "url": "https://www.flickr.com/photos/79653482@N00/4440565391",
+        "thumbnail": "https://api.openverse.org/v1/images/09a2d73b-aa53-4938-86c9-0628c0ccd510/thumb/",
+        "title": "Mount Talinis - Negros Oriental",
+        "author": "bortescristian",
+        "license": "BY",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "match": "Openverse licensed photo; site name matched in metadata."
+      }
+    ],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsxFEIQxVokQQeh3NsxL7oIOxjx9tYgBfV0tKm5Y38yBeUy7lTgWa_Z_fCGSKNxAuGpBTqz4zis2AoFlvVB95EOps-QWoW7Z4GrlNid27ZbBUVW091rSyiv89t-PgEmboOQwnvIXEenoQ/w1200-h630-p-k-no-nu/IMG_7109.jpeg",
+        "url": "https://www.jovialwanderer.com/2020/04/a-day-hike-at-mt-talinis-apolong-to.html",
+        "title": "A Day Hike at Mt. Talinis (Apolong to Bediao Trail)",
+        "publisher": "www.jovialwanderer.com",
+        "match": "Publisher link-preview image; may depict the surrounding site"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://transitpinas.com/wp-content/uploads/2022/08/20220822_222255_0000.png",
+        "url": "https://transitpinas.com/talinis-negros-oriental/",
+        "title": "Mt. Talinis (1,903+) Negros Oriental | Taking the Bull by the Horn",
+        "publisher": "TRANSIT PINAS",
+        "match": "Publisher link-preview image; may depict the surrounding site"
+      }
+    ]
   },
   "peak-002": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": []
   },
   "peak-003": {
     "photos": [],
@@ -4322,7 +5330,57 @@
   "peak-007": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.lakwatsero.com/wp-content/uploads/2018/10/HInakpan-00.jpg",
+        "url": "https://lakwatsero.com/spots/hinakpan-mystical-hills-guihulngan",
+        "title": "HInakpan Mystical Hills",
+        "publisher": "Lakwatsero",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.lakwatsero.com/wp-content/uploads/2018/10/HInakpan-01.jpg",
+        "url": "https://lakwatsero.com/spots/hinakpan-mystical-hills-guihulngan",
+        "title": "Hinakpan Mystical Hills",
+        "publisher": "Lakwatsero",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.lakwatsero.com/wp-content/uploads/2018/10/HInakpan-02.jpg",
+        "url": "https://lakwatsero.com/spots/hinakpan-mystical-hills-guihulngan",
+        "title": "Hinakpan Mystical Hills",
+        "publisher": "Lakwatsero",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.lakwatsero.com/wp-content/uploads/2018/10/HInakpan-04.jpg",
+        "url": "https://lakwatsero.com/spots/hinakpan-mystical-hills-guihulngan",
+        "title": "Hinakpan Mystical Hills",
+        "publisher": "Lakwatsero",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.lakwatsero.com/wp-content/uploads/2018/10/HInakpan-03.jpg",
+        "url": "https://lakwatsero.com/spots/hinakpan-mystical-hills-guihulngan",
+        "title": "Hinakpan Mystical Hills",
+        "publisher": "Lakwatsero",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://www.lovinglymama.com/wp-content/uploads/2024/04/Hinakpan-Mystical-Hills-Hinakpan-Chocolate-Hills-Guihulngan-Negros-Oriental-road-trip-Philippines-Via-Crucis-Way-of-the-Cross-rolling-hills-family-900x450.jpg",
+        "url": "https://lovinglymama.com/hinakpan-mystical-hills-guihulngan-negros-oriental",
+        "title": "Hinakpan Mystical Hills - Hinakpan Chocolate Hills - Guihulngan - Negros Oriental road trip - Philippines - Via Crucis - Way of the Cross - rolling hills - family",
+        "publisher": "Mommy Blogger Sigrid",
+        "match": "Named image caption"
+      }
+    ]
   },
   "peak-008": {
     "photos": [],
@@ -4336,12 +5394,48 @@
         "match": "Named location in public video title; footage not independently inspected."
       }
     ],
-    "searched": false
+    "searched": false,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://visitsiquijor.com/files/images/pending-permission/mt-bandilaan-national-park-01-1792116238016-large.jpg",
+        "url": "https://visitsiquijor.com/places/mt-bandilaan-national-park",
+        "title": "Mt. Bandilaan National Park, Lazi - Visit Siquijor",
+        "publisher": "Visit Siquijor",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "peak-009": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": [
+      {
+        "type": "source_preview",
+        "url": "https://discoverthephilippines.com/mount-kanlaon",
+        "thumbnail": "https://www.discoverthephilippines.com/wp-content/uploads/2023/03/article-cover-photo-mount-kanlaon.jpg",
+        "title": "Mount Kanlaon - Discover The Philippines",
+        "publisher": "Discover The Philippines",
+        "match": "Publisher link-preview image; may show surrounding attraction"
+      },
+      {
+        "type": "source_preview",
+        "url": "https://summits.com/peaks/philippines-mount-kanlaon/1431",
+        "thumbnail": "https://summitsglobal.wpengine.com/wp-content/uploads/2024/03/Kanlaon-nin-duletin-unsplash.jpg",
+        "title": "Mount Kanlaon",
+        "publisher": "summits.com, helping you climb mountains",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "url": "https://summits.com/peaks/philippines-mount-kanlaon/1431",
+        "thumbnail": "https://summitsglobal.wpengine.com/wp-content/uploads/2024/03/Mount-Kanlaon-Crater-Billy-Lopue-Flickr.jpg",
+        "title": "Mount Kanlaon Crater",
+        "publisher": "summits.com, helping you climb mountains",
+        "match": "Named image caption"
+      }
+    ]
   },
   "peak-010": {
     "photos": [],
@@ -4351,12 +5445,23 @@
   "peak-011": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": []
   },
   "peak-012": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://transitpinas.com/wp-content/uploads/2023/08/Yellow-and-Purple-Modern-Trending-Music-Mix-Youtube-Thumbnail_20230830_005557_0000.png",
+        "url": "https://transitpinas.com/mandalagan-tinagong-dagat-negros-occidental",
+        "title": "Mt. Mandalagan (1,638+), Negros Occidental | In Search of the Mysterious Tinagong Dagat",
+        "publisher": "TRANSIT PINAS",
+        "match": "Publisher link-preview image; may show a nearby part of the attraction"
+      }
+    ]
   },
   "peak-013": {
     "photos": [],
@@ -4366,7 +5471,17 @@
   "peak-014": {
     "photos": [],
     "videos": [],
-    "searched": false
+    "searched": false,
+    "previews": [
+      {
+        "type": "source_preview",
+        "url": "https://pinoymountaineer.com/2012/08/mt-mandalagantinagong-dagat-marapara.html",
+        "thumbnail": "https://www.pinoymountaineer.com/wp-content/uploads/2012/08/P1000285.jpg",
+        "title": "Mt. Mandalagan/Tinagong Dagat, Marapara Peak, Solfatara (1,683+) - Pinoy Mountaineer",
+        "publisher": "Pinoy Mountaineer",
+        "match": "Publisher link-preview image; may show surrounding attraction"
+      }
+    ]
   },
   "peak-015": {
     "photos": [],
@@ -4422,12 +5537,64 @@
   "social-003": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://philippinedives.com/wp-content/uploads/2020/05/Dauin-Crinoid-Shrimp-550x420.jpg",
+        "url": "https://philippinedives.com/listing/baki-divers/",
+        "title": "Baki Divers",
+        "publisher": "Philippine Dives - Experience the Best Diving in the Philippines",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://philippinedives.com/wp-content/uploads/2020/05/Dauin-supermacro-nudibranch-550x420.jpg",
+        "url": "https://philippinedives.com/listing/baki-divers/",
+        "title": "Baki Divers",
+        "publisher": "Philippine Dives - Experience the Best Diving in the Philippines",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://philippinedives.com/wp-content/uploads/2020/01/Diving-Philippines-Flamboyant-Cuttlefish-550x420.jpg",
+        "url": "https://philippinedives.com/listing/baki-divers/",
+        "title": "Baki Divers",
+        "publisher": "Philippine Dives - Experience the Best Diving in the Philippines",
+        "match": "Named image caption"
+      }
+    ]
   },
   "social-004": {
     "photos": [],
     "videos": [],
-    "searched": true
+    "searched": true,
+    "previews": [
+      {
+        "type": "source_preview",
+        "thumbnail": "https://latortuediving.com/assets/Pictures/Dive pictures/Sites/Map-diving-Dauin-Philippines-La-Tortue-Diving-Center.webp",
+        "url": "https://latortuediving.com/diving-sites",
+        "title": "Map of Dauin coast and Apo Island dive sites near La Tortue Diving Center",
+        "publisher": "La Tortue Diving Center",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://latortuediving.com/assets/Pictures/Dive Sites/Optimized/House-Reef-Reef.webp",
+        "url": "https://latortuediving.com/diving-sites",
+        "title": "House reef right in front of La Tortue Diving Center",
+        "publisher": "La Tortue Diving Center",
+        "match": "Named image caption"
+      },
+      {
+        "type": "source_preview",
+        "thumbnail": "https://latortuediving.com/assets/Pictures/Dive Sites/Optimized/La-Tortue-House-Reef-Muck.webp",
+        "url": "https://latortuediving.com/diving-sites",
+        "title": "La Tortue house reef muck site",
+        "publisher": "La Tortue Diving Center",
+        "match": "Named image caption"
+      }
+    ]
   },
   "social-005": {
     "photos": [],

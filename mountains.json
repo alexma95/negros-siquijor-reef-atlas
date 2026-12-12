@@ -10,11 +10,18 @@
     "source": "https://www.tourism.gov.ph/destination/nir/negros-oriental/",
     "access": "Guide and registration; Apolong or Bidjao approach",
     "caveat": "No verified trailhead or current trail conditions; check local access before setting out.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
+    "lat": 9.25,
+    "lon": 123.1666667,
+    "coord_source": "Published approximate mountain reference, not a trailhead",
     "elevation": "1,903 m (tourism listing)",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mount_Talinis",
+        "label": "Map location source",
+        "summary": "Published approximate mountain reference, not a trailhead",
+        "kind": "Map source"
+      }
+    ]
   },
   {
     "id": "peak-002",
@@ -248,11 +255,18 @@
     "source": "https://akyat.app/regions/negros-island-region-nir",
     "access": "Confirm trail, guide and local permission",
     "caveat": "No verified trailhead or current trail conditions; check local access before setting out.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
+    "lat": 10.5293586,
+    "lon": 123.3341717,
+    "coord_source": "Mapped summit feature, not a trailhead",
     "elevation": null,
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://www.openstreetmap.org/node/4948430256",
+        "label": "Map location source",
+        "summary": "Mapped summit feature, not a trailhead",
+        "kind": "Map source"
+      }
+    ]
   },
   {
     "id": "peak-016",

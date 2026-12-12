@@ -114,9 +114,9 @@
     "source": "https://tejerohighlandresort.com/facilities/",
     "access": "Managed resort entry; use designated swimming area",
     "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
+    "lat": 9.2891272,
+    "lon": 123.23271754,
+    "coord_source": "Resort footprint centre from OpenStreetMap, not gate",
     "evidence": [
       {
         "url": "https://negor.gov.ph/tourist-destination",
@@ -124,6 +124,12 @@
         "summary": "Banica Valley lagoon has two pools supplied by river water.",
         "kind": "Published source",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.openstreetmap.org/way/1363951109",
+        "label": "Map location source",
+        "summary": "Resort footprint centre from OpenStreetMap, not gate",
+        "kind": "Map source"
       }
     ]
   },
@@ -156,9 +162,9 @@
     "source": "https://www.visitdauin.com/things-to-do/baslay-hot-spring",
     "access": "Barangay-managed site; confirm access and temperatures",
     "caveat": "Confirm opening, rules and water quality before entering; swimming access is not guaranteed.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
+    "lat": 9.2244931,
+    "lon": 123.199779,
+    "coord_source": "Named hot spring from OpenStreetMap",
     "evidence": [
       {
         "url": "https://www.youtube.com/watch?v=72A46PMTefA",
@@ -166,6 +172,12 @@
         "summary": "Video listing; exact pool or trail may vary.",
         "kind": "Video listing",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://www.openstreetmap.org/node/3399252507",
+        "label": "Map location source",
+        "summary": "Named hot spring from OpenStreetMap",
+        "kind": "Map source"
       }
     ]
   },
@@ -198,10 +210,17 @@
     "source": "https://negros.travel/destinations/valencia",
     "access": "Managed pool; check water temperature and access",
     "caveat": "Confirm opening, rules and water quality before entering; swimming access is not guaranteed.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
-    "evidence": []
+    "lat": 9.3142501,
+    "lon": 123.1966998,
+    "coord_source": "Named bathing pool from OpenStreetMap",
+    "evidence": [
+      {
+        "url": "https://www.openstreetmap.org/node/2422271629",
+        "label": "Map location source",
+        "summary": "Named bathing pool from OpenStreetMap",
+        "kind": "Map source"
+      }
+    ]
   },
   {
     "id": "fresh-010",
@@ -263,9 +282,9 @@
     "source": "https://visitsiquijor.com/places?category=nature",
     "access": "Designated visitor area only",
     "caveat": "Confirm opening, rules and water quality before entering; swimming access is not guaranteed.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
+    "lat": 9.231661,
+    "lon": 123.565948,
+    "coord_source": "Published travel guide map coordinate",
     "evidence": [
       {
         "url": "https://www.youtube.com/watch?v=ndTCAWZWEzo",
@@ -273,6 +292,12 @@
         "summary": "Video listing; exact pool or trail may vary.",
         "kind": "Video listing",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://lakadpilipinas.com/2016/06/guiwanon-spring-park-siquijor.html",
+        "label": "Map location source",
+        "summary": "Published travel guide map coordinate",
+        "kind": "Map source"
       }
     ]
   },
@@ -288,10 +313,17 @@
     "source": "https://visitsiquijor.com/articles/waterfalls-and-springs-of-siquijor",
     "access": "Designated visitor area only",
     "caveat": "Confirm opening, rules and water quality before entering; swimming access is not guaranteed.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
-    "evidence": []
+    "lat": 9.120915,
+    "lon": 123.5753902,
+    "coord_source": "Named attraction in publisher structured location data",
+    "evidence": [
+      {
+        "url": "https://www.siquijorislander.com/nature/old-enchanted-balete-tree-balete",
+        "label": "Map location source",
+        "summary": "Named attraction in publisher structured location data",
+        "kind": "Map source"
+      }
+    ]
   },
   {
     "id": "fresh-014",
@@ -583,12 +615,19 @@
     "swim": "Check first",
     "note": "Remote plunge pool and dam-influenced flow; access requires local guidance.",
     "source": "https://www.nopostcode.com/best-waterfalls-in-negros-oriental/",
-    "access": "Local guide / trail; confirm access",
+    "access": "Local tourism page lists a closure; confirm reopening with Amlan tourism before travel.",
     "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering.",
     "lat": null,
     "lon": null,
     "coord_source": "",
-    "evidence": []
+    "evidence": [
+      {
+        "url": "https://sites.google.com/view/tourismamlan/explore-amlan",
+        "label": "Local tourism access listing",
+        "summary": "Page lists Pasalan Falls as closed; verify current status.",
+        "kind": "Access source"
+      }
+    ]
   },
   {
     "id": "fresh-028",
@@ -1119,10 +1158,17 @@
     "source": "https://theblogofdimi.com/best-waterfalls-siquijor-island/",
     "access": "Local guide / trail; confirm access",
     "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
-    "evidence": []
+    "lat": 9.196559,
+    "lon": 123.6138756,
+    "coord_source": "Mapped Cangbangag Falls bathing pool",
+    "evidence": [
+      {
+        "url": "https://www.openstreetmap.org/node/10677594105",
+        "label": "Map location source",
+        "summary": "Mapped Cangbangag Falls bathing pool",
+        "kind": "Map source"
+      }
+    ]
   },
   {
     "id": "fresh-054",
@@ -1153,10 +1199,17 @@
     "source": "https://ilonggotraveler.com/2025/06/30/travel-guide-malatan-og-falls-don-salvador-benedicto",
     "access": "Local guide / trail; confirm access",
     "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
-    "evidence": []
+    "lat": 10.5939109,
+    "lon": 123.2277088,
+    "coord_source": "Named waterfall from OpenStreetMap",
+    "evidence": [
+      {
+        "url": "https://www.openstreetmap.org/node/4997570364",
+        "label": "Map location source",
+        "summary": "Named waterfall from OpenStreetMap",
+        "kind": "Map source"
+      }
+    ]
   },
   {
     "id": "fresh-056",
@@ -1170,9 +1223,9 @@
     "source": "https://negros.travel/guides/negros-waterfalls",
     "access": "Local guide / trail; confirm access",
     "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering. Kanlaon Alert Level 2 as of 9 Dec 2026. Do not enter restricted zones; check current PHIVOLCS and local tourism clearance, including river/lahar hazards.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
+    "lat": 10.512334,
+    "lon": 123.1045639,
+    "coord_source": "Mapped resort reference point, not an individual waterfall",
     "evidence": [
       {
         "url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15262&lang=en",
@@ -1187,6 +1240,12 @@
         "summary": "Video listing; exact pool or trail may vary.",
         "kind": "Video listing",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://bw.maptons.com/p/10895474090",
+        "label": "Map location source",
+        "summary": "Mapped resort reference point, not an individual waterfall",
+        "kind": "Map source"
       }
     ]
   },
@@ -1259,10 +1318,17 @@
     "source": "https://www.fallsatlas.com/waterfalls/pulang-tubig-falls",
     "access": "Local guide / trail; confirm access",
     "caveat": "Do not enter the water during or after heavy rain, high flow, closure or unsafe water quality. Check local rules and conditions before entering.",
-    "lat": null,
-    "lon": null,
-    "coord_source": "",
-    "evidence": []
+    "lat": 10.6887,
+    "lon": 123.1669,
+    "coord_source": "Published approximate waterfall coordinate",
+    "evidence": [
+      {
+        "url": "https://fallsatlas.com/waterfalls/pulang-tubig-falls",
+        "label": "Map location source",
+        "summary": "Published approximate waterfall coordinate",
+        "kind": "Map source"
+      }
+    ]
   },
   {
     "id": "fresh-060",

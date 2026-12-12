@@ -6620,11 +6620,11 @@
     "depth": "2–20 m",
     "caveat": "Coral condition and exact entry have not been independently verified.",
     "kind": "House reef / access point",
-    "lat": null,
-    "lon": null,
+    "lat": 9.1848,
+    "lon": 123.2623,
     "coral": null,
     "coral_year": null,
-    "coord_source": "",
+    "coord_source": "Published resort position; not a verified reef boundary or entry",
     "new": true,
     "priority": 0,
     "evidence": [
@@ -6648,6 +6648,12 @@
         "summary": "Operator gives 2–20 m depth and identifies house reef.",
         "kind": "Operator",
         "reviewed_at": "2026-12-09"
+      },
+      {
+        "url": "https://impt.io/hotels/philippines/dauin/la-tortue-diving-resort-dauin",
+        "label": "Map location source",
+        "summary": "Published resort position; not a verified reef boundary or entry",
+        "kind": "Map source"
       }
     ]
   },
