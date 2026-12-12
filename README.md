@@ -6,3 +6,6 @@ Public static atlas and reviewed reef data. Private SQLite master and pending so
 
 ## Freshwater atlas
 Public freshwater.html uses freshwater.json, exported by python3 freshwater.py from the freshwater table in the private SQLite master. It separates reported swimming, managed bathing, access unverified and no swimming. A map pin is not proof of safe entry. Both sections publish via publish.sh.
+
+## Mountains and trip planning
+Mountains are stored in the private SQLite mountains table. Travel estimates and editorial scenic/landmark ratings are stored separately in travel. `python3 landscape_export.py` exports both. `travel.py` recalculates estimates using OSRM and public municipality reference points; it does not use live traffic. The public origin is Bacong town centre, not a private address. Site pins, municipality references, ferry ports and routes to nearby roads are labelled separately. Do not route to summits or assume road access to reefs. Preserve reviewed ratings and approach notes when recalculating.

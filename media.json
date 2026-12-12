@@ -2596,6 +2596,71 @@
     ],
     "searched": false
   },
+  "fresh-079": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-080": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-081": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-082": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-083": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-084": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-085": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-086": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-087": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-088": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-089": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-090": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "fresh-091": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
   "new-100": {
     "photos": [],
     "videos": [],
@@ -4223,6 +4288,100 @@
       }
     ],
     "searched": true
+  },
+  "peak-001": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-002": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-003": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-004": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-005": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-006": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-007": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-008": {
+    "photos": [],
+    "videos": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=BWPr6VltSpU",
+        "video_id": "BWPr6VltSpU",
+        "thumbnail": "https://i.ytimg.com/vi/BWPr6VltSpU/hqdefault.jpg",
+        "title": "Highest viewpoint in Siquijor — Mount Bandilaan National Park",
+        "match": "Named location in public video title; footage not independently inspected."
+      }
+    ],
+    "searched": false
+  },
+  "peak-009": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-010": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-011": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-012": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-013": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-014": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-015": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-016": {
+    "photos": [],
+    "videos": [],
+    "searched": false
+  },
+  "peak-017": {
+    "photos": [],
+    "videos": [],
+    "searched": false
   },
   "social-001": {
     "photos": [],
