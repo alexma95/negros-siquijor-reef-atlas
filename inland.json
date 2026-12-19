@@ -462,6 +462,33 @@
         "match": "Visitor footage may cover several stops. Check current access."
       },
       "caveat": "Confirm entry rules and water conditions locally. Avoid river and cave trips during or after heavy rain."
+    },
+    {
+      "lat": 9.20701,
+      "lon": 123.1817,
+      "coord_source": "Mapped feature · Mapcarta / OpenStreetMap · confirm the entrance locally",
+      "mapUrl": "https://mapcarta.com/W1343350043",
+      "name": "Jomao-as Hot Spring / Malongcay Diot",
+      "town": "Zamboanguita",
+      "note": "Small warm pool beside a rocky stream with bamboo shelters. A visitor saw signs listing ₱20 per adult and ₱10 per child in September 2025. Check current rates.",
+      "access": "Ask in Malongcay Diot for the Jomao-as spring entrance. Verify the last stretch of road locally.",
+      "update_source": "https://thephilippinemagazine.com/jomao-as-hot-spring-zamboanguita/",
+      "video": {
+        "type": "youtube",
+        "video_id": "AJWVpKkyRHA",
+        "url": "https://www.youtube.com/watch?v=AJWVpKkyRHA",
+        "thumbnail": "https://i.ytimg.com/vi/AJWVpKkyRHA/hqdefault.jpg",
+        "title": "Jomao-as Hot Spring | Malongcay diot, Zamboanguita | Negros Orein",
+        "publisher": "YouTube",
+        "match": "Visitor footage may cover several stops. Check current access."
+      },
+      "source": "https://dpwh.gov.ph/dpwh/sites/default/files/webform/civil_works/advertisement/24hl0191_-.pdf#page=23",
+      "swim": "Check first",
+      "id": "explore-water-24",
+      "kind": "Hot spring",
+      "focus": "Hot spring",
+      "area": "Negros Oriental",
+      "caveat": "Map references for Nagpantao and Jomao-as differ. Confirm the spring name with your guide."
     }
   ],
   "mountains": [
@@ -1015,26 +1042,10 @@
       "mapUrl": "https://mapcarta.com/N6394996214"
     },
     "fresh-008": {
-      "lat": 9.20701,
-      "lon": 123.1817,
-      "coord_source": "Mapped feature · Mapcarta / OpenStreetMap · confirm the entrance locally",
-      "mapUrl": "https://mapcarta.com/W1343350043",
-      "name": "Jomao-as Hot Spring / Malongcay Diot",
-      "town": "Zamboanguita",
-      "note": "Small warm pool beside a rocky stream with bamboo shelters. A visitor saw signs listing ₱20 per adult and ₱10 per child in September 2025. Check current rates.",
-      "access": "Ask in Malongcay Diot for the Jomao-as spring entrance. Verify the last stretch of road locally.",
-      "update_source": "https://thephilippinemagazine.com/jomao-as-hot-spring-zamboanguita/",
-      "video": {
-        "type": "youtube",
-        "video_id": "AJWVpKkyRHA",
-        "url": "https://www.youtube.com/watch?v=AJWVpKkyRHA",
-        "thumbnail": "https://i.ytimg.com/vi/AJWVpKkyRHA/hqdefault.jpg",
-        "title": "Jomao-as Hot Spring | Malongcay diot, Zamboanguita | Negros Orein",
-        "publisher": "YouTube",
-        "match": "Visitor footage may cover several stops. Check current access."
-      },
-      "source": "https://dpwh.gov.ph/dpwh/sites/default/files/webform/civil_works/advertisement/24hl0191_-.pdf#page=23",
-      "swim": "Check first"
+      "name": "Malongcay / Nagpantao hot spring",
+      "town": "Dauin",
+      "update_source": "https://www.lookph.com/p/malongcay-hotspring-nagpantao-onsen-7e92f.html",
+      "access": "Confirm the entrance in Dauin. Some sources use Malongcay for the nearby Jomao-as spring in Zamboanguita. The two listings may overlap."
     },
     "fresh-027": {
       "lat": 9.3742185,
